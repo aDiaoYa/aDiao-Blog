@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T06:20:41.913Z",
+  "updated": "2026-11-28T17:57:03.981Z",
   "date": "2026-11-28",
   "count": 20,
   "aiCount": 10,
@@ -126,124 +126,124 @@
       "titleZh": "Searching for distant planets with Astra"
     },
     {
-      "title": "How I Made My WordPress Site Readable to AI Assistants (llms.txt + JSON-LD)",
-      "link": "https://dev.to/jagdeepsinghrana/how-i-made-my-wordpress-site-readable-to-ai-assistants-llmstxt-json-ld-59a4",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 28 Nov 2026 06:19:26 +0000",
-      "summary": "AI assistants like ChatGPT, Claude, Perplexity and Gemini increasingly answer \"who is the best developer for X?\" questions. If your site isn't easy for them to read, they guess, or they skip you. I'm ",
-      "score": 5,
-      "titleZh": "How I Made My WordPress Site Readable to AI Assistants (llms.txt + JSON-LD)"
-    },
-    {
-      "title": "What Is Tailwind CSS? Explained Simply for Beginners",
-      "link": "https://dev.to/kushkrg/what-is-tailwind-css-explained-simply-for-beginners-bge",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 28 Nov 2026 06:17:55 +0000",
-      "summary": "Originally published on CodingCush. Tailwind CSS is a CSS framework that lets you style a web page by adding small ready made classes directly to your HTML, instead of writing custom CSS rules in a se",
-      "score": 5,
-      "titleZh": "What Is Tailwind CSS? Explained Simply for Beginners"
-    },
-    {
-      "title": "What Is TypeScript? Explained Simply for Beginners",
-      "link": "https://dev.to/kushkrg/what-is-typescript-explained-simply-for-beginners-4jcb",
+      "title": "Stop Uploading Sensitive Files to Random Websites: How I Built 27 Browser-Only PDF & Developer Tools",
+      "link": "https://dev.to/devtoolsnew/stop-uploading-sensitive-files-to-random-websites-how-i-built-27-browser-only-pdf-developer-tools-1p8g",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 06:16:57 +0000",
-      "summary": "Originally published on CodingCush. TypeScript is JavaScript with syntax for types. That is the official one line definition. You write normal JavaScript, you add small labels that say what kind of va",
+      "date": "Sat, 28 Nov 2026 17:56:24 +0000",
+      "summary": "Think about the last time you needed to do a quick utility task at work: Sign a confidential PDF contract or HR form Merge two invoices or delete a blank page from a PDF Decode an authentication JWT t",
       "score": 5,
-      "titleZh": "What Is TypeScript? Explained Simply for Beginners"
+      "titleZh": "Stop Uploading Sensitive Files to Random Websites: How I Built 27 Browser-Only PDF & Developer Tools"
     },
     {
-      "title": "Our .jpg URLs Already Served WebP. We Were Running a Filter That Did Nothing.",
-      "link": "https://dev.to/visen_7809cf1871d161956b0/our-jpg-urls-already-served-webp-we-were-running-a-filter-that-did-nothing-3hnj",
+      "title": "Trust Is the Interface, Privacy Is the Default",
+      "link": "https://dev.to/ameliawb/trust-is-the-interface-privacy-is-the-default-4djh",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 06:14:38 +0000",
-      "summary": "We had a PHP filter that rewrote image URLs from .jpg to .webp on the fly. It ran on every page, every request, and it had been in production for months. This week we found out it did nothing at all —",
+      "date": "Sat, 28 Nov 2026 17:56:10 +0000",
+      "summary": "A black coffee and a lip balm I recently sat down at a café that had no paper menus, only a QR code. I wanted a black coffee. To see the menu, the site asked for my name, date of birth, home address, ",
       "score": 5,
-      "titleZh": "Our .jpg URLs Already Served WebP. We Were Running a Filter That Did Nothing."
+      "titleZh": "Trust Is the Interface, Privacy Is the Default"
     },
     {
-      "title": "Rocket Loader Deferred Our Hero Image and LCP Went the Wrong Way",
-      "link": "https://dev.to/visen_7809cf1871d161956b0/rocket-loader-deferred-our-hero-image-and-lcp-went-the-wrong-way-41jb",
+      "title": "How to Trim Audio for a Mighty Hoopla Video — Free, in Your Browser",
+      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-mighty-hoopla-video-free-in-your-browser-3o36",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 06:14:32 +0000",
-      "summary": "We spent two hours this week chasing a Largest Contentful Paint number that kept getting worse every time we tried to fix it. The culprit was a performance feature that was supposed to help. Our homep",
+      "date": "Sat, 28 Nov 2026 17:53:10 +0000",
+      "summary": "Mighty Hoopla is pure pop joy — big choruses, glitter, and a crowd singing every word. If you recorded a set on your phone, the best 30 seconds deserve their own clip. This guide shows how to trim it ",
       "score": 5,
-      "titleZh": "Rocket Loader Deferred Our Hero Image and LCP Went the Wrong Way"
+      "titleZh": "How to Trim Audio for a Mighty Hoopla Video — Free, in Your Browser"
     },
     {
-      "title": "Stripe \"Invalid API Key provided\": 6 causes and the mistakes that leak your secret key",
-      "link": "https://dev.to/proofforge_live/stripe-invalid-api-key-provided-6-causes-and-the-mistakes-that-leak-your-secret-key-2iji",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 28 Nov 2026 06:14:07 +0000",
-      "summary": "Your Stripe call fails with: StripeAuthenticationError: Invalid API Key provided: sk_live_****xxxx Payments stop, checkout shows a generic error, or it works on your machine and breaks after deploy. T",
-      "score": 5,
-      "titleZh": "Stripe \"Invalid API Key provided\": 6 causes and the mistakes that leak your secret key"
-    },
-    {
-      "title": "Modeling ADU Lot Setbacks, Lot Coverage, and Buildable Envelopes in TypeScript",
-      "link": "https://dev.to/clara_sutton/modeling-adu-lot-setbacks-lot-coverage-and-buildable-envelopes-in-typescript-4lgl",
+      "title": "ParkSense AE — A calmer Dubai SMS parking helper built at 15",
+      "link": "https://dev.to/parksense-ae/parksense-ae-a-calmer-dubai-sms-parking-helper-built-at-15-152n",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 06:13:46 +0000",
-      "summary": "When a homeowner decides to build a backyard Accessory Dwelling Unit (ADU), casita, or in-law suite, the design almost never fails inside the kitchen or bathroom. It fails at the property line. A buye",
+      "date": "Sat, 28 Nov 2026 17:51:20 +0000",
+      "summary": "Hi everyone 👋 I’m Siddhanth, a 15-year-old developer living in Dubai. Every day here, drivers have to look up parking zones, format SMS messages for RTA/Parkin (7275), and keep track of active sessio",
       "score": 5,
-      "titleZh": "Modeling ADU Lot Setbacks, Lot Coverage, and Buildable Envelopes in TypeScript"
+      "titleZh": "ParkSense AE — A calmer Dubai SMS parking helper built at 15"
     },
     {
-      "title": "Why Single-Prompt Token Math Underestimates Production AI Agent Bills by 5x",
-      "link": "https://dev.to/tokenminus/why-single-prompt-token-math-underestimates-production-ai-agent-bills-by-5x-4o8i",
+      "title": "How I Built a Zero-Upload Pixel Art & Animated GIF89a Engine in Vanilla HTML5 Canvas",
+      "link": "https://dev.to/jaxxchen003/how-i-built-a-zero-upload-pixel-art-animated-gif89a-engine-in-vanilla-html5-canvas-1bd3",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 28 Nov 2026 17:51:02 +0000",
+      "summary": "Most online \"image to pixel art\" converters still follow an outdated architecture: upload a user's photo to a backend server, shell out to ImageMagick or Pillow, wait 3 seconds, slap a watermark on it",
+      "score": 5,
+      "titleZh": "How I Built a Zero-Upload Pixel Art & Animated GIF89a Engine in Vanilla HTML5 Canvas"
+    },
+    {
+      "title": "Lucidchart vs. Parametric Browser CAD for Floor Plans: Real Dimension Chains, 3D Views, and $9/$19 One-Time Exports (2026)",
+      "link": "https://dev.to/clara_sutton/lucidchart-vs-parametric-browser-cad-for-floor-plans-real-dimension-chains-3d-views-and-919-4fa7",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 06:13:02 +0000",
-      "summary": "LLM pricing tables look deceptively cheap. In late 2026, entry tiers like GPT-6 Luna and Claude Haiku 5.5 list at $0.10 / $0.50 per million tokens, while balanced workhorses like Claude Sonnet 5.5, GP",
+      "date": "Sat, 28 Nov 2026 17:50:33 +0000",
+      "summary": "Lucidchart is one of the best web apps ever made for system diagrams, swimlanes, and cloud infrastructure charts. Because teams already have it open in Chrome, people frequently reach for Lucidchart's",
       "score": 5,
-      "titleZh": "Why Single-Prompt Token Math Underestimates Production AI Agent Bills by 5x"
+      "titleZh": "Lucidchart vs. Parametric Browser CAD for Floor Plans: Real Dimension Chains, 3D Views, and $9/$19 One-Time Exports (2026)"
     },
     {
-      "title": "Building TVNOON: A Lightweight Sports Streaming Information Platform with Node.js 22, Express 5, and SQLite",
-      "link": "https://dev.to/tvnoon/building-tvnoon-a-lightweight-sports-streaming-information-platform-with-nodejs-22-express-5-30bi",
+      "title": "How to Design SEO-Friendly URLs for Dynamic Game Pages in Next.js",
+      "link": "https://dev.to/hoko_games_02c7ae7ddd3db3/how-to-design-seo-friendly-urls-for-dynamic-game-pages-in-nextjs-3ao4",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 06:10:56 +0000",
-      "summary": "Introduction Building a sports information platform involves more than displaying match schedules. The system needs to organize information from multiple sports, keep match listings updated, and provi",
+      "date": "Sat, 28 Nov 2026 17:49:58 +0000",
+      "summary": "When building a gaming website, one of the challenges developers face is managing thousands of individual game pages while keeping URLs clean, readable, and search-engine friendly. A game page should ",
       "score": 5,
-      "titleZh": "Building TVNOON: A Lightweight Sports Streaming Information Platform with Node.js 22, Express 5, and SQLite"
+      "titleZh": "How to Design SEO-Friendly URLs for Dynamic Game Pages in Next.js"
     },
     {
-      "title": "Unicode Number Fonts in JS & CSS: Surrogate Pairs (U+1D7CE), UTF-8 Byte Caps, and Screen-Reader A11y",
-      "link": "https://dev.to/lht916304584/unicode-number-fonts-in-js-css-surrogate-pairs-u1d7ce-utf-8-byte-caps-and-screen-reader-a11y-h08",
+      "title": "Overtime on a paycheck: why the gross jumps more than the hours suggest",
+      "link": "https://dev.to/mobeenahmedgondal/overtime-on-a-paycheck-why-the-gross-jumps-more-than-the-hours-suggest-4g7i",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 06:06:24 +0000",
-      "summary": "Styling numbers in plain-text environments—changelogs, social bios, CLI output, Discord nicknames, or Markdown tables—often leads developers to reach for Unicode number fonts (𝟮𝟬𝟮𝟲, 𝟚𝟘𝟚𝟞, ①–㊿,",
+      "date": "Sat, 28 Nov 2026 17:49:48 +0000",
+      "summary": "Most hourly workers have had the same surprise. You work a few extra hours in a week, the gross pay on your stub looks much bigger than you expected, and for a moment it feels like a mistake. It usual",
       "score": 5,
-      "titleZh": "Unicode Number Fonts in JS & CSS: Surrogate Pairs (U+1D7CE), UTF-8 Byte Caps, and Screen-Reader A11y"
+      "titleZh": "Overtime on a paycheck: why the gross jumps more than the hours suggest"
+    },
+    {
+      "title": "Microsoft Visio vs. Browser 2D/3D CAD for US Floor Plans: Mac Support, Parametric Walls, and AutoCAD .DXF (2026)",
+      "link": "https://dev.to/clara_sutton/microsoft-visio-vs-browser-2d3d-cad-for-us-floor-plans-mac-support-parametric-walls-and-34cb",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 28 Nov 2026 17:49:04 +0000",
+      "summary": "Microsoft Visio has been the default corporate diagramming app on Windows desktops for decades. If you are building network topologies, process flowcharts, or org charts inside Microsoft 365, Visio do",
+      "score": 5,
+      "titleZh": "Microsoft Visio vs. Browser 2D/3D CAD for US Floor Plans: Mac Support, Parametric Walls, and AutoCAD .DXF (2026)"
+    },
+    {
+      "title": "File Uploads in Next.js App Router: My Experience Integrating Cloudinary (Without Multer)",
+      "link": "https://dev.to/sajal_sahu/file-uploads-in-nextjs-app-router-my-experience-integrating-cloudinary-without-multer-3hn9",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 28 Nov 2026 17:47:33 +0000",
+      "summary": "If you've worked with Node.js and Express, you've probably used Multer at some point to handle file uploads. Recently, while building a blog platform using Next.js App Router, I needed to implement a ",
+      "score": 5,
+      "titleZh": "File Uploads in Next.js App Router: My Experience Integrating Cloudinary (Without Multer)"
     }
   ]
 }
