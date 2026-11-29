@@ -1,10 +1,34 @@
 {
-  "updated": "2026-11-28T17:57:03.981Z",
-  "date": "2026-11-28",
+  "updated": "2026-11-29T05:40:15.842Z",
+  "date": "2026-11-29",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 28 Nov 2026 10:37:40 +0000",
+      "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390",
+      "score": 952,
+      "titleZh": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 28 Nov 2026 11:57:04 +0000",
+      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752",
+      "score": 296,
+      "titleZh": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
+    },
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "link": "https://huggingface.co/blog/video-trainium3",
@@ -102,148 +126,124 @@
       "titleZh": "How Gemini is changing the game for Golden State's organization and fans."
     },
     {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "link": "https://archive95.net/",
+      "source": "HN·前端",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "score": 5,
-      "titleZh": "GPT-6 models demonstrate intrinsic protein-design capabilities"
+      "date": "Sat, 28 Nov 2026 21:17:51 +0000",
+      "summary": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily ",
+      "score": 87,
+      "titleZh": "Show HN: Archive95, an independent archive of the early web"
     },
     {
-      "title": "Searching for distant planets with Astra",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "score": 5,
-      "titleZh": "Searching for distant planets with Astra"
-    },
-    {
-      "title": "Stop Uploading Sensitive Files to Random Websites: How I Built 27 Browser-Only PDF & Developer Tools",
-      "link": "https://dev.to/devtoolsnew/stop-uploading-sensitive-files-to-random-websites-how-i-built-27-browser-only-pdf-developer-tools-1p8g",
+      "title": "TIL a default parameter value runs with the method's this",
+      "link": "https://dev.to/ashokramsi/til-a-default-parameter-value-runs-with-the-methods-this-3a1e",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 17:56:24 +0000",
-      "summary": "Think about the last time you needed to do a quick utility task at work: Sign a confidential PDF contract or HR form Merge two invoices or delete a blank page from a PDF Decode an authentication JWT t",
+      "date": "Sun, 29 Nov 2026 05:37:38 +0000",
+      "summary": "print(content: string, header = this.defaultHeader) { ... } Biome looked at this method and said: you never use this, so make it static or move it out of the class. Do that, and this.defaultHeader sto",
       "score": 5,
-      "titleZh": "Stop Uploading Sensitive Files to Random Websites: How I Built 27 Browser-Only PDF & Developer Tools"
+      "titleZh": "TIL a default parameter value runs with the method's this"
     },
     {
-      "title": "Trust Is the Interface, Privacy Is the Default",
-      "link": "https://dev.to/ameliawb/trust-is-the-interface-privacy-is-the-default-4djh",
-      "source": "Dev.to WebDev",
+      "title": "Chrome Extension Rejections: 8 Causes and Their Fixes",
+      "link": "https://dev.to/extensionbooster/chrome-extension-rejections-8-causes-and-their-fixes-457l",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 17:56:10 +0000",
-      "summary": "A black coffee and a lip balm I recently sat down at a café that had no paper menus, only a QR code. I wanted a black coffee. To see the menu, the site asked for my name, date of birth, home address, ",
+      "date": "Sun, 29 Nov 2026 05:36:35 +0000",
+      "summary": "Originally published on ExtensionBooster. A Chrome extension rejection usually lands days after you hit submit, with a short email that names a policy but not the line of code behind it. The good news",
       "score": 5,
-      "titleZh": "Trust Is the Interface, Privacy Is the Default"
+      "titleZh": "Chrome Extension Rejections: 8 Causes and Their Fixes"
     },
     {
-      "title": "How to Trim Audio for a Mighty Hoopla Video — Free, in Your Browser",
-      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-mighty-hoopla-video-free-in-your-browser-3o36",
-      "source": "Dev.to WebDev",
+      "title": "Export all of your Search Console data with the API before it ages out",
+      "link": "https://dev.to/edgrows_citelity/export-all-of-your-search-console-data-with-the-api-before-it-ages-out-1707",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 17:53:10 +0000",
-      "summary": "Mighty Hoopla is pure pop joy — big choruses, glitter, and a crowd singing every word. If you recorded a set on your phone, the best 30 seconds deserve their own clip. This guide shows how to trim it ",
+      "date": "Sun, 29 Nov 2026 05:34:56 +0000",
+      "summary": "Short answer: query the Search Analytics API one day at a time, with rowLimit: 25000, dataState: \"final\" and a startRow loop, and append each day to a file or table you own. Run it daily. After a year",
       "score": 5,
-      "titleZh": "How to Trim Audio for a Mighty Hoopla Video — Free, in Your Browser"
+      "titleZh": "Export all of your Search Console data with the API before it ages out"
     },
     {
-      "title": "ParkSense AE — A calmer Dubai SMS parking helper built at 15",
-      "link": "https://dev.to/parksense-ae/parksense-ae-a-calmer-dubai-sms-parking-helper-built-at-15-152n",
+      "title": "Free board foot, log scale & stair stringer SVG calculators",
+      "link": "https://dev.to/pengweixin/free-board-foot-log-scale-stair-stringer-svg-calculators-4gmo",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 17:51:20 +0000",
-      "summary": "Hi everyone 👋 I’m Siddhanth, a 15-year-old developer living in Dubai. Every day here, drivers have to look up parking zones, format SMS messages for RTA/Parkin (7275), and keep track of active sessio",
+      "date": "Sun, 29 Nov 2026 05:34:42 +0000",
+      "summary": "Most online woodworking calculators still look like plain HTML tables from 2004: you type in three numbers and get a bare decimal with zero visual confirmation. When you are about to notch a $35 piece",
       "score": 5,
-      "titleZh": "ParkSense AE — A calmer Dubai SMS parking helper built at 15"
+      "titleZh": "Free board foot, log scale & stair stringer SVG calculators"
     },
     {
-      "title": "How I Built a Zero-Upload Pixel Art & Animated GIF89a Engine in Vanilla HTML5 Canvas",
-      "link": "https://dev.to/jaxxchen003/how-i-built-a-zero-upload-pixel-art-animated-gif89a-engine-in-vanilla-html5-canvas-1bd3",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 28 Nov 2026 17:51:02 +0000",
-      "summary": "Most online \"image to pixel art\" converters still follow an outdated architecture: upload a user's photo to a backend server, shell out to ImageMagick or Pillow, wait 3 seconds, slap a watermark on it",
-      "score": 5,
-      "titleZh": "How I Built a Zero-Upload Pixel Art & Animated GIF89a Engine in Vanilla HTML5 Canvas"
-    },
-    {
-      "title": "Lucidchart vs. Parametric Browser CAD for Floor Plans: Real Dimension Chains, 3D Views, and $9/$19 One-Time Exports (2026)",
-      "link": "https://dev.to/clara_sutton/lucidchart-vs-parametric-browser-cad-for-floor-plans-real-dimension-chains-3d-views-and-919-4fa7",
+      "title": "How I Organize a Free HTML5 Games Site So Players Find a Game in Seconds",
+      "link": "https://dev.to/hasibulmawla/how-i-organize-a-free-html5-games-site-so-players-find-a-game-in-seconds-g4h",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 17:50:33 +0000",
-      "summary": "Lucidchart is one of the best web apps ever made for system diagrams, swimlanes, and cloud infrastructure charts. Because teams already have it open in Chrome, people frequently reach for Lucidchart's",
+      "date": "Sun, 29 Nov 2026 05:29:19 +0000",
+      "summary": "I run Tongport, a free HTML5 games site, and the question people ask me most is not about the games. It is about how anyone is supposed to find one. That is a fair question. A games site lives or dies",
       "score": 5,
-      "titleZh": "Lucidchart vs. Parametric Browser CAD for Floor Plans: Real Dimension Chains, 3D Views, and $9/$19 One-Time Exports (2026)"
+      "titleZh": "How I Organize a Free HTML5 Games Site So Players Find a Game in Seconds"
     },
     {
-      "title": "How to Design SEO-Friendly URLs for Dynamic Game Pages in Next.js",
-      "link": "https://dev.to/hoko_games_02c7ae7ddd3db3/how-to-design-seo-friendly-urls-for-dynamic-game-pages-in-nextjs-3ao4",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 28 Nov 2026 17:49:58 +0000",
-      "summary": "When building a gaming website, one of the challenges developers face is managing thousands of individual game pages while keeping URLs clean, readable, and search-engine friendly. A game page should ",
-      "score": 5,
-      "titleZh": "How to Design SEO-Friendly URLs for Dynamic Game Pages in Next.js"
-    },
-    {
-      "title": "Overtime on a paycheck: why the gross jumps more than the hours suggest",
-      "link": "https://dev.to/mobeenahmedgondal/overtime-on-a-paycheck-why-the-gross-jumps-more-than-the-hours-suggest-4g7i",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 28 Nov 2026 17:49:48 +0000",
-      "summary": "Most hourly workers have had the same surprise. You work a few extra hours in a week, the gross pay on your stub looks much bigger than you expected, and for a moment it feels like a mistake. It usual",
-      "score": 5,
-      "titleZh": "Overtime on a paycheck: why the gross jumps more than the hours suggest"
-    },
-    {
-      "title": "Microsoft Visio vs. Browser 2D/3D CAD for US Floor Plans: Mac Support, Parametric Walls, and AutoCAD .DXF (2026)",
-      "link": "https://dev.to/clara_sutton/microsoft-visio-vs-browser-2d3d-cad-for-us-floor-plans-mac-support-parametric-walls-and-34cb",
+      "title": "How do you price a change request? New work + knock-on rework + timeline cost",
+      "link": "https://dev.to/moarfaj/how-do-you-price-a-change-request-new-work-knock-on-rework-timeline-cost-3p11",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 17:49:04 +0000",
-      "summary": "Microsoft Visio has been the default corporate diagramming app on Windows desktops for decades. If you are building network topologies, process flowcharts, or org charts inside Microsoft 365, Visio do",
+      "date": "Sun, 29 Nov 2026 05:28:19 +0000",
+      "summary": "To price a change request, add the hours for the new work to the hours of rework it causes in already-finished work, multiply by your rate, then add any timeline cost: (new_work_hours + knock_on_rewor",
       "score": 5,
-      "titleZh": "Microsoft Visio vs. Browser 2D/3D CAD for US Floor Plans: Mac Support, Parametric Walls, and AutoCAD .DXF (2026)"
+      "titleZh": "How do you price a change request? New work + knock-on rework + timeline cost"
     },
     {
-      "title": "File Uploads in Next.js App Router: My Experience Integrating Cloudinary (Without Multer)",
-      "link": "https://dev.to/sajal_sahu/file-uploads-in-nextjs-app-router-my-experience-integrating-cloudinary-without-multer-3hn9",
-      "source": "Dev.to TS",
+      "title": "How to Trim Audio for a Reload Festival Video — Free, in Your Browser",
+      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-reload-festival-video-free-in-your-browser-5bc9",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 17:47:33 +0000",
-      "summary": "If you've worked with Node.js and Express, you've probably used Multer at some point to handle file uploads. Recently, while building a blog platform using Next.js App Router, I needed to implement a ",
+      "date": "Sun, 29 Nov 2026 05:27:39 +0000",
+      "summary": "Intro: Festival videos live or die by their soundtrack. If you filmed a set at Reload Festival and the audio runs long, has dead air before the first riff, or trails off after the encore, you can fix ",
       "score": 5,
-      "titleZh": "File Uploads in Next.js App Router: My Experience Integrating Cloudinary (Without Multer)"
+      "titleZh": "How to Trim Audio for a Reload Festival Video — Free, in Your Browser"
+    },
+    {
+      "title": "Is a demo admin account still live in your AI-built app",
+      "link": "https://dev.to/proofforge_live/is-a-demo-admin-account-still-live-in-your-ai-built-app-1cep",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 29 Nov 2026 05:27:05 +0000",
+      "summary": "You ask your AI builder for a quick admin panel. It adds a seed user so you can log in and test: admin@example.com with the password \"admin123\". The app works. You ship it. Weeks later that test accou",
+      "score": 5,
+      "titleZh": "Is a demo admin account still live in your AI-built app"
+    },
+    {
+      "title": "Zero-Rematch Double Elimination, Berger Round-Robin & Rotating-Partner Sit-Out Algorithms in TypeScript",
+      "link": "https://dev.to/lht916304584/zero-rematch-double-elimination-berger-round-robin-rotating-partner-sit-out-algorithms-in-5hh3",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 29 Nov 2026 05:22:04 +0000",
+      "summary": "Building a browser-first tournament and court scheduler looks deceptively simple until real-world club edge cases hit: 12 teams showing up for a 16-slot knockout draw, Double Elimination losers collid",
+      "score": 5,
+      "titleZh": "Zero-Rematch Double Elimination, Berger Round-Robin & Rotating-Partner Sit-Out Algorithms in TypeScript"
     }
   ]
 }
