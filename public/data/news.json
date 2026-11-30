@@ -1,249 +1,249 @@
 {
-  "updated": "2026-11-30T06:13:38.435Z",
+  "updated": "2026-11-30T23:06:53.715Z",
   "date": "2026-11-30",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sun, 29 Nov 2026 23:39:37 +0000",
-      "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649",
-      "score": 261,
-      "titleZh": "Claude and I found a dwarf planet candidate"
-    },
-    {
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 24 Nov 2026 21:49:50 +0000",
-      "summary": "Article URL: https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot Comments URL: https://news.ycombinator.com/item?id=50635246",
-      "score": 87,
-      "titleZh": "New York Ban AI Chatbot Toys for 5 Years"
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "link": "https://huggingface.co/blog/video-trainium3",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "date": "Mon, 30 Nov 2026 22:15:02 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+      "titleZh": "State of Open Source on Hugging Face: Fall 2026"
     },
     {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 26 Nov 2026 11:37:17 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 26 Nov 2026 05:05:36 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference"
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "link": "https://huggingface.co/blog/training-swarms",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 26 Nov 2026 00:00:00 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
-    },
-    {
-      "title": "Where scientists draw the line on AI agents",
-      "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 25 Nov 2026 18:52:55 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Where scientists draw the line on AI agents"
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 25 Nov 2026 10:22:09 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "An Indic Voice Agent with CUGA"
-    },
-    {
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 25 Nov 2026 00:00:00 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
-    },
-    {
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "title": "How agents are reshaping software engineering",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "date": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "score": 5,
-      "titleZh": "How Gemini is changing the game for Golden State's organization and fans."
+      "titleZh": "How agents are reshaping software engineering"
     },
     {
-      "title": "The ear is the seam nobody checks",
-      "link": "https://dev.to/freeaigenerator_ai/the-ear-is-the-seam-nobody-checks-2m4l",
-      "source": "Dev.to WebDev",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "link": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "HuggingFace",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Mon, 30 Nov 2026 06:08:58 +0000",
-      "summary": "Most face-swap reviews start at the jaw. The jaw is the obvious boundary: it is where the mask edge sits, where skin tone changes, where a shadow that belonged to one face gets left behind on another.",
+      "date": "Mon, 30 Nov 2026 16:17:39 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "The ear is the seam nobody checks"
+      "titleZh": "Introducing Olmicro: Small, efficient hybrid models built in the open"
     },
     {
-      "title": "Restart a CSS animation",
-      "link": "https://dev.to/websgeek_dev/restart-a-css-animation-4347",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 30 Nov 2026 15:10:01 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "score": 5,
+      "titleZh": "We're rolling out a new model training control for Search Services History."
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "link": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 30 Nov 2026 13:56:10 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "AutoFA: Towards Targeted AI Improvement"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 30 Nov 2026 11:16:32 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "Edge AI in wonderland"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "score": 5,
+      "titleZh": "Netomi unlocks the agentic web for the enterprise"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "score": 5,
+      "titleZh": "People must remain in control of the future"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "score": 5,
+      "titleZh": "Smart Biz iT builds a cyber coach for small businesses with dots"
+    },
+    {
+      "title": "Testing Manifest V3 Extensions End-to-End in Real Chrome and Firefox (Puppeteer + WebDriver BiDi)",
+      "link": "https://dev.to/larkandlever/testing-manifest-v3-extensions-end-to-end-in-real-chrome-and-firefox-puppeteer-webdriver-bidi-7i3",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 06:08:14 +0000",
-      "summary": "The original has interactive demos you can play with: https://websgeek.com/restart-css-animation You have a CSS animation tied to a class. Something happens — a click, a new item — and you want the an",
+      "date": "Mon, 30 Nov 2026 23:02:06 +0000",
+      "summary": "Unit-testing pure planner functions with mocked chrome.* APIs only proves your logic matches your assumptions. The real bugs in Manifest V3 extensions happen at the browser boundary: onInstalled racin",
       "score": 5,
-      "titleZh": "Restart a CSS animation"
+      "titleZh": "Testing Manifest V3 Extensions End-to-End in Real Chrome and Firefox (Puppeteer + WebDriver BiDi)"
     },
     {
-      "title": "pCloud Pass: Your Password Manager Holds Every Login for Your Site. What Happens When It Gets Hacked?",
-      "link": "https://dev.to/hackerme/pcloud-pass-your-password-manager-holds-every-login-for-your-site-what-happens-when-it-gets-mgo",
+      "title": "What's the best CMS for enterprises with AI functionality?",
+      "link": "https://dev.to/onedigitalagency/whats-the-best-cms-for-enterprises-with-ai-functionality-55c0",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 06:08:06 +0000",
-      "summary": "Many small site owners keep their hosting, domain, CMS admin and email logins in a password manager. On 27 November 2026, pCloud confirmed a cyberattack on pCloud Pass, its password manager. At first,",
+      "date": "Mon, 30 Nov 2026 22:59:06 +0000",
+      "summary": "The best CMS for enterprises with AI functionality is one that puts AI inside the publishing workflow (drafting, SEO scoring, scheduling, and approvals) rather than bolting it on as a separate tool. W",
       "score": 5,
-      "titleZh": "pCloud Pass: Your Password Manager Holds Every Login for Your Site. What Happens When It Gets Hacked?"
+      "titleZh": "What's the best CMS for enterprises with AI functionality?"
     },
     {
-      "title": "12 Website Security Tips",
-      "link": "https://dev.to/adrian_rolex_363888578ea9/12-website-security-tips-1edk",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 30 Nov 2026 06:07:52 +0000",
-      "summary": "While larger companies are often targeted by hackers, smaller businesses and start-ups can also be of interest. Poorly maintained and insecure websites can be easily accessed by hackers. Companies fac",
-      "score": 5,
-      "titleZh": "12 Website Security Tips"
-    },
-    {
-      "title": "WhatsApp OTP in Production: Authentication Templates, Autofill, Time-to-Live and SMS Fallback",
-      "link": "https://dev.to/wapgrowai_org/whatsapp-otp-in-production-authentication-templates-autofill-time-to-live-and-sms-fallback-43a",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 30 Nov 2026 06:05:53 +0000",
-      "summary": "Sending a login code over WhatsApp looks like one API call. Getting it right in production is a dozen small decisions: which template button to use and on which phones it works, how long Meta should k",
-      "score": 5,
-      "titleZh": "WhatsApp OTP in Production: Authentication Templates, Autofill, Time-to-Live and SMS Fallback"
-    },
-    {
-      "title": "How to Validate JSON-LD Schema Before Deployment",
-      "link": "https://dev.to/seoglintofficial/how-to-validate-json-ld-schema-before-deployment-39e2",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 30 Nov 2026 06:04:49 +0000",
-      "summary": "Structured data breaks quietly. A stray comma does not crash your site, it just makes the markup unreadable. Here is a short routine to validate JSON-LD and fix schema markup errors before you deploy.",
-      "score": 5,
-      "titleZh": "How to Validate JSON-LD Schema Before Deployment"
-    },
-    {
-      "title": "TypeScript `OptionalChain` Narrowing in 2026: Why `?.` Does Not Always Narrow the Way You Think It Does",
-      "link": "https://dev.to/jsmanifest/typescript-optionalchain-narrowing-in-2026-why-does-not-always-narrow-the-way-you-think-it-k7m",
+      "title": "Launching DecoMyTree for Dec 1: 3D Wish Trees, 24-Door Advent Calendar & Secret Santa in One Link",
+      "link": "https://dev.to/13480502615/launching-decomytree-for-dec-1-3d-wish-trees-24-door-advent-calendar-secret-santa-in-one-link-4h84",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 06:03:57 +0000",
-      "summary": "TypeScript OptionalChain Narrowing in 2026: Why ?. Does Not Always Narrow the Way You Think It Does This article was written with the assistance of AI, under human supervision and review. Optional cha",
+      "date": "Mon, 30 Nov 2026 22:58:33 +0000",
+      "summary": "December 1 is here—meaning Advent Calendar Door #1 just unlocked! 🎄✨ We built DecoMyTree as a cozy, browser-native 3D holiday hub where friend groups, families, and remote teams can spin up a glowing",
       "score": 5,
-      "titleZh": "TypeScript `OptionalChain` Narrowing in 2026: Why `?.` Does Not Always Narrow the Way You Think It Does"
+      "titleZh": "Launching DecoMyTree for Dec 1: 3D Wish Trees, 24-Door Advent Calendar & Secret Santa in One Link"
     },
     {
-      "title": "I let AI agents add 100+ game features to games they'd never seen. A lot of the bugs were mine.",
-      "link": "https://dev.to/lucemia/i-let-ai-agents-add-100-game-features-to-games-theyd-never-seen-a-lot-of-the-bugs-were-mine-f0b",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 30 Nov 2026 06:03:27 +0000",
-      "summary": "You ask your coding agent for \"damage numbers that pop out of the enemy\". It says done. Then the numbers float next to the wrong unit, the turn loop freezes, or the game's own autoplay can't finish a ",
-      "score": 5,
-      "titleZh": "I let AI agents add 100+ game features to games they'd never seen. A lot of the bugs were mine."
-    },
-    {
-      "title": "Ticktoon – Canvas + WebCodecs video renderer for AI",
-      "link": "https://dev.to/shidongdi/ticktoon-canvas-webcodecs-video-renderer-for-ai-m1a",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 30 Nov 2026 06:01:47 +0000",
-      "summary": "Programmatic video, rendered in the browser. No FFmpeg, no per-frame screenshots. One function tick(t): give it a time, synchronously get that frame. Preview and export call the same function. Ticktoo",
-      "score": 5,
-      "titleZh": "Ticktoon – Canvas + WebCodecs video renderer for AI"
-    },
-    {
-      "title": "How to Add Products to Your Shopify Store (Step by Step)",
-      "link": "https://dev.to/kushkrg/how-to-add-products-to-your-shopify-store-step-by-step-3cc7",
+      "title": "How to Trim Audio for a Südtirol Jazz Festival Video — Free, in Your Browser",
+      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-sudtirol-jazz-festival-video-free-in-your-browser-34jo",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 06:01:46 +0000",
-      "summary": "Originally published on CodingCush. Adding a product to Shopify is easier than most beginners expect. If you can fill in a form, you can add a product, because that is almost all it is: one form with ",
+      "date": "Mon, 30 Nov 2026 22:55:23 +0000",
+      "summary": "A Südtirol Jazz Festival set in the mountains of South Tyrol can stretch for hours — open-air stages, long improvisations, and the chatter of a crowd between songs. If you only want the best two minut",
       "score": 5,
-      "titleZh": "How to Add Products to Your Shopify Store (Step by Step)"
+      "titleZh": "How to Trim Audio for a Südtirol Jazz Festival Video — Free, in Your Browser"
+    },
+    {
+      "title": "How I Built a Lightweight Kanban CRM Inside Gmail (Without Bloated Software)",
+      "link": "https://dev.to/laxsaj/how-i-built-a-lightweight-kanban-crm-inside-gmail-without-bloated-software-5ee",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 30 Nov 2026 22:51:47 +0000",
+      "summary": "Managing client leads and follow-ups inside Gmail usually turns into a mess of labels, starred emails, and external spreadsheets. Most traditional CRMs feel way too heavy when all you really want is a",
+      "score": 5,
+      "titleZh": "How I Built a Lightweight Kanban CRM Inside Gmail (Without Bloated Software)"
+    },
+    {
+      "title": "Bots hammered our search box and took the site down. The fix was 5 lines of PHP and one nginx number.",
+      "link": "https://dev.to/uliandim/bots-hammered-our-search-box-and-took-the-site-down-the-fix-was-5-lines-of-php-and-one-nginx-2aa4",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 30 Nov 2026 22:48:21 +0000",
+      "summary": "I run a small Bulgarian website that sells study materials for school. It has about 1,200 visitors a week, a Symfony API on MySQL (RDS), a Next.js front end, and Cloudflare in front of everything. It'",
+      "score": 5,
+      "titleZh": "Bots hammered our search box and took the site down. The fix was 5 lines of PHP and one nginx number."
+    },
+    {
+      "title": "You Want to Build a Site for Users Looking for Where to Watch Avengers: Doomsday and Other Movies",
+      "link": "https://dev.to/vax0147/you-want-to-build-a-site-for-users-looking-for-where-to-watch-avengers-doomsday-and-other-movies-25l0",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 30 Nov 2026 22:47:59 +0000",
+      "summary": "Constructing a web-based movie discovery and streaming platform requires a precise technical stack that balances media processing efficiency with search engine visibility. When users search for where ",
+      "score": 5,
+      "titleZh": "You Want to Build a Site for Users Looking for Where to Watch Avengers: Doomsday and Other Movies"
+    },
+    {
+      "title": "Two Silent Margin Killers in SaaS: Naive Stripe Fee Markups & AWS S3 Egress Math",
+      "link": "https://dev.to/saad_elfallah_e2fa8bc1683/two-silent-margin-killers-in-saas-naive-stripe-fee-markups-aws-s3-egress-math-4g9",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 30 Nov 2026 22:46:45 +0000",
+      "summary": "Founders and indie hackers obsess over top-line MRR while leaking thousands of dollars in unit-economics rounding errors and cloud exit fees. Here is the exact math behind two of the most common leaks",
+      "score": 5,
+      "titleZh": "Two Silent Margin Killers in SaaS: Naive Stripe Fee Markups & AWS S3 Egress Math"
+    },
+    {
+      "title": "I built a small no-server web app: 12 everyday answers become a story about your next 10 years",
+      "link": "https://dev.to/lifeforecast/i-built-a-small-no-server-web-app-12-everyday-answers-become-a-story-about-your-next-10-years-25jp",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 30 Nov 2026 22:29:52 +0000",
+      "summary": "I'm not a developer. I built this small static app with AI because I wanted a birthday-card kind of toy: something that takes a dozen ordinary answers about your life and gives back a story you could ",
+      "score": 5,
+      "titleZh": "I built a small no-server web app: 12 everyday answers become a story about your next 10 years"
+    },
+    {
+      "title": "Your AI built the app. Here are two free tools to see — and fix — the holes it shipped with.",
+      "link": "https://dev.to/counterkit/your-ai-built-the-app-here-are-two-free-tools-to-see-and-fix-the-holes-it-shipped-with-4c4",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 30 Nov 2026 22:17:01 +0000",
+      "summary": "AI builders — AI Studio, Bolt, Lovable, Cursor — will happily generate a working app on top of Firestore rules that let anyone on the internet read, change, or delete your entire database. The most co",
+      "score": 5,
+      "titleZh": "Your AI built the app. Here are two free tools to see — and fix — the holes it shipped with."
     }
   ]
 }
