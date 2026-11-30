@@ -1,33 +1,33 @@
 {
-  "updated": "2026-11-29T05:40:15.842Z",
-  "date": "2026-11-29",
+  "updated": "2026-11-30T06:13:38.435Z",
+  "date": "2026-11-30",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Claude and I found a dwarf planet candidate",
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "HN·AI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 28 Nov 2026 10:37:40 +0000",
-      "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390",
-      "score": 952,
-      "titleZh": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+      "date": "Sun, 29 Nov 2026 23:39:37 +0000",
+      "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649",
+      "score": 261,
+      "titleZh": "Claude and I found a dwarf planet candidate"
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
       "source": "HN·AI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 28 Nov 2026 11:57:04 +0000",
-      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752",
-      "score": 296,
-      "titleZh": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
+      "date": "Tue, 24 Nov 2026 21:49:50 +0000",
+      "summary": "Article URL: https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot Comments URL: https://news.ycombinator.com/item?id=50635246",
+      "score": 87,
+      "titleZh": "New York Ban AI Chatbot Toys for 5 Years"
     },
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -126,124 +126,124 @@
       "titleZh": "How Gemini is changing the game for Golden State's organization and fans."
     },
     {
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "link": "https://archive95.net/",
-      "source": "HN·前端",
+      "title": "The ear is the seam nobody checks",
+      "link": "https://dev.to/freeaigenerator_ai/the-ear-is-the-seam-nobody-checks-2m4l",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 28 Nov 2026 21:17:51 +0000",
-      "summary": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily ",
-      "score": 87,
-      "titleZh": "Show HN: Archive95, an independent archive of the early web"
+      "date": "Mon, 30 Nov 2026 06:08:58 +0000",
+      "summary": "Most face-swap reviews start at the jaw. The jaw is the obvious boundary: it is where the mask edge sits, where skin tone changes, where a shadow that belonged to one face gets left behind on another.",
+      "score": 5,
+      "titleZh": "The ear is the seam nobody checks"
     },
     {
-      "title": "TIL a default parameter value runs with the method's this",
-      "link": "https://dev.to/ashokramsi/til-a-default-parameter-value-runs-with-the-methods-this-3a1e",
+      "title": "Restart a CSS animation",
+      "link": "https://dev.to/websgeek_dev/restart-a-css-animation-4347",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 29 Nov 2026 05:37:38 +0000",
-      "summary": "print(content: string, header = this.defaultHeader) { ... } Biome looked at this method and said: you never use this, so make it static or move it out of the class. Do that, and this.defaultHeader sto",
+      "date": "Mon, 30 Nov 2026 06:08:14 +0000",
+      "summary": "The original has interactive demos you can play with: https://websgeek.com/restart-css-animation You have a CSS animation tied to a class. Something happens — a click, a new item — and you want the an",
       "score": 5,
-      "titleZh": "TIL a default parameter value runs with the method's this"
+      "titleZh": "Restart a CSS animation"
     },
     {
-      "title": "Chrome Extension Rejections: 8 Causes and Their Fixes",
-      "link": "https://dev.to/extensionbooster/chrome-extension-rejections-8-causes-and-their-fixes-457l",
-      "source": "Dev.to JS",
+      "title": "pCloud Pass: Your Password Manager Holds Every Login for Your Site. What Happens When It Gets Hacked?",
+      "link": "https://dev.to/hackerme/pcloud-pass-your-password-manager-holds-every-login-for-your-site-what-happens-when-it-gets-mgo",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 29 Nov 2026 05:36:35 +0000",
-      "summary": "Originally published on ExtensionBooster. A Chrome extension rejection usually lands days after you hit submit, with a short email that names a policy but not the line of code behind it. The good news",
+      "date": "Mon, 30 Nov 2026 06:08:06 +0000",
+      "summary": "Many small site owners keep their hosting, domain, CMS admin and email logins in a password manager. On 27 November 2026, pCloud confirmed a cyberattack on pCloud Pass, its password manager. At first,",
       "score": 5,
-      "titleZh": "Chrome Extension Rejections: 8 Causes and Their Fixes"
+      "titleZh": "pCloud Pass: Your Password Manager Holds Every Login for Your Site. What Happens When It Gets Hacked?"
     },
     {
-      "title": "Export all of your Search Console data with the API before it ages out",
-      "link": "https://dev.to/edgrows_citelity/export-all-of-your-search-console-data-with-the-api-before-it-ages-out-1707",
-      "source": "Dev.to JS",
+      "title": "12 Website Security Tips",
+      "link": "https://dev.to/adrian_rolex_363888578ea9/12-website-security-tips-1edk",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 29 Nov 2026 05:34:56 +0000",
-      "summary": "Short answer: query the Search Analytics API one day at a time, with rowLimit: 25000, dataState: \"final\" and a startRow loop, and append each day to a file or table you own. Run it daily. After a year",
+      "date": "Mon, 30 Nov 2026 06:07:52 +0000",
+      "summary": "While larger companies are often targeted by hackers, smaller businesses and start-ups can also be of interest. Poorly maintained and insecure websites can be easily accessed by hackers. Companies fac",
       "score": 5,
-      "titleZh": "Export all of your Search Console data with the API before it ages out"
+      "titleZh": "12 Website Security Tips"
     },
     {
-      "title": "Free board foot, log scale & stair stringer SVG calculators",
-      "link": "https://dev.to/pengweixin/free-board-foot-log-scale-stair-stringer-svg-calculators-4gmo",
+      "title": "WhatsApp OTP in Production: Authentication Templates, Autofill, Time-to-Live and SMS Fallback",
+      "link": "https://dev.to/wapgrowai_org/whatsapp-otp-in-production-authentication-templates-autofill-time-to-live-and-sms-fallback-43a",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 29 Nov 2026 05:34:42 +0000",
-      "summary": "Most online woodworking calculators still look like plain HTML tables from 2004: you type in three numbers and get a bare decimal with zero visual confirmation. When you are about to notch a $35 piece",
+      "date": "Mon, 30 Nov 2026 06:05:53 +0000",
+      "summary": "Sending a login code over WhatsApp looks like one API call. Getting it right in production is a dozen small decisions: which template button to use and on which phones it works, how long Meta should k",
       "score": 5,
-      "titleZh": "Free board foot, log scale & stair stringer SVG calculators"
+      "titleZh": "WhatsApp OTP in Production: Authentication Templates, Autofill, Time-to-Live and SMS Fallback"
     },
     {
-      "title": "How I Organize a Free HTML5 Games Site So Players Find a Game in Seconds",
-      "link": "https://dev.to/hasibulmawla/how-i-organize-a-free-html5-games-site-so-players-find-a-game-in-seconds-g4h",
+      "title": "How to Validate JSON-LD Schema Before Deployment",
+      "link": "https://dev.to/seoglintofficial/how-to-validate-json-ld-schema-before-deployment-39e2",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 29 Nov 2026 05:29:19 +0000",
-      "summary": "I run Tongport, a free HTML5 games site, and the question people ask me most is not about the games. It is about how anyone is supposed to find one. That is a fair question. A games site lives or dies",
+      "date": "Mon, 30 Nov 2026 06:04:49 +0000",
+      "summary": "Structured data breaks quietly. A stray comma does not crash your site, it just makes the markup unreadable. Here is a short routine to validate JSON-LD and fix schema markup errors before you deploy.",
       "score": 5,
-      "titleZh": "How I Organize a Free HTML5 Games Site So Players Find a Game in Seconds"
+      "titleZh": "How to Validate JSON-LD Schema Before Deployment"
     },
     {
-      "title": "How do you price a change request? New work + knock-on rework + timeline cost",
-      "link": "https://dev.to/moarfaj/how-do-you-price-a-change-request-new-work-knock-on-rework-timeline-cost-3p11",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 29 Nov 2026 05:28:19 +0000",
-      "summary": "To price a change request, add the hours for the new work to the hours of rework it causes in already-finished work, multiply by your rate, then add any timeline cost: (new_work_hours + knock_on_rewor",
-      "score": 5,
-      "titleZh": "How do you price a change request? New work + knock-on rework + timeline cost"
-    },
-    {
-      "title": "How to Trim Audio for a Reload Festival Video — Free, in Your Browser",
-      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-reload-festival-video-free-in-your-browser-5bc9",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 29 Nov 2026 05:27:39 +0000",
-      "summary": "Intro: Festival videos live or die by their soundtrack. If you filmed a set at Reload Festival and the audio runs long, has dead air before the first riff, or trails off after the encore, you can fix ",
-      "score": 5,
-      "titleZh": "How to Trim Audio for a Reload Festival Video — Free, in Your Browser"
-    },
-    {
-      "title": "Is a demo admin account still live in your AI-built app",
-      "link": "https://dev.to/proofforge_live/is-a-demo-admin-account-still-live-in-your-ai-built-app-1cep",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 29 Nov 2026 05:27:05 +0000",
-      "summary": "You ask your AI builder for a quick admin panel. It adds a seed user so you can log in and test: admin@example.com with the password \"admin123\". The app works. You ship it. Weeks later that test accou",
-      "score": 5,
-      "titleZh": "Is a demo admin account still live in your AI-built app"
-    },
-    {
-      "title": "Zero-Rematch Double Elimination, Berger Round-Robin & Rotating-Partner Sit-Out Algorithms in TypeScript",
-      "link": "https://dev.to/lht916304584/zero-rematch-double-elimination-berger-round-robin-rotating-partner-sit-out-algorithms-in-5hh3",
+      "title": "TypeScript `OptionalChain` Narrowing in 2026: Why `?.` Does Not Always Narrow the Way You Think It Does",
+      "link": "https://dev.to/jsmanifest/typescript-optionalchain-narrowing-in-2026-why-does-not-always-narrow-the-way-you-think-it-k7m",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 29 Nov 2026 05:22:04 +0000",
-      "summary": "Building a browser-first tournament and court scheduler looks deceptively simple until real-world club edge cases hit: 12 teams showing up for a 16-slot knockout draw, Double Elimination losers collid",
+      "date": "Mon, 30 Nov 2026 06:03:57 +0000",
+      "summary": "TypeScript OptionalChain Narrowing in 2026: Why ?. Does Not Always Narrow the Way You Think It Does This article was written with the assistance of AI, under human supervision and review. Optional cha",
       "score": 5,
-      "titleZh": "Zero-Rematch Double Elimination, Berger Round-Robin & Rotating-Partner Sit-Out Algorithms in TypeScript"
+      "titleZh": "TypeScript `OptionalChain` Narrowing in 2026: Why `?.` Does Not Always Narrow the Way You Think It Does"
+    },
+    {
+      "title": "I let AI agents add 100+ game features to games they'd never seen. A lot of the bugs were mine.",
+      "link": "https://dev.to/lucemia/i-let-ai-agents-add-100-game-features-to-games-theyd-never-seen-a-lot-of-the-bugs-were-mine-f0b",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 30 Nov 2026 06:03:27 +0000",
+      "summary": "You ask your coding agent for \"damage numbers that pop out of the enemy\". It says done. Then the numbers float next to the wrong unit, the turn loop freezes, or the game's own autoplay can't finish a ",
+      "score": 5,
+      "titleZh": "I let AI agents add 100+ game features to games they'd never seen. A lot of the bugs were mine."
+    },
+    {
+      "title": "Ticktoon – Canvas + WebCodecs video renderer for AI",
+      "link": "https://dev.to/shidongdi/ticktoon-canvas-webcodecs-video-renderer-for-ai-m1a",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 30 Nov 2026 06:01:47 +0000",
+      "summary": "Programmatic video, rendered in the browser. No FFmpeg, no per-frame screenshots. One function tick(t): give it a time, synchronously get that frame. Preview and export call the same function. Ticktoo",
+      "score": 5,
+      "titleZh": "Ticktoon – Canvas + WebCodecs video renderer for AI"
+    },
+    {
+      "title": "How to Add Products to Your Shopify Store (Step by Step)",
+      "link": "https://dev.to/kushkrg/how-to-add-products-to-your-shopify-store-step-by-step-3cc7",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 30 Nov 2026 06:01:46 +0000",
+      "summary": "Originally published on CodingCush. Adding a product to Shopify is easier than most beginners expect. If you can fill in a form, you can add a product, because that is almost all it is: one form with ",
+      "score": 5,
+      "titleZh": "How to Add Products to Your Shopify Store (Step by Step)"
     }
   ]
 }
