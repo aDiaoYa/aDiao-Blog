@@ -1,10 +1,106 @@
 {
-  "updated": "2026-11-30T23:06:53.715Z",
-  "date": "2026-11-30",
+  "updated": "2026-12-01T14:19:05.024Z",
+  "date": "2026-12-01",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "link": "https://arxiv.org/abs/2611.35062",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relatio",
+      "score": 5,
+      "titleZh": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds"
+    },
+    {
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "link": "https://arxiv.org/abs/2611.35069",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched stat",
+      "score": 5,
+      "titleZh": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner"
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "link": "https://arxiv.org/abs/2611.35150",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-depend",
+      "score": 5,
+      "titleZh": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems"
+    },
+    {
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "link": "https://arxiv.org/abs/2611.35156",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfe",
+      "score": 5,
+      "titleZh": "A Preregistered Replication of TreeOPSD on Qwen3-4B"
+    },
+    {
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "link": "https://arxiv.org/abs/2611.35158",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or ",
+      "score": 5,
+      "titleZh": "Alphabet-Sequence Analogical Reasoning Across Large Language Models"
+    },
+    {
+      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+      "link": "https://arxiv.org/abs/2611.35160",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-wor",
+      "score": 5,
+      "titleZh": "ForecastBench-Sim: Forecasting Simulated Worlds"
+    },
+    {
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "link": "https://arxiv.org/abs/2611.35183",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment i",
+      "score": 5,
+      "titleZh": "Silicon Formalism: Rules, Standards, and Judge AI"
+    },
+    {
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "link": "https://arxiv.org/abs/2611.35187",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluat",
+      "score": 5,
+      "titleZh": "Judge AI: A Case-Study of Large Language Models as Judges"
+    },
     {
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -30,220 +126,124 @@
       "titleZh": "How agents are reshaping software engineering"
     },
     {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "link": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 16:17:39 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Introducing Olmicro: Small, efficient hybrid models built in the open"
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 15:10:01 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 15:00:00 +0000",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "score": 5,
-      "titleZh": "We're rolling out a new model training control for Search Services History."
-    },
-    {
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 13:56:10 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "AutoFA: Towards Targeted AI Improvement"
-    },
-    {
-      "title": "Edge AI in wonderland",
-      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 11:16:32 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Edge AI in wonderland"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "score": 5,
-      "titleZh": "Netomi unlocks the agentic web for the enterprise"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "score": 5,
-      "titleZh": "People must remain in control of the future"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "score": 5,
-      "titleZh": "Smart Biz iT builds a cyber coach for small businesses with dots"
-    },
-    {
-      "title": "Testing Manifest V3 Extensions End-to-End in Real Chrome and Firefox (Puppeteer + WebDriver BiDi)",
-      "link": "https://dev.to/larkandlever/testing-manifest-v3-extensions-end-to-end-in-real-chrome-and-firefox-puppeteer-webdriver-bidi-7i3",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 30 Nov 2026 23:02:06 +0000",
-      "summary": "Unit-testing pure planner functions with mocked chrome.* APIs only proves your logic matches your assumptions. The real bugs in Manifest V3 extensions happen at the browser boundary: onInstalled racin",
-      "score": 5,
-      "titleZh": "Testing Manifest V3 Extensions End-to-End in Real Chrome and Firefox (Puppeteer + WebDriver BiDi)"
-    },
-    {
-      "title": "What's the best CMS for enterprises with AI functionality?",
-      "link": "https://dev.to/onedigitalagency/whats-the-best-cms-for-enterprises-with-ai-functionality-55c0",
+      "title": "Paginating a résumé in the browser so the PDF matches the preview",
+      "link": "https://dev.to/bestkolobok/paginating-a-resume-in-the-browser-so-the-pdf-matches-the-preview-76h",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 22:59:06 +0000",
-      "summary": "The best CMS for enterprises with AI functionality is one that puts AI inside the publishing workflow (drafting, SEO scoring, scheduling, and approvals) rather than bolting it on as a separate tool. W",
+      "date": "Tue, 01 Dec 2026 14:18:54 +0000",
+      "summary": "I build Fayna, a job-search workspace where each application gets its own résumé and cover letter. People edit a résumé on the left and watch it as real A4 pages on the right. Whatever they see there ",
       "score": 5,
-      "titleZh": "What's the best CMS for enterprises with AI functionality?"
+      "titleZh": "Paginating a résumé in the browser so the PDF matches the preview"
     },
     {
-      "title": "Launching DecoMyTree for Dec 1: 3D Wish Trees, 24-Door Advent Calendar & Secret Santa in One Link",
-      "link": "https://dev.to/13480502615/launching-decomytree-for-dec-1-3d-wish-trees-24-door-advent-calendar-secret-santa-in-one-link-4h84",
+      "title": "Nothing gets committed on the agent's word: re-running typecheck and tests as a gate",
+      "link": "https://dev.to/diegoprieri/nothing-gets-committed-on-the-agents-word-re-running-typecheck-and-tests-as-a-gate-2oaj",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 01 Dec 2026 14:18:47 +0000",
+      "summary": "1 in 7 agent typechecks and 1 in 4 test runs fail on the first try in my logs. Here is the gate that keeps those failures out of commits. When a coding agent finishes a step, it usually says something",
+      "score": 5,
+      "titleZh": "Nothing gets committed on the agent's word: re-running typecheck and tests as a gate"
+    },
+    {
+      "title": "I Built 75 Zero-Upload Browser Tools (PDF, Image, Audio) as a Dependency-Free Static Site",
+      "link": "https://dev.to/latia_ghaly_c7fa97c6e0fe4/i-built-75-zero-upload-browser-tools-pdf-image-audio-as-a-dependency-free-static-site-53bb",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 22:58:33 +0000",
-      "summary": "December 1 is here—meaning Advent Calendar Door #1 just unlocked! 🎄✨ We built DecoMyTree as a cozy, browser-native 3D holiday hub where friend groups, families, and remote teams can spin up a glowing",
+      "date": "Tue, 01 Dec 2026 14:18:18 +0000",
+      "summary": "Every time I needed to merge two PDFs, sign a lease, strip EXIF metadata from a photo, or convert a WAV clip to MP3, search results sent me to cloud utility sites that wanted me to upload private docu",
       "score": 5,
-      "titleZh": "Launching DecoMyTree for Dec 1: 3D Wish Trees, 24-Door Advent Calendar & Secret Santa in One Link"
+      "titleZh": "I Built 75 Zero-Upload Browser Tools (PDF, Image, Audio) as a Dependency-Free Static Site"
     },
     {
-      "title": "How to Trim Audio for a Südtirol Jazz Festival Video — Free, in Your Browser",
-      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-sudtirol-jazz-festival-video-free-in-your-browser-34jo",
+      "title": "Opus 4.5 retires Jan 22 and Gemini Carbon doubled today: audit your model strings in 5 minutes",
+      "link": "https://dev.to/tokenlean/opus-45-retires-jan-22-and-gemini-carbon-doubled-today-audit-your-model-strings-in-5-minutes-4gd2",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 22:55:23 +0000",
-      "summary": "A Südtirol Jazz Festival set in the mountains of South Tyrol can stretch for hours — open-air stages, long improvisations, and the chatter of a crowd between songs. If you only want the best two minut",
+      "date": "Tue, 01 Dec 2026 14:17:31 +0000",
+      "summary": "Two dated changes landed this week, and both fail quietly. Google's Gemini 4 Carbon and Argon introductory rate ended on November 30, so from today both bill $4 input and $20 output per 1M tokens (the",
       "score": 5,
-      "titleZh": "How to Trim Audio for a Südtirol Jazz Festival Video — Free, in Your Browser"
+      "titleZh": "Opus 4.5 retires Jan 22 and Gemini Carbon doubled today: audit your model strings in 5 minutes"
     },
     {
-      "title": "How I Built a Lightweight Kanban CRM Inside Gmail (Without Bloated Software)",
-      "link": "https://dev.to/laxsaj/how-i-built-a-lightweight-kanban-crm-inside-gmail-without-bloated-software-5ee",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 30 Nov 2026 22:51:47 +0000",
-      "summary": "Managing client leads and follow-ups inside Gmail usually turns into a mess of labels, starred emails, and external spreadsheets. Most traditional CRMs feel way too heavy when all you really want is a",
-      "score": 5,
-      "titleZh": "How I Built a Lightweight Kanban CRM Inside Gmail (Without Bloated Software)"
-    },
-    {
-      "title": "Bots hammered our search box and took the site down. The fix was 5 lines of PHP and one nginx number.",
-      "link": "https://dev.to/uliandim/bots-hammered-our-search-box-and-took-the-site-down-the-fix-was-5-lines-of-php-and-one-nginx-2aa4",
+      "title": "What a website does before the cookie banner is clicked",
+      "link": "https://dev.to/bytestay/what-a-website-does-before-the-cookie-banner-is-clicked-2h6l",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 22:48:21 +0000",
-      "summary": "I run a small Bulgarian website that sells study materials for school. It has about 1,200 visitors a week, a Symfony API on MySQL (RDS), a Next.js front end, and Cloudflare in front of everything. It'",
+      "date": "Tue, 01 Dec 2026 14:15:25 +0000",
+      "summary": "Disclosure: we're ByteStay and we built Lumen GDPR, the API in this post. There's a free plan and a no-signup demo, so you can check everything below yourself. A cookie banner is a question: may we? B",
       "score": 5,
-      "titleZh": "Bots hammered our search box and took the site down. The fix was 5 lines of PHP and one nginx number."
+      "titleZh": "What a website does before the cookie banner is clicked"
     },
     {
-      "title": "You Want to Build a Site for Users Looking for Where to Watch Avengers: Doomsday and Other Movies",
-      "link": "https://dev.to/vax0147/you-want-to-build-a-site-for-users-looking-for-where-to-watch-avengers-doomsday-and-other-movies-25l0",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 30 Nov 2026 22:47:59 +0000",
-      "summary": "Constructing a web-based movie discovery and streaming platform requires a precise technical stack that balances media processing efficiency with search engine visibility. When users search for where ",
-      "score": 5,
-      "titleZh": "You Want to Build a Site for Users Looking for Where to Watch Avengers: Doomsday and Other Movies"
-    },
-    {
-      "title": "Two Silent Margin Killers in SaaS: Naive Stripe Fee Markups & AWS S3 Egress Math",
-      "link": "https://dev.to/saad_elfallah_e2fa8bc1683/two-silent-margin-killers-in-saas-naive-stripe-fee-markups-aws-s3-egress-math-4g9",
+      "title": "Kotlin Coroutines Structured Concurrency and SupervisorScope",
+      "link": "https://dev.to/software_mvp-factory/kotlin-coroutines-structured-concurrency-and-supervisorscope-5038",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 22:46:45 +0000",
-      "summary": "Founders and indie hackers obsess over top-line MRR while leaking thousands of dollars in unit-economics rounding errors and cloud exit fees. Here is the exact math behind two of the most common leaks",
+      "date": "Tue, 01 Dec 2026 14:14:58 +0000",
+      "summary": "--- title: \"Kotlin Coroutines: Mastering Structured Concurrency and the Job Hierarchy\" published: true description: \"Deep dive into Kotlin coroutines: Job hierarchy, coroutineScope vs supervisorScope ",
       "score": 5,
-      "titleZh": "Two Silent Margin Killers in SaaS: Naive Stripe Fee Markups & AWS S3 Egress Math"
+      "titleZh": "Kotlin Coroutines Structured Concurrency and SupervisorScope"
     },
     {
-      "title": "I built a small no-server web app: 12 everyday answers become a story about your next 10 years",
-      "link": "https://dev.to/lifeforecast/i-built-a-small-no-server-web-app-12-everyday-answers-become-a-story-about-your-next-10-years-25jp",
+      "title": "Building Waraq: A Bilingual Online Marketplace for Printed Books in Iraq",
+      "link": "https://dev.to/warqiraq/building-waraq-a-bilingual-online-marketplace-for-printed-books-in-iraq-5070",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 01 Dec 2026 14:14:04 +0000",
+      "summary": "Access to original printed Arabic and translated books across Iraq has historically meant calling individual bookshops or traveling to Mutanabbi Street in Baghdad. Waraq (ورّاق) was built to solve tha",
+      "score": 5,
+      "titleZh": "Building Waraq: A Bilingual Online Marketplace for Printed Books in Iraq"
+    },
+    {
+      "title": "Sechsundneunzig Kerne auf einem einzelnen EPYC 9655: ENTRONYX TITAN-192 für 980,66 €, neben Hetzners 48-Kern-AX162",
+      "link": "https://dev.to/entronyx/sechsundneunzig-kerne-auf-einem-einzelnen-epyc-9655-entronyx-titan-192-fur-98066-eu-neben-14kk",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 01 Dec 2026 14:12:25 +0000",
+      "summary": "Am 1. Dezember 2026 führt ENTRONYX TITAN-192, einen EPYC 9655 mit 96 Kernen und 192 Threads, 128 GB enthaltenem RAM, zwei 1,92-TB-NVMe-Gen5-Laufwerken und einem unlimitierten 5-Gbit-Uplink, für 980,66",
+      "score": 5,
+      "titleZh": "Sechsundneunzig Kerne auf einem einzelnen EPYC 9655: ENTRONYX TITAN-192 für 980,66 €, neben Hetzners 48-Kern-AX162"
+    },
+    {
+      "title": "A quick accessibility sweep of 30 pages with Lighthouse, grouped by template (and what it cannot tell you)",
+      "link": "https://dev.to/josh99smith/a-quick-accessibility-sweep-of-30-pages-with-lighthouse-grouped-by-template-and-what-it-cannot-221f",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 01 Dec 2026 14:12:17 +0000",
+      "summary": "Most teams first look at accessibility one page at a time: someone opens Lighthouse on the home page, sees a score of 84 and a list of failures, fixes a few, and moves on. The trouble is that most acc",
+      "score": 5,
+      "titleZh": "A quick accessibility sweep of 30 pages with Lighthouse, grouped by template (and what it cannot tell you)"
+    },
+    {
+      "title": "Construí un generador de cotizaciones en PDF que corre 100% en tu navegador (sin servidor, sin registro)",
+      "link": "https://dev.to/herramientas-freelan/construi-un-generador-de-cotizaciones-en-pdf-que-corre-100-en-tu-navegador-sin-servidor-sin-46pd",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 30 Nov 2026 22:29:52 +0000",
-      "summary": "I'm not a developer. I built this small static app with AI because I wanted a birthday-card kind of toy: something that takes a dozen ordinary answers about your life and gives back a story you could ",
+      "date": "Tue, 01 Dec 2026 14:08:42 +0000",
+      "summary": "¿Te ha pasado que un cliente te pide una cotización formal y terminas armándola en Word, con el IVA calculado a mano? Eso me pasaba cada semana. Así que construí una mini-herramienta que lo resuelve e",
       "score": 5,
-      "titleZh": "I built a small no-server web app: 12 everyday answers become a story about your next 10 years"
-    },
-    {
-      "title": "Your AI built the app. Here are two free tools to see — and fix — the holes it shipped with.",
-      "link": "https://dev.to/counterkit/your-ai-built-the-app-here-are-two-free-tools-to-see-and-fix-the-holes-it-shipped-with-4c4",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 30 Nov 2026 22:17:01 +0000",
-      "summary": "AI builders — AI Studio, Bolt, Lovable, Cursor — will happily generate a working app on top of Firestore rules that let anyone on the internet read, change, or delete your entire database. The most co",
-      "score": 5,
-      "titleZh": "Your AI built the app. Here are two free tools to see — and fix — the holes it shipped with."
+      "titleZh": "Construí un generador de cotizaciones en PDF que corre 100% en tu navegador (sin servidor, sin registro)"
     }
   ]
 }
