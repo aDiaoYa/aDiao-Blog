@@ -1,105 +1,81 @@
 {
-  "updated": "2026-12-01T14:19:05.024Z",
-  "date": "2026-12-01",
+  "updated": "2026-12-02T20:07:46.115Z",
+  "date": "2026-12-02",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "link": "https://arxiv.org/abs/2611.35062",
-      "source": "ArXiv AI",
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relatio",
+      "date": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "score": 5,
-      "titleZh": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds"
+      "titleZh": "The demand for frontier intelligence"
     },
     {
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "link": "https://arxiv.org/abs/2611.35069",
-      "source": "ArXiv AI",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched stat",
+      "date": "Wed, 02 Dec 2026 15:59:23 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner"
+      "titleZh": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
     },
     {
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "link": "https://arxiv.org/abs/2611.35150",
-      "source": "ArXiv AI",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-depend",
+      "date": "Wed, 02 Dec 2026 15:06:47 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems"
+      "titleZh": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
     },
     {
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "link": "https://arxiv.org/abs/2611.35156",
-      "source": "ArXiv AI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfe",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "score": 5,
-      "titleZh": "A Preregistered Replication of TreeOPSD on Qwen3-4B"
+      "titleZh": "Bringing dots to more people in ChatGPT"
     },
     {
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "link": "https://arxiv.org/abs/2611.35158",
-      "source": "ArXiv AI",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or ",
+      "date": "Tue, 01 Dec 2026 16:30:00 GMT",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "score": 5,
-      "titleZh": "Alphabet-Sequence Analogical Reasoning Across Large Language Models"
+      "titleZh": "OpenAI and AWS expand partnership at re:Invent"
     },
     {
-      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
-      "link": "https://arxiv.org/abs/2611.35160",
-      "source": "ArXiv AI",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-wor",
+      "date": "Tue, 01 Dec 2026 15:50:26 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "ForecastBench-Sim: Forecasting Simulated Worlds"
-    },
-    {
-      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-      "link": "https://arxiv.org/abs/2611.35183",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment i",
-      "score": 5,
-      "titleZh": "Silicon Formalism: Rules, Standards, and Judge AI"
-    },
-    {
-      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-      "link": "https://arxiv.org/abs/2611.35187",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluat",
-      "score": 5,
-      "titleZh": "Judge AI: A Case-Study of Large Language Models as Judges"
+      "titleZh": "Harness Engineering Through Configuration: What VAKRA Taught CUGA"
     },
     {
       "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -126,124 +102,148 @@
       "titleZh": "How agents are reshaping software engineering"
     },
     {
-      "title": "Paginating a résumé in the browser so the PDF matches the preview",
-      "link": "https://dev.to/bestkolobok/paginating-a-resume-in-the-browser-so-the-pdf-matches-the-preview-76h",
-      "source": "Dev.to WebDev",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "HuggingFace",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Tue, 01 Dec 2026 14:18:54 +0000",
-      "summary": "I build Fayna, a job-search workspace where each application gets its own résumé and cover letter. People edit a résumé on the left and watch it as real A4 pages on the right. Whatever they see there ",
+      "date": "Mon, 30 Nov 2026 15:10:01 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "Paginating a résumé in the browser so the PDF matches the preview"
+      "titleZh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
     },
     {
-      "title": "Nothing gets committed on the agent's word: re-running typecheck and tests as a gate",
-      "link": "https://dev.to/diegoprieri/nothing-gets-committed-on-the-agents-word-re-running-typecheck-and-tests-as-a-gate-2oaj",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "score": 5,
+      "titleZh": "We're rolling out a new model training control for Search Services History."
+    },
+    {
+      "title": "Building a Browser-Native CNC Plasma & Laser Modern House Number Address Plaque DXF & Backplate Engine",
+      "link": "https://dev.to/cutpathcad/building-a-browser-native-cnc-plasma-laser-modern-house-number-address-plaque-dxf-backplate-b5p",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 01 Dec 2026 14:18:47 +0000",
-      "summary": "1 in 7 agent typechecks and 1 in 4 test runs fail on the first try in my logs. Here is the gate that keeps those failures out of commits. When a coding agent finishes a step, it usually says something",
+      "date": "Wed, 02 Dec 2026 20:05:21 +0000",
+      "summary": "Custom modern steel and LED-backlit house number signs routinely retail for $95–$165 on Etsy and architectural hardware sites—yet every CNC plasma and laser shop hits the exact same two headaches when",
       "score": 5,
-      "titleZh": "Nothing gets committed on the agent's word: re-running typecheck and tests as a gate"
+      "titleZh": "Building a Browser-Native CNC Plasma & Laser Modern House Number Address Plaque DXF & Backplate Engine"
     },
     {
-      "title": "I Built 75 Zero-Upload Browser Tools (PDF, Image, Audio) as a Dependency-Free Static Site",
-      "link": "https://dev.to/latia_ghaly_c7fa97c6e0fe4/i-built-75-zero-upload-browser-tools-pdf-image-audio-as-a-dependency-free-static-site-53bb",
+      "title": "5 Free PDF Tools Every Jump Water-Skiing Instructor Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-jump-water-skiing-instructor-needs-no-signup-no-uploads-2oa8",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 02 Dec 2026 20:02:40 +0000",
+      "summary": "A jump water-skiing instructor's day ends with paperwork, not just the water. A stack of paper waivers signed at the dock that should be one clean file on the jump water-skiing school's phone. Registr",
+      "score": 5,
+      "titleZh": "5 Free PDF Tools Every Jump Water-Skiing Instructor Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "I Left a Hole in My Code Sandbox on Purpose",
+      "link": "https://dev.to/dinesh_ojha_b237ca884685e/i-left-a-hole-in-my-code-sandbox-on-purpose-4a2n",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 02 Dec 2026 20:00:58 +0000",
+      "summary": "Most posts about sandboxing untrusted code are victory laps — here is my airtight jail, admire the bars. This one isn't. A user of SWEPrep can put three lines in a test file and get a perfect score, a",
+      "score": 5,
+      "titleZh": "I Left a Hole in My Code Sandbox on Purpose"
+    },
+    {
+      "title": "Web Development Discussion – What Makes a Website Easy to Maintain After Launch?",
+      "link": "https://dev.to/koderspedia/web-development-discussion-what-makes-a-website-easy-to-maintain-after-launch-op5",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 02 Dec 2026 20:00:35 +0000",
+      "summary": "Something I've been thinking about recently is what happens to a website after it has been launched. Most development discussions focus on building the website, choosing the right framework, implement",
+      "score": 5,
+      "titleZh": "Web Development Discussion – What Makes a Website Easy to Maintain After Launch?"
+    },
+    {
+      "title": "A Laravel Herd alternative for Windows: what Herd Pro charges for, free",
+      "link": "https://dev.to/ziadtalaat/a-laravel-herd-alternative-for-windows-what-herd-pro-charges-for-free-410d",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 02 Dec 2026 19:52:22 +0000",
+      "summary": "Laravel Herd is a good app. It comes from the Laravel team, it runs on Windows 10 and later as well as macOS, and the free version gets a Laravel project onto a .test domain with very little effort. I",
+      "score": 5,
+      "titleZh": "A Laravel Herd alternative for Windows: what Herd Pro charges for, free"
+    },
+    {
+      "title": "5 Free PDF Tools Every Slalom Water-Skiing Instructor Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-slalom-water-skiing-instructor-needs-no-signup-no-uploads-19d",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 02 Dec 2026 19:51:52 +0000",
+      "summary": "A slalom water-skiing instructor's day ends with paperwork, not just the water. A stack of paper waivers signed at the dock that should be one clean file on the slalom water-skiing school's phone. Reg",
+      "score": 5,
+      "titleZh": "5 Free PDF Tools Every Slalom Water-Skiing Instructor Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "How to Trim Audio for a Winter Photography Walk Video — Free, in Your Browser",
+      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-winter-photography-walk-video-free-in-your-browser-49bk",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 02 Dec 2026 19:51:48 +0000",
+      "summary": "A winter photography walk makes a lovely short video — quiet streets, breath in the cold air, the crunch of snow underfoot — but the audio you record along the way is rarely as tidy as the footage. Wi",
+      "score": 5,
+      "titleZh": "How to Trim Audio for a Winter Photography Walk Video — Free, in Your Browser"
+    },
+    {
+      "title": "I turned my small-business website workflow into 4 Claude Code skills",
+      "link": "https://dev.to/virabuilds/i-turned-my-small-business-website-workflow-into-4-claude-code-skills-f2k",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 02 Dec 2026 19:49:46 +0000",
+      "summary": "For the past week I've been building free demo websites for small businesses that have no website at all — barbers, salons, plumbers, cafés across the UK. After 25 businesses, the same patterns kept s",
+      "score": 5,
+      "titleZh": "I turned my small-business website workflow into 4 Claude Code skills"
+    },
+    {
+      "title": "Freelancers: the one-page security note to send with a client's AI-built app",
+      "link": "https://dev.to/proofforge_live/freelancers-the-one-page-security-note-to-send-with-a-clients-ai-built-app-270d",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 02 Dec 2026 19:47:36 +0000",
+      "summary": "You built an app for a client with Lovable, Bolt, Replit, Cursor or v0. It works. Now you hand it over. The client will, sooner or later, ask: \"is it secure?\" If your answer is \"I think so\", you carry",
+      "score": 5,
+      "titleZh": "Freelancers: the one-page security note to send with a client's AI-built app"
+    },
+    {
+      "title": "Adding Gamepad Support to an HTML5 Game With the Gamepad API: A Practical Checklist",
+      "link": "https://dev.to/juegostudiosofficial/adding-gamepad-support-to-an-html5-game-with-the-gamepad-api-a-practical-checklist-34b4",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 01 Dec 2026 14:18:18 +0000",
-      "summary": "Every time I needed to merge two PDFs, sign a lease, strip EXIF metadata from a photo, or convert a WAV clip to MP3, search results sent me to cloud utility sites that wanted me to upload private docu",
+      "date": "Wed, 02 Dec 2026 19:41:46 +0000",
+      "summary": "Controller support in a browser game used to be a nice-to-have. Now plenty of players open a web game on a laptop with a pad already paired, or on a TV browser, or on a handheld PC, and expect it to j",
       "score": 5,
-      "titleZh": "I Built 75 Zero-Upload Browser Tools (PDF, Image, Audio) as a Dependency-Free Static Site"
-    },
-    {
-      "title": "Opus 4.5 retires Jan 22 and Gemini Carbon doubled today: audit your model strings in 5 minutes",
-      "link": "https://dev.to/tokenlean/opus-45-retires-jan-22-and-gemini-carbon-doubled-today-audit-your-model-strings-in-5-minutes-4gd2",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 01 Dec 2026 14:17:31 +0000",
-      "summary": "Two dated changes landed this week, and both fail quietly. Google's Gemini 4 Carbon and Argon introductory rate ended on November 30, so from today both bill $4 input and $20 output per 1M tokens (the",
-      "score": 5,
-      "titleZh": "Opus 4.5 retires Jan 22 and Gemini Carbon doubled today: audit your model strings in 5 minutes"
-    },
-    {
-      "title": "What a website does before the cookie banner is clicked",
-      "link": "https://dev.to/bytestay/what-a-website-does-before-the-cookie-banner-is-clicked-2h6l",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 01 Dec 2026 14:15:25 +0000",
-      "summary": "Disclosure: we're ByteStay and we built Lumen GDPR, the API in this post. There's a free plan and a no-signup demo, so you can check everything below yourself. A cookie banner is a question: may we? B",
-      "score": 5,
-      "titleZh": "What a website does before the cookie banner is clicked"
-    },
-    {
-      "title": "Kotlin Coroutines Structured Concurrency and SupervisorScope",
-      "link": "https://dev.to/software_mvp-factory/kotlin-coroutines-structured-concurrency-and-supervisorscope-5038",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 01 Dec 2026 14:14:58 +0000",
-      "summary": "--- title: \"Kotlin Coroutines: Mastering Structured Concurrency and the Job Hierarchy\" published: true description: \"Deep dive into Kotlin coroutines: Job hierarchy, coroutineScope vs supervisorScope ",
-      "score": 5,
-      "titleZh": "Kotlin Coroutines Structured Concurrency and SupervisorScope"
-    },
-    {
-      "title": "Building Waraq: A Bilingual Online Marketplace for Printed Books in Iraq",
-      "link": "https://dev.to/warqiraq/building-waraq-a-bilingual-online-marketplace-for-printed-books-in-iraq-5070",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 01 Dec 2026 14:14:04 +0000",
-      "summary": "Access to original printed Arabic and translated books across Iraq has historically meant calling individual bookshops or traveling to Mutanabbi Street in Baghdad. Waraq (ورّاق) was built to solve tha",
-      "score": 5,
-      "titleZh": "Building Waraq: A Bilingual Online Marketplace for Printed Books in Iraq"
-    },
-    {
-      "title": "Sechsundneunzig Kerne auf einem einzelnen EPYC 9655: ENTRONYX TITAN-192 für 980,66 €, neben Hetzners 48-Kern-AX162",
-      "link": "https://dev.to/entronyx/sechsundneunzig-kerne-auf-einem-einzelnen-epyc-9655-entronyx-titan-192-fur-98066-eu-neben-14kk",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 01 Dec 2026 14:12:25 +0000",
-      "summary": "Am 1. Dezember 2026 führt ENTRONYX TITAN-192, einen EPYC 9655 mit 96 Kernen und 192 Threads, 128 GB enthaltenem RAM, zwei 1,92-TB-NVMe-Gen5-Laufwerken und einem unlimitierten 5-Gbit-Uplink, für 980,66",
-      "score": 5,
-      "titleZh": "Sechsundneunzig Kerne auf einem einzelnen EPYC 9655: ENTRONYX TITAN-192 für 980,66 €, neben Hetzners 48-Kern-AX162"
-    },
-    {
-      "title": "A quick accessibility sweep of 30 pages with Lighthouse, grouped by template (and what it cannot tell you)",
-      "link": "https://dev.to/josh99smith/a-quick-accessibility-sweep-of-30-pages-with-lighthouse-grouped-by-template-and-what-it-cannot-221f",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 01 Dec 2026 14:12:17 +0000",
-      "summary": "Most teams first look at accessibility one page at a time: someone opens Lighthouse on the home page, sees a score of 84 and a list of failures, fixes a few, and moves on. The trouble is that most acc",
-      "score": 5,
-      "titleZh": "A quick accessibility sweep of 30 pages with Lighthouse, grouped by template (and what it cannot tell you)"
-    },
-    {
-      "title": "Construí un generador de cotizaciones en PDF que corre 100% en tu navegador (sin servidor, sin registro)",
-      "link": "https://dev.to/herramientas-freelan/construi-un-generador-de-cotizaciones-en-pdf-que-corre-100-en-tu-navegador-sin-servidor-sin-46pd",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 01 Dec 2026 14:08:42 +0000",
-      "summary": "¿Te ha pasado que un cliente te pide una cotización formal y terminas armándola en Word, con el IVA calculado a mano? Eso me pasaba cada semana. Así que construí una mini-herramienta que lo resuelve e",
-      "score": 5,
-      "titleZh": "Construí un generador de cotizaciones en PDF que corre 100% en tu navegador (sin servidor, sin registro)"
+      "titleZh": "Adding Gamepad Support to an HTML5 Game With the Gamepad API: A Practical Checklist"
     }
   ]
 }
