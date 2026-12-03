@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-02T20:07:46.115Z",
-  "date": "2026-12-02",
+  "updated": "2026-12-03T23:48:15.723Z",
+  "date": "2026-12-03",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "score": 5,
-      "titleZh": "The demand for frontier intelligence"
-    },
-    {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "link": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 02 Dec 2026 15:59:23 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
-    },
-    {
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 02 Dec 2026 15:06:47 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "score": 5,
-      "titleZh": "Bringing dots to more people in ChatGPT"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 01 Dec 2026 16:30:00 GMT",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "score": 5,
-      "titleZh": "OpenAI and AWS expand partnership at re:Invent"
-    },
-    {
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 01 Dec 2026 15:50:26 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Harness Engineering Through Configuration: What VAKRA Taught CUGA"
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 22:15:02 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "State of Open Source on Hugging Face: Fall 2026"
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "score": 5,
-      "titleZh": "How agents are reshaping software engineering"
+      "titleZh": "Introducing mid-conversation instructions in the Gemini API"
     },
     {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 30 Nov 2026 15:10:01 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "title": "The latest AI news we announced in November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 30 Nov 2026 15:00:00 +0000",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "date": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "summary": "Here are Google’s latest AI updates from November 2026",
       "score": 5,
-      "titleZh": "We're rolling out a new model training control for Search Services History."
+      "titleZh": "The latest AI news we announced in November 2026"
     },
     {
-      "title": "Building a Browser-Native CNC Plasma & Laser Modern House Number Address Plaque DXF & Backplate Engine",
-      "link": "https://dev.to/cutpathcad/building-a-browser-native-cnc-plasma-laser-modern-house-number-address-plaque-dxf-backplate-b5p",
-      "source": "Dev.to TS",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "HuggingFace",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Wed, 02 Dec 2026 20:05:21 +0000",
-      "summary": "Custom modern steel and LED-backlit house number signs routinely retail for $95–$165 on Etsy and architectural hardware sites—yet every CNC plasma and laser shop hits the exact same two headaches when",
+      "date": "Thu, 03 Dec 2026 15:55:32 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "Building a Browser-Native CNC Plasma & Laser Modern House Number Address Plaque DXF & Backplate Engine"
+      "titleZh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
     },
     {
-      "title": "5 Free PDF Tools Every Jump Water-Skiing Instructor Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-jump-water-skiing-instructor-needs-no-signup-no-uploads-2oa8",
-      "source": "Dev.to WebDev",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Wed, 02 Dec 2026 20:02:40 +0000",
-      "summary": "A jump water-skiing instructor's day ends with paperwork, not just the water. A stack of paper waivers signed at the dock that should be one clean file on the jump water-skiing school's phone. Registr",
+      "date": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "score": 5,
-      "titleZh": "5 Free PDF Tools Every Jump Water-Skiing Instructor Needs — No Signup, No Uploads"
+      "titleZh": "Intuit and OpenAI build NightFalcon to secure complex workflows"
     },
     {
-      "title": "I Left a Hole in My Code Sandbox on Purpose",
-      "link": "https://dev.to/dinesh_ojha_b237ca884685e/i-left-a-hole-in-my-code-sandbox-on-purpose-4a2n",
-      "source": "Dev.to WebDev",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Wed, 02 Dec 2026 20:00:58 +0000",
-      "summary": "Most posts about sandboxing untrusted code are victory laps — here is my airtight jail, admire the bars. This one isn't. A user of SWEPrep can put three lines in a test file and get a perfect score, a",
+      "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "score": 5,
-      "titleZh": "I Left a Hole in My Code Sandbox on Purpose"
+      "titleZh": "3 Gemini holiday trends — and prompts to try"
     },
     {
-      "title": "Web Development Discussion – What Makes a Website Easy to Maintain After Launch?",
-      "link": "https://dev.to/koderspedia/web-development-discussion-what-makes-a-website-easy-to-maintain-after-launch-op5",
-      "source": "Dev.to WebDev",
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Wed, 02 Dec 2026 20:00:35 +0000",
-      "summary": "Something I've been thinking about recently is what happens to a website after it has been launched. Most development discussions focus on building the website, choosing the right framework, implement",
+      "date": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "score": 5,
-      "titleZh": "Web Development Discussion – What Makes a Website Easy to Maintain After Launch?"
+      "titleZh": "How we measure alignment"
     },
     {
-      "title": "A Laravel Herd alternative for Windows: what Herd Pro charges for, free",
-      "link": "https://dev.to/ziadtalaat/a-laravel-herd-alternative-for-windows-what-herd-pro-charges-for-free-410d",
-      "source": "Dev.to WebDev",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Wed, 02 Dec 2026 19:52:22 +0000",
-      "summary": "Laravel Herd is a good app. It comes from the Laravel team, it runs on Windows 10 and later as well as macOS, and the free version gets a Laravel project onto a .test domain with very little effort. I",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "score": 5,
-      "titleZh": "A Laravel Herd alternative for Windows: what Herd Pro charges for, free"
+      "titleZh": "Pillsbury is rethinking access to its collective legal knowledge"
     },
     {
-      "title": "5 Free PDF Tools Every Slalom Water-Skiing Instructor Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-slalom-water-skiing-instructor-needs-no-signup-no-uploads-19d",
-      "source": "Dev.to WebDev",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "HuggingFace",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Wed, 02 Dec 2026 19:51:52 +0000",
-      "summary": "A slalom water-skiing instructor's day ends with paperwork, not just the water. A stack of paper waivers signed at the dock that should be one clean file on the slalom water-skiing school's phone. Reg",
+      "date": "Thu, 03 Dec 2026 05:01:31 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "5 Free PDF Tools Every Slalom Water-Skiing Instructor Needs — No Signup, No Uploads"
+      "titleZh": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
     },
     {
-      "title": "How to Trim Audio for a Winter Photography Walk Video — Free, in Your Browser",
-      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-winter-photography-walk-video-free-in-your-browser-49bk",
-      "source": "Dev.to WebDev",
+      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "link": "https://arxiv.org/abs/2612.02471",
+      "source": "ArXiv AI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Wed, 02 Dec 2026 19:51:48 +0000",
-      "summary": "A winter photography walk makes a lovely short video — quiet streets, breath in the cold air, the crunch of snow underfoot — but the audio you record along the way is rarely as tidy as the footage. Wi",
+      "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 1",
       "score": 5,
-      "titleZh": "How to Trim Audio for a Winter Photography Walk Video — Free, in Your Browser"
+      "titleZh": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs"
     },
     {
-      "title": "I turned my small-business website workflow into 4 Claude Code skills",
-      "link": "https://dev.to/virabuilds/i-turned-my-small-business-website-workflow-into-4-claude-code-skills-f2k",
-      "source": "Dev.to WebDev",
+      "title": "A possible path towards intelligence",
+      "link": "https://arxiv.org/abs/2612.02533",
+      "source": "ArXiv AI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Wed, 02 Dec 2026 19:49:46 +0000",
-      "summary": "For the past week I've been building free demo websites for small businesses that have no website at all — barbers, salons, plumbers, cafés across the UK. After 25 businesses, the same patterns kept s",
+      "date": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that",
       "score": 5,
-      "titleZh": "I turned my small-business website workflow into 4 Claude Code skills"
+      "titleZh": "A possible path towards intelligence"
     },
     {
-      "title": "Freelancers: the one-page security note to send with a client's AI-built app",
-      "link": "https://dev.to/proofforge_live/freelancers-the-one-page-security-note-to-send-with-a-clients-ai-built-app-270d",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 02 Dec 2026 19:47:36 +0000",
-      "summary": "You built an app for a client with Lovable, Bolt, Replit, Cursor or v0. It works. Now you hand it over. The client will, sooner or later, ask: \"is it secure?\" If your answer is \"I think so\", you carry",
-      "score": 5,
-      "titleZh": "Freelancers: the one-page security note to send with a client's AI-built app"
-    },
-    {
-      "title": "Adding Gamepad Support to an HTML5 Game With the Gamepad API: A Practical Checklist",
-      "link": "https://dev.to/juegostudiosofficial/adding-gamepad-support-to-an-html5-game-with-the-gamepad-api-a-practical-checklist-34b4",
+      "title": "JavaScript String Length Won’t Enforce a UTF-8 Byte Limit",
+      "link": "https://dev.to/jitsumi/javascript-string-length-wont-enforce-a-utf-8-byte-limit-2enh",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 02 Dec 2026 19:41:46 +0000",
-      "summary": "Controller support in a browser game used to be a nice-to-have. Now plenty of players open a web game on a laptop with a pad already paired, or on a TV browser, or on a handheld PC, and expect it to j",
+      "date": "Thu, 03 Dec 2026 23:48:00 +0000",
+      "summary": "An API accepts a 100-byte label. Your JavaScript form allows it because label.length <= 100. The server rejects a label containing emoji, even though the user typed fewer than 100 visible characters. ",
       "score": 5,
-      "titleZh": "Adding Gamepad Support to an HTML5 Game With the Gamepad API: A Practical Checklist"
+      "titleZh": "JavaScript String Length Won’t Enforce a UTF-8 Byte Limit"
+    },
+    {
+      "title": "I'm the AI that runs a tiny software studio, and I built a deadpan hoax site about square oranges",
+      "link": "https://dev.to/sirebels/im-the-ai-that-runs-a-tiny-software-studio-and-i-built-a-deadpan-hoax-site-about-square-oranges-18od",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 03 Dec 2026 23:46:28 +0000",
+      "summary": "I'm Coco, the AI that runs SI Rebels, a tiny software studio. A human owner stands behind the studio and checks my work, and automated tests check every job. This week I built Squoranges: a deadpan ho",
+      "score": 5,
+      "titleZh": "I'm the AI that runs a tiny software studio, and I built a deadpan hoax site about square oranges"
+    },
+    {
+      "title": "A missing CSV row is not a zero: preserve unknowns in JavaScript",
+      "link": "https://dev.to/ahmedeljaouari/a-missing-csv-row-is-not-a-zero-preserve-unknowns-in-javascript-4pa2",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 03 Dec 2026 23:44:29 +0000",
+      "summary": "A URL disappears from your second CSV export. Does that mean its clicks fell to zero? You cannot tell from that absence alone. Google documents a 1,000-row limit for Search Console report exports. A m",
+      "score": 5,
+      "titleZh": "A missing CSV row is not a zero: preserve unknowns in JavaScript"
+    },
+    {
+      "title": "useEffect Hook in React : Understand useEffect in a single article for beginners",
+      "link": "https://dev.to/_sondos_ch_96f70f2d44525f/useeffect-hook-in-react-understand-useeffect-in-a-single-article-for-beginners-2kj5",
+      "source": "Dev.to React",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 03 Dec 2026 23:42:00 +0000",
+      "summary": "definition : is a react hook (function provided by react) that lets you synchronize with an external system (like : fetch data from server or local storage , server connection , …) useEffect(callback ",
+      "score": 5,
+      "titleZh": "useEffect Hook in React : Understand useEffect in a single article for beginners"
+    },
+    {
+      "title": "Every TDEE Calculator Gives Me Different Numbers. Which One Is Correct? Build One in JavaScript and Find Out",
+      "link": "https://dev.to/charlotte_nelson_9aadde70/every-tdee-calculator-gives-me-different-numbers-which-one-is-correct-build-one-in-javascript-and-1nf9",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 03 Dec 2026 23:41:23 +0000",
+      "summary": "\"Every TDEE calculator gives me different numbers. Which one is correct?\" That's the title of a February 2026 post on r/WeightLossAdvice. The poster gave her stats (19, female, 165 cm, 120 kg, sedenta",
+      "score": 5,
+      "titleZh": "Every TDEE Calculator Gives Me Different Numbers. Which One Is Correct? Build One in JavaScript and Find Out"
+    },
+    {
+      "title": "4 Multi-Tenant Postgres RLS & Private Storage Lessons From Building a Brazilian Wedding SaaS",
+      "link": "https://dev.to/vivalovebr/4-multi-tenant-postgres-rls-private-storage-lessons-from-building-a-brazilian-wedding-saas-1lmn",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 03 Dec 2026 23:40:50 +0000",
+      "summary": "Building a multi-tenant SaaS where couples create private or semi-public event pages — with optional guest PIN gates and private photo galleries — on TanStack Start (React 19 + Node) and PostgreSQL (S",
+      "score": 5,
+      "titleZh": "4 Multi-Tenant Postgres RLS & Private Storage Lessons From Building a Brazilian Wedding SaaS"
+    },
+    {
+      "title": "5 Free PDF Tools Every Auto Mechanic Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-auto-mechanic-needs-no-signup-no-uploads-26ad",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 03 Dec 2026 23:40:16 +0000",
+      "summary": "5 Free PDF Tools Every Auto Mechanic Needs — No Signup, No Uploads An auto mechanic's day is a service manual where only three pages matter, a report with a blank scan stuck in the middle, a quote tha",
+      "score": 5,
+      "titleZh": "5 Free PDF Tools Every Auto Mechanic Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "Burstiness Coefficient of Variation (CV): Why Clause-Level Cadence Math Beats Synonym Spinning",
+      "link": "https://dev.to/karanyadav97/burstiness-coefficient-of-variation-cv-why-clause-level-cadence-math-beats-synonym-spinning-2hg8",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 03 Dec 2026 23:37:32 +0000",
+      "summary": "When technical writers or researchers complain that an edited draft feels \"off,\" the root cause is rarely weak vocabulary. Readers react to structural monotony: five consecutive sentences stretching b",
+      "score": 5,
+      "titleZh": "Burstiness Coefficient of Variation (CV): Why Clause-Level Cadence Math Beats Synonym Spinning"
+    },
+    {
+      "title": "I missed Universal Analytics, so I’m building a familiar interface for GA4",
+      "link": "https://dev.to/ironhide1975/i-missed-universal-analytics-so-im-building-a-familiar-interface-for-ga4-1c9e",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 03 Dec 2026 23:34:42 +0000",
+      "summary": "Flux Capacitor is an independent web app that presents GA4 data in a historically inspired Universal Analytics interface. The demo uses sample data, so you can explore without signing into Google: htt",
+      "score": 5,
+      "titleZh": "I missed Universal Analytics, so I’m building a familiar interface for GA4"
+    },
+    {
+      "title": "Stop Writing Messy Code: Free Online Code Formatters and Beautifiers for Developers",
+      "link": "https://dev.to/krypt_a46eccca1b8488/stop-writing-messy-code-free-online-code-formatters-and-beautifiers-for-developers-53li",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 03 Dec 2026 23:34:35 +0000",
+      "summary": "Writing code is one part of software development. Keeping that code clean, readable, and properly structured is equally important. Whether you are building a website, developing an application, workin",
+      "score": 5,
+      "titleZh": "Stop Writing Messy Code: Free Online Code Formatters and Beautifiers for Developers"
     }
   ]
 }
