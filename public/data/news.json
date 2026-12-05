@@ -1,10 +1,82 @@
 {
-  "updated": "2026-12-05T06:02:58.528Z",
+  "updated": "2026-12-05T18:37:41.953Z",
   "date": "2026-12-05",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 05 Dec 2026 01:56:13 +0000",
+      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342",
+      "score": 247,
+      "titleZh": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 05 Dec 2026 17:22:31 +0000",
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641",
+      "score": 208,
+      "titleZh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "link": "https://github.com/openai/mcpfs",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 05 Dec 2026 13:06:08 +0000",
+      "summary": "Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105",
+      "score": 75,
+      "titleZh": "OpenAI mcpfs: MCP Filesystem Tools"
+    },
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 05 Dec 2026 15:34:07 +0000",
+      "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533",
+      "score": 51,
+      "titleZh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 05 Dec 2026 14:23:49 +0000",
+      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867",
+      "score": 43,
+      "titleZh": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "score": 5,
+      "titleZh": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+    },
     {
       "title": "Expanding AI access for California’s public servants",
       "link": "https://openai.com/index/expanding-ai-access-california-government",
@@ -54,196 +126,124 @@
       "titleZh": "Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
+      "title": "Why raw YouTube views mislead creator research, and how to compute channel-relative lift",
+      "link": "https://dev.to/aixis_studio/why-raw-youtube-views-mislead-creator-research-and-how-to-compute-channel-relative-lift-1h49",
+      "source": "Dev.to TS",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "date": "Sat, 05 Dec 2026 18:37:01 +0000",
+      "summary": "Raw view counts feel objective. They are not useless, but they answer the wrong research question. A million views on a very large channel may sit inside the expected distribution. Eighty thousand vie",
       "score": 5,
-      "titleZh": "Introducing mid-conversation instructions in the Gemini API"
+      "titleZh": "Why raw YouTube views mislead creator research, and how to compute channel-relative lift"
     },
     {
-      "title": "The latest AI news we announced in November 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "score": 5,
-      "titleZh": "The latest AI news we announced in November 2026"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "link": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 03 Dec 2026 15:55:32 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "score": 5,
-      "titleZh": "Intuit and OpenAI build NightFalcon to secure complex workflows"
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "score": 5,
-      "titleZh": "3 Gemini holiday trends — and prompts to try"
-    },
-    {
-      "title": "How we measure alignment",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "score": 5,
-      "titleZh": "How we measure alignment"
-    },
-    {
-      "title": "Accept crypto payments in a Telegraf Telegram bot",
-      "link": "https://dev.to/moonvex/accept-crypto-payments-in-a-telegraf-telegram-bot-3pf5",
+      "title": "Building a Zero-Dependency Saudi ZATCA Phase 1 & Phase 2 TLV QR Engine in Python (Decimal-Safe)",
+      "link": "https://dev.to/nbrain/building-a-zero-dependency-saudi-zatca-phase-1-phase-2-tlv-qr-engine-in-python-decimal-safe-4k9m",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 06:00:01 +0000",
-      "summary": "A Telegraf bot creates a checkout on /buy with checkouts.create from @moonvex/node and sends a pay button (the customer picks the coin and network on the page), while an Express server receives the Mo",
+      "date": "Sat, 05 Dec 2026 18:29:54 +0000",
+      "summary": "When engineering Cloud ERP and POS invoicing platforms for Saudi Arabia and the Gulf, one of the most common causes of silent compliance rejection is floating-point rounding drift and malformed Tag-Le",
       "score": 5,
-      "titleZh": "Accept crypto payments in a Telegraf Telegram bot"
+      "titleZh": "Building a Zero-Dependency Saudi ZATCA Phase 1 & Phase 2 TLV QR Engine in Python (Decimal-Safe)"
     },
     {
-      "title": "Leaving Fly.io after the free tier: secrets you cannot export, volumes you cannot bring",
-      "link": "https://dev.to/snapdeploy/leaving-flyio-after-the-free-tier-secrets-you-cannot-export-volumes-you-cannot-bring-3o13",
+      "title": "I hate making PowerPoint decks, so I built a skill for anti-slop single-file HTML presentations (it's actually good, trust me)",
+      "link": "https://dev.to/eduardo_debastiani_08bca/i-hate-making-powerpoint-decks-so-i-built-a-skill-for-anti-slop-single-file-html-presentations-2gmg",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 06:00:00 +0000",
-      "summary": "TL;DR: Fly's free allowance is gone: new organisations get two hours of compute or seven days, then pay-as-you-go, and the smallest machine is about $2 a month, which is fair. If you would rather pay ",
+      "date": "Sat, 05 Dec 2026 18:28:39 +0000",
+      "summary": "I'm a speaker and AI Engineer, and I'm constantly putting together new presentations. By far, building the slides has always been the most time-consuming part, even when asking Codex to do it, and I w",
       "score": 5,
-      "titleZh": "Leaving Fly.io after the free tier: secrets you cannot export, volumes you cannot bring"
+      "titleZh": "I hate making PowerPoint decks, so I built a skill for anti-slop single-file HTML presentations (it's actually good, trust me)"
     },
     {
-      "title": "Building full web apps and Telegram bots from my phone — anyone else coding with minimal setups?",
-      "link": "https://dev.to/magdi/building-full-web-apps-and-telegram-bots-from-my-phone-anyone-else-coding-with-minimal-setups-54i1",
+      "title": "7 Free AI API Testing & Documentation Generators Every Developer Should Try in 2026",
+      "link": "https://dev.to/aidevtoolkit/7-free-ai-api-testing-documentation-generators-every-developer-should-try-in-2026-2j54",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 05:57:12 +0000",
-      "summary": "Hey DEV community! 👋 I recently joined here and wanted to share a bit about how I build things—and hear about your setups too. I focus on building web applications, clean interfaces, and Telegram bot",
+      "date": "Sat, 05 Dec 2026 18:27:14 +0000",
+      "summary": "AI-powered tools are transforming backend workflows in 2026 by automating integration tests, mocking payloads, and generating real-time documentation. For a complete list of 7 free AI API testing and ",
       "score": 5,
-      "titleZh": "Building full web apps and Telegram bots from my phone — anyone else coding with minimal setups?"
+      "titleZh": "7 Free AI API Testing & Documentation Generators Every Developer Should Try in 2026"
     },
     {
-      "title": "How We Built a ~80ms HTML & 1.6s Word .docx-to-PDF Engine on Cloudflare Workers + Gotenberg",
-      "link": "https://dev.to/logesh/how-we-built-a-80ms-html-16s-word-docx-to-pdf-engine-on-cloudflare-workers-gotenberg-1cnh",
+      "title": "n8n vs Make vs custom code: choosing an automation stack for a small team",
+      "link": "https://dev.to/platinumwebstudio/n8n-vs-make-vs-custom-code-choosing-an-automation-stack-for-a-small-team-2fbf",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 05:56:12 +0000",
-      "summary": "If you have ever built invoices, legal contracts, or multi-page reports in a serverless or Bubble.io app, you have probably hit the same two walls: Client-side canvas wrappers (html2canvas / jsPDF) bl",
+      "date": "Sat, 05 Dec 2026 18:26:00 +0000",
+      "summary": "A missed-call text that never sends is worse than no automation at all, because everyone assumes it works. Small teams rarely lose time on building the first workflow. They lose it six months later, w",
       "score": 5,
-      "titleZh": "How We Built a ~80ms HTML & 1.6s Word .docx-to-PDF Engine on Cloudflare Workers + Gotenberg"
+      "titleZh": "n8n vs Make vs custom code: choosing an automation stack for a small team"
     },
     {
-      "title": "sort((a, b) => a > b) Left My Clip List Unsorted in Node and Threw Nothing: A JS Comparator Must Return a Negative Number",
-      "link": "https://dev.to/superfunicular/sorta-b-a-b-left-my-clip-list-unsorted-in-node-and-threw-nothing-a-js-comparator-must-ac1",
+      "title": "5 Final Free PDF Tools Every Tax Consultant Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-final-free-pdf-tools-every-tax-consultant-needs-no-signup-no-uploads-53l5",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 05 Dec 2026 18:24:56 +0000",
+      "summary": "The first ten tools got the tax file scanned, merged, shrunk, split, signed, filled, straightened, converted, translated and shared — but a consultant's day has a final stretch. A 200-page annexure hi",
+      "score": 5,
+      "titleZh": "5 Final Free PDF Tools Every Tax Consultant Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "How to Trim Audio for an Art Podcast — Free, in Your Browser",
+      "link": "https://dev.to/zjch022/how-to-trim-audio-for-an-art-podcast-free-in-your-browser-3i43",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 05 Dec 2026 18:24:46 +0000",
+      "summary": "An art podcast is a conversation about looking — at paintings, photographs, sculpture, or the creative process itself. The challenge is keeping that conversation moving, because talk about art can dri",
+      "score": 5,
+      "titleZh": "How to Trim Audio for an Art Podcast — Free, in Your Browser"
+    },
+    {
+      "title": "SSL Certificates, HTTP Security Headers, and Mixed Content: What Actually Matters on Hosted vs. Self-Hosted Sites",
+      "link": "https://dev.to/siteredraft/ssl-certificates-http-security-headers-and-mixed-content-what-actually-matters-on-hosted-vs-13o0",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 05 Dec 2026 18:24:39 +0000",
+      "summary": "Most small business owners assume that once the browser shows https://, transport security is finished. In practice, three different issues break trust or trigger browser warnings even on sites that a",
+      "score": 5,
+      "titleZh": "SSL Certificates, HTTP Security Headers, and Mixed Content: What Actually Matters on Hosted vs. Self-Hosted Sites"
+    },
+    {
+      "title": "How to validate JSON-LD in a CI pipeline with Node and a schema validator",
+      "link": "https://dev.to/usmanishaqsemanticseo/how-to-validate-json-ld-in-a-ci-pipeline-with-node-and-a-schema-validator-g7k",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 05:55:40 +0000",
-      "summary": "A five-clip list went through sort((a, b) => a.seconds > b.seconds) and came back in exactly the order it went in. No exception, no warning, and a summary line that named a 45-second clip as the longe",
+      "date": "Sat, 05 Dec 2026 18:24:34 +0000",
+      "summary": "To validate JSON-LD in CI, run a script after the build that reads every HTML file, parses each JSON-LD block, checks it against a JSON Schema and exits with code 1 on any error. This post gives a Nod",
       "score": 5,
-      "titleZh": "sort((a, b) => a > b) Left My Clip List Unsorted in Node and Threw Nothing: A JS Comparator Must Return a Negative Number"
+      "titleZh": "How to validate JSON-LD in a CI pipeline with Node and a schema validator"
     },
     {
-      "title": "How the JavaScript engine works: execution context, call stack and the event loop",
-      "link": "https://dev.to/ganeshjoshi/how-the-javascript-engine-works-execution-context-call-stack-and-the-event-loop-3fa",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 05 Dec 2026 05:51:32 +0000",
-      "summary": "This post was created with AI assistance and reviewed for accuracy before publishing. Most JavaScript bugs that feel mysterious are not mysterious. A variable that is undefined when you were sure it h",
-      "score": 5,
-      "titleZh": "How the JavaScript engine works: execution context, call stack and the event loop"
-    },
-    {
-      "title": "5 More Free PDF Tools Every Freight Dispatcher Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-more-free-pdf-tools-every-freight-dispatcher-needs-no-signup-no-uploads-1a61",
+      "title": "How to Create a Permanent Google Review Link and Non-Expiring Counter QR Code",
+      "link": "https://dev.to/siteredraft/how-to-create-a-permanent-google-review-link-and-non-expiring-counter-qr-code-ig",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 05:51:27 +0000",
-      "summary": "5 More Free PDF Tools Every Freight Dispatcher Needs — No Signup, No Uploads The rate confirmation came in as a flat scan the dispatcher cannot type into, the broker's BOL pages are sideways from a ba",
+      "date": "Sat, 05 Dec 2026 18:23:28 +0000",
+      "summary": "Most local businesses lose their best reviews to friction. You ask a happy customer to \"find us on Google and leave a review,\" they type your business name later at home, click the wrong listing, or f",
       "score": 5,
-      "titleZh": "5 More Free PDF Tools Every Freight Dispatcher Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "Why More Download Connections Can Make a Download Slower (I Hit a 429 Testing It)",
-      "link": "https://dev.to/taj_shai_694f78c2277b923d/why-more-download-connections-can-make-a-download-slower-i-hit-a-429-testing-it-13cl",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 05 Dec 2026 05:50:55 +0000",
-      "summary": "Disclosure: I make BoltGrab, a download manager for Windows. This post is about how downloads work in general, and the test below used plain curl, not BoltGrab. \"Split the file into more pieces and it",
-      "score": 5,
-      "titleZh": "Why More Download Connections Can Make a Download Slower (I Hit a 429 Testing It)"
-    },
-    {
-      "title": "Citing the right authority per state: FLSA vs state law on 51 pages",
-      "link": "https://dev.to/mobeenahmedgondal/citing-the-right-authority-per-state-flsa-vs-state-law-on-51-pages-4o5f",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 05 Dec 2026 05:50:15 +0000",
-      "summary": "When I built the 51 state overtime pages for mytimecardcal.com, I thought the hard part would be the maths. It wasn't. The hard part was deciding, for every single page, which law the number on the sc",
-      "score": 5,
-      "titleZh": "Citing the right authority per state: FLSA vs state law on 51 pages"
-    },
-    {
-      "title": "xx88",
-      "link": "https://dev.to/xx88uscomm/xx88-1jp9",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 05 Dec 2026 05:45:36 +0000",
-      "summary": "XX88 là nền tảng giải trí trực tuyến thu hút sự quan tâm nhờ giao diện thân thiện, danh mục trò chơi đa dạng và trải nghiệm tiện lợi dành cho người dùng. Thương hiệu chú trọng xây dựng không gian giải",
-      "score": 5,
-      "titleZh": "xx88"
+      "titleZh": "How to Create a Permanent Google Review Link and Non-Expiring Counter QR Code"
     }
   ]
 }
