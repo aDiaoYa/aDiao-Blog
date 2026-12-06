@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:51:34.138Z",
+  "updated": "2026-12-06T18:31:56.508Z",
   "date": "2026-12-06",
   "count": 20,
   "aiCount": 10,
@@ -126,124 +126,124 @@
       "titleZh": "3 Gemini holiday trends — and prompts to try"
     },
     {
-      "title": "A blog post that is a guest post draft: why the same text can't go on Medium",
-      "link": "https://dev.to/mobeenahmedgondal/a-blog-post-that-is-a-guest-post-draft-why-the-same-text-cant-go-on-medium-4e1e",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 06 Dec 2026 05:50:22 +0000",
-      "summary": "I write a lot about pay calculators. Every week I sit down with a topic, work through the maths, and turn it into a guide on my own site. Then someone suggests, quite reasonably, that I should post th",
-      "score": 5,
-      "titleZh": "A blog post that is a guest post draft: why the same text can't go on Medium"
-    },
-    {
-      "title": "Contrato de Prestação de Serviços para Freela e MEI: Cláusulas Anti-Calote + Como Assinar de Graça com Validade Jurídica no GOV.BR",
-      "link": "https://dev.to/fechapix/contrato-de-prestacao-de-servicos-para-freela-e-mei-clausulas-anti-calote-como-assinar-de-graca-367b",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 06 Dec 2026 05:47:42 +0000",
-      "summary": "Quem presta serviço como desenvolvedor freelancer, designer, eletricista, arquiteto ou MEI sabe que o maior prejuízo não é perder um orçamento — é trabalhar e não receber, ou ficar preso em pedidos in",
-      "score": 5,
-      "titleZh": "Contrato de Prestação de Serviços para Freela e MEI: Cláusulas Anti-Calote + Como Assinar de Graça com Validade Jurídica no GOV.BR"
-    },
-    {
-      "title": "Supabase Edge Functions: fixing 546 WORKER_RESOURCE_LIMIT when you embed a transcript",
-      "link": "https://dev.to/yyildiz/supabase-edge-functions-fixing-546-workerresourcelimit-when-you-embed-a-transcript-24c1",
+      "title": "Resilient Playwright Scraping in TypeScript: Token-Bucket Rate Limiting, ETag Caching, and Dead-Letter Recovery",
+      "link": "https://dev.to/yunseokseo/resilient-playwright-scraping-in-typescript-token-bucket-rate-limiting-etag-caching-and-1795",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 05:46:00 +0000",
-      "summary": "I was building a \"search what was said in my videos\" feature on Supabase: split each transcript into 30-second chunks, embed them with the built-in gte-small model, store the vectors in pgvector, and ",
+      "date": "Sun, 06 Dec 2026 18:24:50 +0000",
+      "summary": "Every scraper works on day one. Day fourteen is the real test: the selector moved, the site started answering 429, the process was killed halfway through page 8,000, and the \"daily\" job has been quiet",
       "score": 5,
-      "titleZh": "Supabase Edge Functions: fixing 546 WORKER_RESOURCE_LIMIT when you embed a transcript"
+      "titleZh": "Resilient Playwright Scraping in TypeScript: Token-Bucket Rate Limiting, ETag Caching, and Dead-Letter Recovery"
     },
     {
-      "title": "Preview a YouTube thumbnail at feed size with CSS",
-      "link": "https://dev.to/hubvanta_e010a13f508283b0/preview-a-youtube-thumbnail-at-feed-size-with-css-1d6a",
+      "title": "Shipping an AI Mobile App in Expo (React Native): Streaming SSE, Custom Markdown AST, Token Budgets & RevenueCat",
+      "link": "https://dev.to/yunseokseo/shipping-an-ai-mobile-app-in-expo-react-native-streaming-sse-custom-markdown-ast-token-budgets-2gmo",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 06 Dec 2026 18:22:13 +0000",
+      "summary": "Every AI chat demo looks great on a laptop. Then you put it on a phone and the problems start: there is no EventSource in React Native, a network chunk can split a JSON payload in half, the model's ma",
+      "score": 5,
+      "titleZh": "Shipping an AI Mobile App in Expo (React Native): Streaming SSE, Custom Markdown AST, Token Budgets & RevenueCat"
+    },
+    {
+      "title": "Why a 20px SVG icon shrinks in a flex sidebar",
+      "link": "https://dev.to/svgicons/why-a-20px-svg-icon-shrinks-in-a-flex-sidebar-3gg3",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 05:42:48 +0000",
-      "summary": "When a creator tool displays a thumbnail in a card, the exported 16:9 image is usually much larger than the preview. Text that looks fine in the editor can disappear at a card width of 160 or 320 pixe",
+      "date": "Sun, 06 Dec 2026 18:22:09 +0000",
+      "summary": "The Overview icon looked fine. The icon beside a longer translated label looked smaller, even though both SVGs had a width of 20px. I put the same SVG in two flex rows and measured the rendered width ",
       "score": 5,
-      "titleZh": "Preview a YouTube thumbnail at feed size with CSS"
+      "titleZh": "Why a 20px SVG icon shrinks in a flex sidebar"
     },
     {
-      "title": "Estoy construyendo Parlance: vocabulario técnico de tu profesión en otro idioma",
-      "link": "https://dev.to/arnalich/estoy-construyendo-parlance-vocabulario-tecnico-de-tu-profesion-en-otro-idioma-b04",
+      "title": "Should every user get a slightly different version of your app?",
+      "link": "https://dev.to/remycalder/should-every-user-get-a-slightly-different-version-of-your-app-knm",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 05:42:35 +0000",
-      "summary": "• Frases reales por oficio, con el significado explicado y audio al tocarlas • Una palabra nueva de tu profesión cada día • Filtros por oficio e idioma (EN, DE, FR, RU, JA)",
+      "date": "Sun, 06 Dec 2026 18:22:06 +0000",
+      "summary": "I'm Remy. This month I'm putting 18 early ideas in front of people and building the ones people actually want. This one I go back and forth on myself, so I'm curious what you think. The problem: most ",
       "score": 5,
-      "titleZh": "Estoy construyendo Parlance: vocabulario técnico de tu profesión en otro idioma"
+      "titleZh": "Should every user get a slightly different version of your app?"
     },
     {
-      "title": "I built velvet-cast: a free, open-source Screen Studio alternative (Browser + Windows CLI)",
-      "link": "https://dev.to/rmrfenjoyer163/i-built-velvet-cast-a-free-open-source-screen-studio-alternative-browser-windows-cli-523m",
+      "title": "What Coding Agents Get Wrong in NetSuite, and 100 Skills That Catch It",
+      "link": "https://dev.to/azharthegreat/what-coding-agents-get-wrong-in-netsuite-and-100-skills-that-catch-it-3kn7",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 05:42:23 +0000",
-      "summary": "Screen Studio is awesome for recording crisp product demos with smooth click-to-zoom, rounded corners, and studio shadows — but it is macOS-only and costs $29/month. On Windows and Linux, most develop",
+      "date": "Sun, 06 Dec 2026 18:19:11 +0000",
+      "summary": "Ask a coding agent for a NetSuite User Event script and you will often get something that reads well and would not survive a deploy. The agent knows JavaScript. It does not know which N/ members exist",
       "score": 5,
-      "titleZh": "I built velvet-cast: a free, open-source Screen Studio alternative (Browser + Windows CLI)"
+      "titleZh": "What Coding Agents Get Wrong in NetSuite, and 100 Skills That Catch It"
     },
     {
-      "title": "Build a Booking Website in v0 With Opencals Skills (2026)",
-      "link": "https://dev.to/stangineer/build-a-booking-website-in-v0-with-opencals-skills-2026-d09",
-      "source": "Dev.to Next.js",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 06 Dec 2026 05:41:17 +0000",
-      "summary": "Originally published on opencals.com. The original stays updated; check it for the latest version. v0 writes the kind of code I'd write by hand: a Next.js app, server components, a clean lib/ folder. ",
-      "score": 5,
-      "titleZh": "Build a Booking Website in v0 With Opencals Skills (2026)"
-    },
-    {
-      "title": "5 More Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-more-free-pdf-tools-every-furniture-shop-owner-needs-no-signup-no-uploads-5b7c",
+      "title": "Auditing /llms.txt, AI Crawler robots.txt & SPF/DMARC/RDAP from Claude Code and Cursor via Free Remote MCP",
+      "link": "https://dev.to/quantforgedata/auditing-llmstxt-ai-crawler-robotstxt-spfdmarcrdap-from-claude-code-and-cursor-via-free-49f2",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 05:41:16 +0000",
-      "summary": "5 More Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads A furniture shop runs on paper: supplier invoices for timber and hardware, delivery challans for every order, a price lis",
+      "date": "Sun, 06 Dec 2026 18:15:51 +0000",
+      "summary": "Two recurring pre-launch checks slip through the cracks on almost every engineering team: Is our site actually readable by modern search and AI discovery crawlers? (Valid canonical tags, Schema.org JS",
       "score": 5,
-      "titleZh": "5 More Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads"
+      "titleZh": "Auditing /llms.txt, AI Crawler robots.txt & SPF/DMARC/RDAP from Claude Code and Cursor via Free Remote MCP"
     },
     {
-      "title": "Code audit for an AI-built app: what the report should contain",
-      "link": "https://dev.to/tirumala_rao_42902c822616/code-audit-for-an-ai-built-app-what-the-report-should-contain-5bal",
+      "title": "Building SettleBridge in a weekend: a voice agent that explains why a B2B payment is stuck",
+      "link": "https://dev.to/airegent/building-settlebridge-in-a-weekend-a-voice-agent-that-explains-why-a-b2b-payment-is-stuck-372",
       "source": "Dev.to Next.js",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 05:39:45 +0000",
-      "summary": "More and more apps now arrive half-built by AI: a Lovable or Claude Code prototype, a Next.js front end, a Supabase database, deployed to Vercel in an afternoon. The demo works. Then someone asks the ",
+      "date": "Sun, 06 Dec 2026 18:14:05 +0000",
+      "summary": "When a B2B payment gets stuck, small suppliers in India often just wait, and nobody tells them why. The reason is usually in the paperwork: a PO and invoice that don't match, a delivery challan with n",
       "score": 5,
-      "titleZh": "Code audit for an AI-built app: what the report should contain"
+      "titleZh": "Building SettleBridge in a weekend: a voice agent that explains why a B2B payment is stuck"
     },
     {
-      "title": "Rate Us Button in Extensions: Detect Store by ID",
-      "link": "https://dev.to/extensionbooster/rate-us-button-in-extensions-detect-store-by-id-35dj",
+      "title": "7 AI agent design patterns, with code you can run",
+      "link": "https://dev.to/john_doe_1d1caee4c77f76a0/7-ai-agent-design-patterns-with-code-you-can-run-5819",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 05:35:49 +0000",
-      "summary": "Originally published on ExtensionBooster. A rate us button looks trivial until you ship the same code to more than one store. If the link is hardcoded, some users will land on a listing they never ins",
+      "date": "Sun, 06 Dec 2026 18:11:11 +0000",
+      "summary": "Most multi-agent systems are built from a handful of patterns. Once you can name them, it gets much easier to look at a messy agent and say what it should be. Here are the seven I see most often, each",
       "score": 5,
-      "titleZh": "Rate Us Button in Extensions: Detect Store by ID"
+      "titleZh": "7 AI agent design patterns, with code you can run"
+    },
+    {
+      "title": "5 Free PDF Tools Every Sanitary Shop Owner Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-sanitary-shop-owner-needs-no-signup-no-uploads-15en",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 06 Dec 2026 18:10:28 +0000",
+      "summary": "5 Free PDF Tools Every Sanitary Shop Owner Needs — No Signup, No Uploads A sanitary shop owner still has paperwork after the customers leave: a supplier's invoice for taps and fittings that needs scan",
+      "score": 5,
+      "titleZh": "5 Free PDF Tools Every Sanitary Shop Owner Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "How to Build Dynamic Forms in Next.js with JCees Forms",
+      "link": "https://dev.to/jceesforms/how-to-build-dynamic-forms-in-nextjs-with-jcees-forms-3ji3",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 06 Dec 2026 18:09:49 +0000",
+      "summary": "Originally published on JCees Forms. Form requirements change. A marketing team needs an extra field, validation rules need updating, or a campaign requires conditional logic. But should every form up",
+      "score": 5,
+      "titleZh": "How to Build Dynamic Forms in Next.js with JCees Forms"
     }
   ]
 }
