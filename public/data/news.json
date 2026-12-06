@@ -1,70 +1,10 @@
 {
-  "updated": "2026-12-05T18:37:41.953Z",
-  "date": "2026-12-05",
+  "updated": "2026-12-06T05:51:34.138Z",
+  "date": "2026-12-06",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sat, 05 Dec 2026 01:56:13 +0000",
-      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342",
-      "score": 247,
-      "titleZh": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sat, 05 Dec 2026 17:22:31 +0000",
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641",
-      "score": 208,
-      "titleZh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
-    },
-    {
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "link": "https://github.com/openai/mcpfs",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sat, 05 Dec 2026 13:06:08 +0000",
-      "summary": "Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105",
-      "score": 75,
-      "titleZh": "OpenAI mcpfs: MCP Filesystem Tools"
-    },
-    {
-      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sat, 05 Dec 2026 15:34:07 +0000",
-      "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533",
-      "score": 51,
-      "titleZh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
-    },
-    {
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sat, 05 Dec 2026 14:23:49 +0000",
-      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867",
-      "score": 43,
-      "titleZh": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
-    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -126,124 +66,184 @@
       "titleZh": "Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
-      "title": "Why raw YouTube views mislead creator research, and how to compute channel-relative lift",
-      "link": "https://dev.to/aixis_studio/why-raw-youtube-views-mislead-creator-research-and-how-to-compute-channel-relative-lift-1h49",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "score": 5,
+      "titleZh": "Introducing mid-conversation instructions in the Gemini API"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "score": 5,
+      "titleZh": "The latest AI news we announced in November 2026"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 03 Dec 2026 15:55:32 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "score": 5,
+      "titleZh": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "score": 5,
+      "titleZh": "3 Gemini holiday trends — and prompts to try"
+    },
+    {
+      "title": "A blog post that is a guest post draft: why the same text can't go on Medium",
+      "link": "https://dev.to/mobeenahmedgondal/a-blog-post-that-is-a-guest-post-draft-why-the-same-text-cant-go-on-medium-4e1e",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 06 Dec 2026 05:50:22 +0000",
+      "summary": "I write a lot about pay calculators. Every week I sit down with a topic, work through the maths, and turn it into a guide on my own site. Then someone suggests, quite reasonably, that I should post th",
+      "score": 5,
+      "titleZh": "A blog post that is a guest post draft: why the same text can't go on Medium"
+    },
+    {
+      "title": "Contrato de Prestação de Serviços para Freela e MEI: Cláusulas Anti-Calote + Como Assinar de Graça com Validade Jurídica no GOV.BR",
+      "link": "https://dev.to/fechapix/contrato-de-prestacao-de-servicos-para-freela-e-mei-clausulas-anti-calote-como-assinar-de-graca-367b",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 06 Dec 2026 05:47:42 +0000",
+      "summary": "Quem presta serviço como desenvolvedor freelancer, designer, eletricista, arquiteto ou MEI sabe que o maior prejuízo não é perder um orçamento — é trabalhar e não receber, ou ficar preso em pedidos in",
+      "score": 5,
+      "titleZh": "Contrato de Prestação de Serviços para Freela e MEI: Cláusulas Anti-Calote + Como Assinar de Graça com Validade Jurídica no GOV.BR"
+    },
+    {
+      "title": "Supabase Edge Functions: fixing 546 WORKER_RESOURCE_LIMIT when you embed a transcript",
+      "link": "https://dev.to/yyildiz/supabase-edge-functions-fixing-546-workerresourcelimit-when-you-embed-a-transcript-24c1",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 18:37:01 +0000",
-      "summary": "Raw view counts feel objective. They are not useless, but they answer the wrong research question. A million views on a very large channel may sit inside the expected distribution. Eighty thousand vie",
+      "date": "Sun, 06 Dec 2026 05:46:00 +0000",
+      "summary": "I was building a \"search what was said in my videos\" feature on Supabase: split each transcript into 30-second chunks, embed them with the built-in gte-small model, store the vectors in pgvector, and ",
       "score": 5,
-      "titleZh": "Why raw YouTube views mislead creator research, and how to compute channel-relative lift"
+      "titleZh": "Supabase Edge Functions: fixing 546 WORKER_RESOURCE_LIMIT when you embed a transcript"
     },
     {
-      "title": "Building a Zero-Dependency Saudi ZATCA Phase 1 & Phase 2 TLV QR Engine in Python (Decimal-Safe)",
-      "link": "https://dev.to/nbrain/building-a-zero-dependency-saudi-zatca-phase-1-phase-2-tlv-qr-engine-in-python-decimal-safe-4k9m",
+      "title": "Preview a YouTube thumbnail at feed size with CSS",
+      "link": "https://dev.to/hubvanta_e010a13f508283b0/preview-a-youtube-thumbnail-at-feed-size-with-css-1d6a",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 18:29:54 +0000",
-      "summary": "When engineering Cloud ERP and POS invoicing platforms for Saudi Arabia and the Gulf, one of the most common causes of silent compliance rejection is floating-point rounding drift and malformed Tag-Le",
+      "date": "Sun, 06 Dec 2026 05:42:48 +0000",
+      "summary": "When a creator tool displays a thumbnail in a card, the exported 16:9 image is usually much larger than the preview. Text that looks fine in the editor can disappear at a card width of 160 or 320 pixe",
       "score": 5,
-      "titleZh": "Building a Zero-Dependency Saudi ZATCA Phase 1 & Phase 2 TLV QR Engine in Python (Decimal-Safe)"
+      "titleZh": "Preview a YouTube thumbnail at feed size with CSS"
     },
     {
-      "title": "I hate making PowerPoint decks, so I built a skill for anti-slop single-file HTML presentations (it's actually good, trust me)",
-      "link": "https://dev.to/eduardo_debastiani_08bca/i-hate-making-powerpoint-decks-so-i-built-a-skill-for-anti-slop-single-file-html-presentations-2gmg",
+      "title": "Estoy construyendo Parlance: vocabulario técnico de tu profesión en otro idioma",
+      "link": "https://dev.to/arnalich/estoy-construyendo-parlance-vocabulario-tecnico-de-tu-profesion-en-otro-idioma-b04",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 18:28:39 +0000",
-      "summary": "I'm a speaker and AI Engineer, and I'm constantly putting together new presentations. By far, building the slides has always been the most time-consuming part, even when asking Codex to do it, and I w",
+      "date": "Sun, 06 Dec 2026 05:42:35 +0000",
+      "summary": "• Frases reales por oficio, con el significado explicado y audio al tocarlas • Una palabra nueva de tu profesión cada día • Filtros por oficio e idioma (EN, DE, FR, RU, JA)",
       "score": 5,
-      "titleZh": "I hate making PowerPoint decks, so I built a skill for anti-slop single-file HTML presentations (it's actually good, trust me)"
+      "titleZh": "Estoy construyendo Parlance: vocabulario técnico de tu profesión en otro idioma"
     },
     {
-      "title": "7 Free AI API Testing & Documentation Generators Every Developer Should Try in 2026",
-      "link": "https://dev.to/aidevtoolkit/7-free-ai-api-testing-documentation-generators-every-developer-should-try-in-2026-2j54",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 05 Dec 2026 18:27:14 +0000",
-      "summary": "AI-powered tools are transforming backend workflows in 2026 by automating integration tests, mocking payloads, and generating real-time documentation. For a complete list of 7 free AI API testing and ",
-      "score": 5,
-      "titleZh": "7 Free AI API Testing & Documentation Generators Every Developer Should Try in 2026"
-    },
-    {
-      "title": "n8n vs Make vs custom code: choosing an automation stack for a small team",
-      "link": "https://dev.to/platinumwebstudio/n8n-vs-make-vs-custom-code-choosing-an-automation-stack-for-a-small-team-2fbf",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 05 Dec 2026 18:26:00 +0000",
-      "summary": "A missed-call text that never sends is worse than no automation at all, because everyone assumes it works. Small teams rarely lose time on building the first workflow. They lose it six months later, w",
-      "score": 5,
-      "titleZh": "n8n vs Make vs custom code: choosing an automation stack for a small team"
-    },
-    {
-      "title": "5 Final Free PDF Tools Every Tax Consultant Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-final-free-pdf-tools-every-tax-consultant-needs-no-signup-no-uploads-53l5",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 05 Dec 2026 18:24:56 +0000",
-      "summary": "The first ten tools got the tax file scanned, merged, shrunk, split, signed, filled, straightened, converted, translated and shared — but a consultant's day has a final stretch. A 200-page annexure hi",
-      "score": 5,
-      "titleZh": "5 Final Free PDF Tools Every Tax Consultant Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "How to Trim Audio for an Art Podcast — Free, in Your Browser",
-      "link": "https://dev.to/zjch022/how-to-trim-audio-for-an-art-podcast-free-in-your-browser-3i43",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 05 Dec 2026 18:24:46 +0000",
-      "summary": "An art podcast is a conversation about looking — at paintings, photographs, sculpture, or the creative process itself. The challenge is keeping that conversation moving, because talk about art can dri",
-      "score": 5,
-      "titleZh": "How to Trim Audio for an Art Podcast — Free, in Your Browser"
-    },
-    {
-      "title": "SSL Certificates, HTTP Security Headers, and Mixed Content: What Actually Matters on Hosted vs. Self-Hosted Sites",
-      "link": "https://dev.to/siteredraft/ssl-certificates-http-security-headers-and-mixed-content-what-actually-matters-on-hosted-vs-13o0",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 05 Dec 2026 18:24:39 +0000",
-      "summary": "Most small business owners assume that once the browser shows https://, transport security is finished. In practice, three different issues break trust or trigger browser warnings even on sites that a",
-      "score": 5,
-      "titleZh": "SSL Certificates, HTTP Security Headers, and Mixed Content: What Actually Matters on Hosted vs. Self-Hosted Sites"
-    },
-    {
-      "title": "How to validate JSON-LD in a CI pipeline with Node and a schema validator",
-      "link": "https://dev.to/usmanishaqsemanticseo/how-to-validate-json-ld-in-a-ci-pipeline-with-node-and-a-schema-validator-g7k",
+      "title": "I built velvet-cast: a free, open-source Screen Studio alternative (Browser + Windows CLI)",
+      "link": "https://dev.to/rmrfenjoyer163/i-built-velvet-cast-a-free-open-source-screen-studio-alternative-browser-windows-cli-523m",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 18:24:34 +0000",
-      "summary": "To validate JSON-LD in CI, run a script after the build that reads every HTML file, parses each JSON-LD block, checks it against a JSON Schema and exits with code 1 on any error. This post gives a Nod",
+      "date": "Sun, 06 Dec 2026 05:42:23 +0000",
+      "summary": "Screen Studio is awesome for recording crisp product demos with smooth click-to-zoom, rounded corners, and studio shadows — but it is macOS-only and costs $29/month. On Windows and Linux, most develop",
       "score": 5,
-      "titleZh": "How to validate JSON-LD in a CI pipeline with Node and a schema validator"
+      "titleZh": "I built velvet-cast: a free, open-source Screen Studio alternative (Browser + Windows CLI)"
     },
     {
-      "title": "How to Create a Permanent Google Review Link and Non-Expiring Counter QR Code",
-      "link": "https://dev.to/siteredraft/how-to-create-a-permanent-google-review-link-and-non-expiring-counter-qr-code-ig",
+      "title": "Build a Booking Website in v0 With Opencals Skills (2026)",
+      "link": "https://dev.to/stangineer/build-a-booking-website-in-v0-with-opencals-skills-2026-d09",
+      "source": "Dev.to Next.js",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 06 Dec 2026 05:41:17 +0000",
+      "summary": "Originally published on opencals.com. The original stays updated; check it for the latest version. v0 writes the kind of code I'd write by hand: a Next.js app, server components, a clean lib/ folder. ",
+      "score": 5,
+      "titleZh": "Build a Booking Website in v0 With Opencals Skills (2026)"
+    },
+    {
+      "title": "5 More Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-more-free-pdf-tools-every-furniture-shop-owner-needs-no-signup-no-uploads-5b7c",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 05 Dec 2026 18:23:28 +0000",
-      "summary": "Most local businesses lose their best reviews to friction. You ask a happy customer to \"find us on Google and leave a review,\" they type your business name later at home, click the wrong listing, or f",
+      "date": "Sun, 06 Dec 2026 05:41:16 +0000",
+      "summary": "5 More Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads A furniture shop runs on paper: supplier invoices for timber and hardware, delivery challans for every order, a price lis",
       "score": 5,
-      "titleZh": "How to Create a Permanent Google Review Link and Non-Expiring Counter QR Code"
+      "titleZh": "5 More Free PDF Tools Every Furniture Shop Owner Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "Code audit for an AI-built app: what the report should contain",
+      "link": "https://dev.to/tirumala_rao_42902c822616/code-audit-for-an-ai-built-app-what-the-report-should-contain-5bal",
+      "source": "Dev.to Next.js",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 06 Dec 2026 05:39:45 +0000",
+      "summary": "More and more apps now arrive half-built by AI: a Lovable or Claude Code prototype, a Next.js front end, a Supabase database, deployed to Vercel in an afternoon. The demo works. Then someone asks the ",
+      "score": 5,
+      "titleZh": "Code audit for an AI-built app: what the report should contain"
+    },
+    {
+      "title": "Rate Us Button in Extensions: Detect Store by ID",
+      "link": "https://dev.to/extensionbooster/rate-us-button-in-extensions-detect-store-by-id-35dj",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 06 Dec 2026 05:35:49 +0000",
+      "summary": "Originally published on ExtensionBooster. A rate us button looks trivial until you ship the same code to more than one store. If the link is hardcoded, some users will land on a listing they never ins",
+      "score": 5,
+      "titleZh": "Rate Us Button in Extensions: Detect Store by ID"
     }
   ]
 }
