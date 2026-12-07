@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-07T06:16:44.307Z",
+  "updated": "2026-12-07T23:35:41.860Z",
   "date": "2026-12-07",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "LLM UI smells and how to avoid them",
-      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sun, 06 Dec 2026 13:36:11 +0000",
-      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703",
-      "score": 878,
-      "titleZh": "LLM UI smells and how to avoid them"
-    },
-    {
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "link": "https://twitter.com/game00dev/status/2129709935953076495",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sun, 06 Dec 2026 22:53:09 +0000",
-      "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769",
-      "score": 287,
-      "titleZh": "Claude now burns your own tokens preparing bug reports for Anthropic"
-    },
-    {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sun, 06 Dec 2026 20:29:13 +0000",
-      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397",
-      "score": 257,
-      "titleZh": "NSA weighing restrictions on AI-powered cryptography work"
-    },
-    {
-      "title": "Learnings from running an LLM honeypot network",
-      "link": "https://vectoral.com/blog/llm-honeypot-network",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sun, 06 Dec 2026 20:02:17 +0000",
-      "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125",
-      "score": 92,
-      "titleZh": "Learnings from running an LLM honeypot network"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "score": 5,
-      "titleZh": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 04 Dec 2026 16:00:00 GMT",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "score": 5,
-      "titleZh": "Expanding AI access for California’s public servants"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 04 Dec 2026 15:30:06 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Ash: a leading Physical AI model built for the edge"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "score": 5,
-      "titleZh": "Sierra completes 3 months of work in 2 days with Codex"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "link": "https://huggingface.co/blog/qwen4",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Welcome Qwen 4: Cutting-edge intelligence on-device"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "date": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
       "score": 5,
-      "titleZh": "Introducing mid-conversation instructions in the Gemini API"
+      "titleZh": "Join Google and Kaggle’s new AI Evaluation Intensive"
     },
     {
-      "title": "Food Delivery App Development: Essential Features and Strategies to Build a Successful Online Food Ordering Business",
-      "link": "https://dev.to/jayant_chhipa_d9f2b3e4c21/food-delivery-app-development-essential-features-and-strategies-to-build-a-successful-online-food-5epl",
-      "source": "Dev.to WebDev",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "link": "https://arxiv.org/abs/2612.06323",
+      "source": "ArXiv AI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Mon, 07 Dec 2026 06:12:46 +0000",
-      "summary": "The food delivery industry has transformed the way people order meals and interact with restaurants. With the increasing use of smartphones and digital platforms, customers now expect convenient food ",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts th",
       "score": 5,
-      "titleZh": "Food Delivery App Development: Essential Features and Strategies to Build a Successful Online Food Ordering Business"
+      "titleZh": "Why Personalized LLM Agents Fail at Implicit Preference Updates"
     },
     {
-      "title": "A tiny avatar pipeline: add a Santa hat, then fail the thumbnail check on purpose",
-      "link": "https://dev.to/mirarowan/a-tiny-avatar-pipeline-add-a-santa-hat-then-fail-the-thumbnail-check-on-purpose-1em2",
-      "source": "Dev.to WebDev",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "link": "https://arxiv.org/abs/2612.06327",
+      "source": "ArXiv AI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Mon, 07 Dec 2026 06:12:43 +0000",
-      "summary": "My December avatar mistakes are rarely about generation — they are about skipping the thumbnail check. Here is the tiny pipeline I use when I only need a Santa hat on an existing headshot. Select a re",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence di",
       "score": 5,
-      "titleZh": "A tiny avatar pipeline: add a Santa hat, then fail the thumbnail check on purpose"
+      "titleZh": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram"
     },
     {
-      "title": "Architecting a 4-Angle Barber Proportion & Receding Hairline Simulator in Next.js 15 (Fixing 30% Selfie Distortion)",
-      "link": "https://dev.to/scalpanalysis/architecting-a-4-angle-barber-proportion-receding-hairline-simulator-in-nextjs-15-fixing-30-51om",
-      "source": "Dev.to TS",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "link": "https://arxiv.org/abs/2612.06334",
+      "source": "ArXiv AI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Mon, 07 Dec 2026 06:11:27 +0000",
-      "summary": "Most browser-based AI haircut apps take a single 30 cm front-camera selfie and paste synthetic hair over the forehead. That works fine as a casual filter, but it breaks down completely for the user co",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow comp",
       "score": 5,
-      "titleZh": "Architecting a 4-Angle Barber Proportion & Receding Hairline Simulator in Next.js 15 (Fixing 30% Selfie Distortion)"
+      "titleZh": "SWO: Structured Workflow Optimization for Self-Improving AI Agents"
     },
     {
-      "title": "A 302 You Never Wrote: Debugging Blogger's ?m=1 Redirect for Googlebot",
-      "link": "https://dev.to/aistackguide/a-302-you-never-wrote-debugging-bloggers-m1-redirect-for-googlebot-54c2",
-      "source": "Dev.to WebDev",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "link": "https://arxiv.org/abs/2612.06341",
+      "source": "ArXiv AI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Mon, 07 Dec 2026 06:11:12 +0000",
-      "summary": "Search Console had been telling me a page \"failed: redirect error\" for a week. The page returned 200 in my browser, returned 200 to curl with a desktop user agent, and had a correct <link rel=\"canonic",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains cha",
       "score": 5,
-      "titleZh": "A 302 You Never Wrote: Debugging Blogger's ?m=1 Redirect for Googlebot"
+      "titleZh": "OwnPI: Your Own Principal Investigator"
     },
     {
-      "title": "5 Free PDF Tools Every Food Bank Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-food-bank-needs-no-signup-no-uploads-3i0c",
-      "source": "Dev.to WebDev",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "link": "https://arxiv.org/abs/2612.06345",
+      "source": "ArXiv AI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Mon, 07 Dec 2026 06:09:59 +0000",
-      "summary": "5 Free PDF Tools Every Food Bank Needs — No Signup, No Uploads A food bank runs on paper as much as on donated food: a donor's paper pledge form at a collection drive, a volunteer's signed agreement b",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass",
       "score": 5,
-      "titleZh": "5 Free PDF Tools Every Food Bank Needs — No Signup, No Uploads"
+      "titleZh": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages"
     },
     {
-      "title": "Why B2B SaaS Sites Lose 60% of Organic Traffic to Silent Technical Blockers (2026 Checklist)",
-      "link": "https://dev.to/jigneshsc/why-b2b-saas-sites-lose-60-of-organic-traffic-to-silent-technical-blockers-2026-checklist-2oij",
-      "source": "Dev.to WebDev",
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "link": "https://arxiv.org/abs/2612.06351",
+      "source": "ArXiv AI",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Mon, 07 Dec 2026 06:09:58 +0000",
-      "summary": "Most B2B SaaS websites don't lose organic traffic because of weak copywriting—they lose it because of silent technical blockers that prevent search engines and AI crawlers from parsing pages cleanly. ",
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightfo",
       "score": 5,
-      "titleZh": "Why B2B SaaS Sites Lose 60% of Organic Traffic to Silent Technical Blockers (2026 Checklist)"
+      "titleZh": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift"
     },
     {
-      "title": "AI coding tools wrote a useEffect that never stops: fix \"Maximum update depth exceeded\" and endless API calls in React",
-      "link": "https://dev.to/attilaalbert/ai-coding-tools-wrote-a-useeffect-that-never-stops-fix-maximum-update-depth-exceeded-and-endless-lb8",
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "link": "https://arxiv.org/abs/2612.06375",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Rele",
+      "score": 5,
+      "titleZh": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents"
+    },
+    {
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "link": "https://arxiv.org/abs/2612.06379",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Predi",
+      "score": 5,
+      "titleZh": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "Harness Adapters for All, Now!"
+    },
+    {
+      "title": "5 Consent Mode v2 mistakes we keep finding in GTM audits",
+      "link": "https://dev.to/noxtag/5-consent-mode-v2-mistakes-we-keep-finding-in-gtm-audits-4l2o",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 07 Dec 2026 06:09:44 +0000",
-      "summary": "By Tomás Herrera, NBT The page loads, the fan spins up, and the browser's network panel fills with the same request, hundreds of times. Or React gives up with: Maximum update depth exceeded. This can ",
+      "date": "Mon, 07 Dec 2026 23:33:02 +0000",
+      "summary": "We audit GA4 and Google Tag Manager setups for a living, and Consent Mode v2 is where most of them quietly break. In our study of 1,000 top websites, 72% of sites sending GA4 data had no Consent Mode ",
       "score": 5,
-      "titleZh": "AI coding tools wrote a useEffect that never stops: fix \"Maximum update depth exceeded\" and endless API calls in React"
+      "titleZh": "5 Consent Mode v2 mistakes we keep finding in GTM audits"
     },
     {
-      "title": "Fixing reversed Hebrew text in subtitles and PDFs (with a small JS snippet)",
-      "link": "https://dev.to/hebfix/fixing-reversed-hebrew-text-in-subtitles-and-pdfs-with-a-small-js-snippet-4f4h",
+      "title": "Build a \"chat with your docs\" assistant with Next.js, Supabase pgvector and Ollama",
+      "link": "https://dev.to/rizqihamid41/build-a-chat-with-your-docs-assistant-with-nextjs-supabase-pgvector-and-ollama-i4i",
+      "source": "Dev.to Next.js",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 07 Dec 2026 23:30:40 +0000",
+      "summary": "Ask a general-purpose LLM how long your product keeps raw data and you'll get one of two answers: a polite refusal, or a confident number it made up. The model has never seen your docs. Retrieval-augm",
+      "score": 5,
+      "titleZh": "Build a \"chat with your docs\" assistant with Next.js, Supabase pgvector and Ollama"
+    },
+    {
+      "title": "5 Free PDF Tools Every Home Inspection Service Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-home-inspection-service-needs-no-signup-no-uploads-3hn0",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 07 Dec 2026 23:29:28 +0000",
+      "summary": "A home inspection service's day runs on paper in every sense: a handwritten checklist at a property, the inspection report and photos that have to reach a buyer as one file, a photo-heavy report that ",
+      "score": 5,
+      "titleZh": "5 Free PDF Tools Every Home Inspection Service Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "Fixing GA4's AI Assistant Channel Undercount on a Law Firm Site",
+      "link": "https://dev.to/sbdmarketing/fixing-ga4s-ai-assistant-channel-undercount-on-a-law-firm-site-1a22",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 07 Dec 2026 23:28:05 +0000",
+      "summary": "In May 2026, Google Analytics 4 added an \"AI Assistant\" channel to its default channel group. For anyone maintaining analytics on a law firm site, that looked like the end of hand-built AI traffic rep",
+      "score": 5,
+      "titleZh": "Fixing GA4's AI Assistant Channel Undercount on a Law Firm Site"
+    },
+    {
+      "title": "What You Actually Keep on $1,000/mo in Digital Sales: Gumroad vs. Payhip vs. TekDonut",
+      "link": "https://dev.to/tekdonut/what-you-actually-keep-on-1000mo-in-digital-sales-gumroad-vs-payhip-vs-tekdonut-3kaf",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 07 Dec 2026 23:27:35 +0000",
+      "summary": "If you sell code kits, templates, 3D packs, audio, or PDFs online, platform fees eat into your margin faster than most creators realize. Here is a factual side-by-side breakdown of published platform ",
+      "score": 5,
+      "titleZh": "What You Actually Keep on $1,000/mo in Digital Sales: Gumroad vs. Payhip vs. TekDonut"
+    },
+    {
+      "title": "License-driven architecture: how an admin framework picked a print designer by treating LGPL as a one-vote veto",
+      "link": "https://dev.to/tx7do/license-driven-architecture-how-an-admin-framework-picked-a-print-designer-by-treating-lgpl-as-a-5h1k",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 07 Dec 2026 23:27:30 +0000",
+      "summary": "Deep dive into GoWind Admin's print-template module (workflow module was the last one). The design doc opens with a decision record that deserves to be quoted in any \"how to choose a dependency\" meeti",
+      "score": 5,
+      "titleZh": "License-driven architecture: how an admin framework picked a print designer by treating LGPL as a one-vote veto"
+    },
+    {
+      "title": "A BI dashboard designer where the backend never parses your schema: three frontends, optimistic locking, reversible history",
+      "link": "https://dev.to/tx7do/a-bi-dashboard-designer-where-the-backend-never-parses-your-schema-three-frontends-optimistic-2ikj",
+      "source": "Dev.to React",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 07 Dec 2026 23:25:48 +0000",
+      "summary": "Deep dive into GoWind Admin's BI dashboard module (part 8 introduced the scaffold; part 25 covered its contract philosophy). Every admin framework eventually grows a \"dashboard designer\", and most gro",
+      "score": 5,
+      "titleZh": "A BI dashboard designer where the backend never parses your schema: three frontends, optimistic locking, reversible history"
+    },
+    {
+      "title": "PNG vs Lossless WebP for 2D Game Sprite Sheets: Real Download Bytes, Decoded RGBA8 VRAM, and Hidden Alpha Pixels",
+      "link": "https://dev.to/member_ecae9f8e/png-vs-lossless-webp-for-2d-game-sprite-sheets-real-download-bytes-decoded-rgba8-vram-and-hidden-2l25",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 07 Dec 2026 06:09:38 +0000",
-      "summary": "Hebrew text that shows up backwards is a common headache with old subtitle files, PDFs, and text copied out of some design tools. Here is why it happens and a small way to fix it in the browser. Hebre",
+      "date": "Mon, 07 Dec 2026 23:25:44 +0000",
+      "summary": "If you build 2D games for the web (Phaser 3, PixiJS, HTML5 Canvas) or mobile (Unity, Godot, Cocos), you have probably wondered: Should I ship my transparent sprite sheets as PNG or lossless WebP—and d",
       "score": 5,
-      "titleZh": "Fixing reversed Hebrew text in subtitles and PDFs (with a small JS snippet)"
+      "titleZh": "PNG vs Lossless WebP for 2D Game Sprite Sheets: Real Download Bytes, Decoded RGBA8 VRAM, and Hidden Alpha Pixels"
     },
     {
-      "title": "Validating Credential Expiry in JavaScript",
-      "link": "https://dev.to/stampiq/validating-credential-expiry-in-javascript-2a8j",
-      "source": "Dev.to JS",
+      "title": "How to Trim Audio for a Flower Arranging Video — Free, in Your Browser",
+      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-flower-arranging-video-free-in-your-browser-299a",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 07 Dec 2026 06:07:49 +0000",
-      "summary": "An event credential may contain a participant identifier, but that does not mean the credential remains valid forever. Let's implement a simple JavaScript function for evaluating credential status and",
+      "date": "Mon, 07 Dec 2026 23:22:41 +0000",
+      "summary": "A flower arranging video works when the sound stays as calm as the hands on screen. Long silences while stems are trimmed, background chatter, and a slow start can all pull attention away from the arr",
       "score": 5,
-      "titleZh": "Validating Credential Expiry in JavaScript"
+      "titleZh": "How to Trim Audio for a Flower Arranging Video — Free, in Your Browser"
     },
     {
-      "title": "I read your shipped game's code instead of playing it",
-      "link": "https://dev.to/emilie_reads/i-read-your-shipped-games-code-instead-of-playing-it-2i3a",
-      "source": "Dev.to JS",
+      "title": "Déployer un serveur MCP en production sur Next.js en 2026 : architecture, sécurité et retour d'expérience",
+      "link": "https://dev.to/koudous13/deployer-un-serveur-mcp-en-production-sur-nextjs-en-2026-architecture-securite-et-retour-2fbj",
+      "source": "Dev.to Next.js",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 07 Dec 2026 06:06:38 +0000",
-      "summary": "If you ship a browser game, the file you upload knows more about it than the browser does. Not smarter. Honest. A playtest tells you how it feels, and feeling is a blend your brain does for free. The ",
+      "date": "Mon, 07 Dec 2026 23:21:34 +0000",
+      "summary": "En bref : En 2026, le transport Streamable HTTP permet de déployer un serveur MCP (Model Context Protocol) directement dans une Route Handler Next.js stateless sans maintenir de VPS dédié. Ce guide d'",
       "score": 5,
-      "titleZh": "I read your shipped game's code instead of playing it"
+      "titleZh": "Déployer un serveur MCP en production sur Next.js en 2026 : architecture, sécurité et retour d'expérience"
     }
   ]
 }
