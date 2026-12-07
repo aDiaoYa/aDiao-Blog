@@ -1,10 +1,58 @@
 {
-  "updated": "2026-12-06T18:31:56.508Z",
-  "date": "2026-12-06",
+  "updated": "2026-12-07T06:16:44.307Z",
+  "date": "2026-12-07",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sun, 06 Dec 2026 13:36:11 +0000",
+      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703",
+      "score": 878,
+      "titleZh": "LLM UI smells and how to avoid them"
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "link": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sun, 06 Dec 2026 22:53:09 +0000",
+      "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769",
+      "score": 287,
+      "titleZh": "Claude now burns your own tokens preparing bug reports for Anthropic"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sun, 06 Dec 2026 20:29:13 +0000",
+      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397",
+      "score": 257,
+      "titleZh": "NSA weighing restrictions on AI-powered cryptography work"
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "link": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sun, 06 Dec 2026 20:02:17 +0000",
+      "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125",
+      "score": 92,
+      "titleZh": "Learnings from running an LLM honeypot network"
+    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -78,172 +126,124 @@
       "titleZh": "Introducing mid-conversation instructions in the Gemini API"
     },
     {
-      "title": "The latest AI news we announced in November 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI",
+      "title": "Food Delivery App Development: Essential Features and Strategies to Build a Successful Online Food Ordering Business",
+      "link": "https://dev.to/jayant_chhipa_d9f2b3e4c21/food-delivery-app-development-essential-features-and-strategies-to-build-a-successful-online-food-5epl",
+      "source": "Dev.to WebDev",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "summary": "Here are Google’s latest AI updates from November 2026",
+      "date": "Mon, 07 Dec 2026 06:12:46 +0000",
+      "summary": "The food delivery industry has transformed the way people order meals and interact with restaurants. With the increasing use of smartphones and digital platforms, customers now expect convenient food ",
       "score": 5,
-      "titleZh": "The latest AI news we announced in November 2026"
+      "titleZh": "Food Delivery App Development: Essential Features and Strategies to Build a Successful Online Food Ordering Business"
     },
     {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "link": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "HuggingFace",
+      "title": "A tiny avatar pipeline: add a Santa hat, then fail the thumbnail check on purpose",
+      "link": "https://dev.to/mirarowan/a-tiny-avatar-pipeline-add-a-santa-hat-then-fail-the-thumbnail-check-on-purpose-1em2",
+      "source": "Dev.to WebDev",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Thu, 03 Dec 2026 15:55:32 GMT",
-      "summary": "",
+      "date": "Mon, 07 Dec 2026 06:12:43 +0000",
+      "summary": "My December avatar mistakes are rarely about generation — they are about skipping the thumbnail check. Here is the tiny pipeline I use when I only need a Santa hat on an existing headshot. Select a re",
       "score": 5,
-      "titleZh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+      "titleZh": "A tiny avatar pipeline: add a Santa hat, then fail the thumbnail check on purpose"
     },
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "score": 5,
-      "titleZh": "Intuit and OpenAI build NightFalcon to secure complex workflows"
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "score": 5,
-      "titleZh": "3 Gemini holiday trends — and prompts to try"
-    },
-    {
-      "title": "Resilient Playwright Scraping in TypeScript: Token-Bucket Rate Limiting, ETag Caching, and Dead-Letter Recovery",
-      "link": "https://dev.to/yunseokseo/resilient-playwright-scraping-in-typescript-token-bucket-rate-limiting-etag-caching-and-1795",
+      "title": "Architecting a 4-Angle Barber Proportion & Receding Hairline Simulator in Next.js 15 (Fixing 30% Selfie Distortion)",
+      "link": "https://dev.to/scalpanalysis/architecting-a-4-angle-barber-proportion-receding-hairline-simulator-in-nextjs-15-fixing-30-51om",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 18:24:50 +0000",
-      "summary": "Every scraper works on day one. Day fourteen is the real test: the selector moved, the site started answering 429, the process was killed halfway through page 8,000, and the \"daily\" job has been quiet",
+      "date": "Mon, 07 Dec 2026 06:11:27 +0000",
+      "summary": "Most browser-based AI haircut apps take a single 30 cm front-camera selfie and paste synthetic hair over the forehead. That works fine as a casual filter, but it breaks down completely for the user co",
       "score": 5,
-      "titleZh": "Resilient Playwright Scraping in TypeScript: Token-Bucket Rate Limiting, ETag Caching, and Dead-Letter Recovery"
+      "titleZh": "Architecting a 4-Angle Barber Proportion & Receding Hairline Simulator in Next.js 15 (Fixing 30% Selfie Distortion)"
     },
     {
-      "title": "Shipping an AI Mobile App in Expo (React Native): Streaming SSE, Custom Markdown AST, Token Budgets & RevenueCat",
-      "link": "https://dev.to/yunseokseo/shipping-an-ai-mobile-app-in-expo-react-native-streaming-sse-custom-markdown-ast-token-budgets-2gmo",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 06 Dec 2026 18:22:13 +0000",
-      "summary": "Every AI chat demo looks great on a laptop. Then you put it on a phone and the problems start: there is no EventSource in React Native, a network chunk can split a JSON payload in half, the model's ma",
-      "score": 5,
-      "titleZh": "Shipping an AI Mobile App in Expo (React Native): Streaming SSE, Custom Markdown AST, Token Budgets & RevenueCat"
-    },
-    {
-      "title": "Why a 20px SVG icon shrinks in a flex sidebar",
-      "link": "https://dev.to/svgicons/why-a-20px-svg-icon-shrinks-in-a-flex-sidebar-3gg3",
+      "title": "A 302 You Never Wrote: Debugging Blogger's ?m=1 Redirect for Googlebot",
+      "link": "https://dev.to/aistackguide/a-302-you-never-wrote-debugging-bloggers-m1-redirect-for-googlebot-54c2",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 18:22:09 +0000",
-      "summary": "The Overview icon looked fine. The icon beside a longer translated label looked smaller, even though both SVGs had a width of 20px. I put the same SVG in two flex rows and measured the rendered width ",
+      "date": "Mon, 07 Dec 2026 06:11:12 +0000",
+      "summary": "Search Console had been telling me a page \"failed: redirect error\" for a week. The page returned 200 in my browser, returned 200 to curl with a desktop user agent, and had a correct <link rel=\"canonic",
       "score": 5,
-      "titleZh": "Why a 20px SVG icon shrinks in a flex sidebar"
+      "titleZh": "A 302 You Never Wrote: Debugging Blogger's ?m=1 Redirect for Googlebot"
     },
     {
-      "title": "Should every user get a slightly different version of your app?",
-      "link": "https://dev.to/remycalder/should-every-user-get-a-slightly-different-version-of-your-app-knm",
+      "title": "5 Free PDF Tools Every Food Bank Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-food-bank-needs-no-signup-no-uploads-3i0c",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 18:22:06 +0000",
-      "summary": "I'm Remy. This month I'm putting 18 early ideas in front of people and building the ones people actually want. This one I go back and forth on myself, so I'm curious what you think. The problem: most ",
+      "date": "Mon, 07 Dec 2026 06:09:59 +0000",
+      "summary": "5 Free PDF Tools Every Food Bank Needs — No Signup, No Uploads A food bank runs on paper as much as on donated food: a donor's paper pledge form at a collection drive, a volunteer's signed agreement b",
       "score": 5,
-      "titleZh": "Should every user get a slightly different version of your app?"
+      "titleZh": "5 Free PDF Tools Every Food Bank Needs — No Signup, No Uploads"
     },
     {
-      "title": "What Coding Agents Get Wrong in NetSuite, and 100 Skills That Catch It",
-      "link": "https://dev.to/azharthegreat/what-coding-agents-get-wrong-in-netsuite-and-100-skills-that-catch-it-3kn7",
+      "title": "Why B2B SaaS Sites Lose 60% of Organic Traffic to Silent Technical Blockers (2026 Checklist)",
+      "link": "https://dev.to/jigneshsc/why-b2b-saas-sites-lose-60-of-organic-traffic-to-silent-technical-blockers-2026-checklist-2oij",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 07 Dec 2026 06:09:58 +0000",
+      "summary": "Most B2B SaaS websites don't lose organic traffic because of weak copywriting—they lose it because of silent technical blockers that prevent search engines and AI crawlers from parsing pages cleanly. ",
+      "score": 5,
+      "titleZh": "Why B2B SaaS Sites Lose 60% of Organic Traffic to Silent Technical Blockers (2026 Checklist)"
+    },
+    {
+      "title": "AI coding tools wrote a useEffect that never stops: fix \"Maximum update depth exceeded\" and endless API calls in React",
+      "link": "https://dev.to/attilaalbert/ai-coding-tools-wrote-a-useeffect-that-never-stops-fix-maximum-update-depth-exceeded-and-endless-lb8",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 18:19:11 +0000",
-      "summary": "Ask a coding agent for a NetSuite User Event script and you will often get something that reads well and would not survive a deploy. The agent knows JavaScript. It does not know which N/ members exist",
+      "date": "Mon, 07 Dec 2026 06:09:44 +0000",
+      "summary": "By Tomás Herrera, NBT The page loads, the fan spins up, and the browser's network panel fills with the same request, hundreds of times. Or React gives up with: Maximum update depth exceeded. This can ",
       "score": 5,
-      "titleZh": "What Coding Agents Get Wrong in NetSuite, and 100 Skills That Catch It"
+      "titleZh": "AI coding tools wrote a useEffect that never stops: fix \"Maximum update depth exceeded\" and endless API calls in React"
     },
     {
-      "title": "Auditing /llms.txt, AI Crawler robots.txt & SPF/DMARC/RDAP from Claude Code and Cursor via Free Remote MCP",
-      "link": "https://dev.to/quantforgedata/auditing-llmstxt-ai-crawler-robotstxt-spfdmarcrdap-from-claude-code-and-cursor-via-free-49f2",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 06 Dec 2026 18:15:51 +0000",
-      "summary": "Two recurring pre-launch checks slip through the cracks on almost every engineering team: Is our site actually readable by modern search and AI discovery crawlers? (Valid canonical tags, Schema.org JS",
-      "score": 5,
-      "titleZh": "Auditing /llms.txt, AI Crawler robots.txt & SPF/DMARC/RDAP from Claude Code and Cursor via Free Remote MCP"
-    },
-    {
-      "title": "Building SettleBridge in a weekend: a voice agent that explains why a B2B payment is stuck",
-      "link": "https://dev.to/airegent/building-settlebridge-in-a-weekend-a-voice-agent-that-explains-why-a-b2b-payment-is-stuck-372",
-      "source": "Dev.to Next.js",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 06 Dec 2026 18:14:05 +0000",
-      "summary": "When a B2B payment gets stuck, small suppliers in India often just wait, and nobody tells them why. The reason is usually in the paperwork: a PO and invoice that don't match, a delivery challan with n",
-      "score": 5,
-      "titleZh": "Building SettleBridge in a weekend: a voice agent that explains why a B2B payment is stuck"
-    },
-    {
-      "title": "7 AI agent design patterns, with code you can run",
-      "link": "https://dev.to/john_doe_1d1caee4c77f76a0/7-ai-agent-design-patterns-with-code-you-can-run-5819",
+      "title": "Fixing reversed Hebrew text in subtitles and PDFs (with a small JS snippet)",
+      "link": "https://dev.to/hebfix/fixing-reversed-hebrew-text-in-subtitles-and-pdfs-with-a-small-js-snippet-4f4h",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 18:11:11 +0000",
-      "summary": "Most multi-agent systems are built from a handful of patterns. Once you can name them, it gets much easier to look at a messy agent and say what it should be. Here are the seven I see most often, each",
+      "date": "Mon, 07 Dec 2026 06:09:38 +0000",
+      "summary": "Hebrew text that shows up backwards is a common headache with old subtitle files, PDFs, and text copied out of some design tools. Here is why it happens and a small way to fix it in the browser. Hebre",
       "score": 5,
-      "titleZh": "7 AI agent design patterns, with code you can run"
+      "titleZh": "Fixing reversed Hebrew text in subtitles and PDFs (with a small JS snippet)"
     },
     {
-      "title": "5 Free PDF Tools Every Sanitary Shop Owner Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-sanitary-shop-owner-needs-no-signup-no-uploads-15en",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 06 Dec 2026 18:10:28 +0000",
-      "summary": "5 Free PDF Tools Every Sanitary Shop Owner Needs — No Signup, No Uploads A sanitary shop owner still has paperwork after the customers leave: a supplier's invoice for taps and fittings that needs scan",
-      "score": 5,
-      "titleZh": "5 Free PDF Tools Every Sanitary Shop Owner Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "How to Build Dynamic Forms in Next.js with JCees Forms",
-      "link": "https://dev.to/jceesforms/how-to-build-dynamic-forms-in-nextjs-with-jcees-forms-3ji3",
+      "title": "Validating Credential Expiry in JavaScript",
+      "link": "https://dev.to/stampiq/validating-credential-expiry-in-javascript-2a8j",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 06 Dec 2026 18:09:49 +0000",
-      "summary": "Originally published on JCees Forms. Form requirements change. A marketing team needs an extra field, validation rules need updating, or a campaign requires conditional logic. But should every form up",
+      "date": "Mon, 07 Dec 2026 06:07:49 +0000",
+      "summary": "An event credential may contain a participant identifier, but that does not mean the credential remains valid forever. Let's implement a simple JavaScript function for evaluating credential status and",
       "score": 5,
-      "titleZh": "How to Build Dynamic Forms in Next.js with JCees Forms"
+      "titleZh": "Validating Credential Expiry in JavaScript"
+    },
+    {
+      "title": "I read your shipped game's code instead of playing it",
+      "link": "https://dev.to/emilie_reads/i-read-your-shipped-games-code-instead-of-playing-it-2i3a",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 07 Dec 2026 06:06:38 +0000",
+      "summary": "If you ship a browser game, the file you upload knows more about it than the browser does. Not smarter. Honest. A playtest tells you how it feels, and feeling is a blend your brain does for free. The ",
+      "score": 5,
+      "titleZh": "I read your shipped game's code instead of playing it"
     }
   ]
 }
