@@ -1,10 +1,22 @@
 {
-  "updated": "2026-12-07T23:35:41.860Z",
-  "date": "2026-12-07",
+  "updated": "2026-12-08T09:51:42.541Z",
+  "date": "2026-12-08",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "集线器上的后量子 SSH"
+    },
     {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -15,103 +27,7 @@
       "date": "Mon, 07 Dec 2026 18:00:00 +0000",
       "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
       "score": 5,
-      "titleZh": "Join Google and Kaggle’s new AI Evaluation Intensive"
-    },
-    {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "link": "https://arxiv.org/abs/2612.06323",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts th",
-      "score": 5,
-      "titleZh": "Why Personalized LLM Agents Fail at Implicit Preference Updates"
-    },
-    {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "link": "https://arxiv.org/abs/2612.06327",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence di",
-      "score": 5,
-      "titleZh": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram"
-    },
-    {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "link": "https://arxiv.org/abs/2612.06334",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow comp",
-      "score": 5,
-      "titleZh": "SWO: Structured Workflow Optimization for Self-Improving AI Agents"
-    },
-    {
-      "title": "OwnPI: Your Own Principal Investigator",
-      "link": "https://arxiv.org/abs/2612.06341",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains cha",
-      "score": 5,
-      "titleZh": "OwnPI: Your Own Principal Investigator"
-    },
-    {
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "link": "https://arxiv.org/abs/2612.06345",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass",
-      "score": 5,
-      "titleZh": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages"
-    },
-    {
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "link": "https://arxiv.org/abs/2612.06351",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightfo",
-      "score": 5,
-      "titleZh": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift"
-    },
-    {
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "link": "https://arxiv.org/abs/2612.06375",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Rele",
-      "score": 5,
-      "titleZh": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents"
-    },
-    {
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "link": "https://arxiv.org/abs/2612.06379",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Predi",
-      "score": 5,
-      "titleZh": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction"
+      "titleZh": "加入 Google 和 Kaggle 的新人工智能评估强化课程"
     },
     {
       "title": "Harness Adapters for All, Now!",
@@ -123,127 +39,211 @@
       "date": "Mon, 07 Dec 2026 00:00:00 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Harness Adapters for All, Now!"
+      "titleZh": "现在就为所有人提供安全带适配器！"
     },
     {
-      "title": "5 Consent Mode v2 mistakes we keep finding in GTM audits",
-      "link": "https://dev.to/noxtag/5-consent-mode-v2-mistakes-we-keep-finding-in-gtm-audits-4l2o",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "score": 5,
+      "titleZh": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "score": 5,
+      "titleZh": "扩大加州公务员的人工智能使用范围"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 04 Dec 2026 15:30:06 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "Ash：专为边缘构建的领先物理 AI 模型"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "score": 5,
+      "titleZh": "Sierra 在 2 天内完成了 Codex 3 个月的工作"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "link": "https://huggingface.co/blog/qwen4",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "欢迎Qwen 4：尖端智能设备"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "score": 5,
+      "titleZh": "在 Gemini API 中引入对话中指令"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "score": 5,
+      "titleZh": "我们于 2026 年 11 月公布的最新 AI 新闻"
+    },
+    {
+      "title": "How I Dropped a 5,182-Error Federal PDF to 0 veraPDF Errors (Ghostscript, CIDFonts & pikepdf)",
+      "link": "https://dev.to/swift_inhk_2416e8c163d05/how-i-dropped-a-5182-error-federal-pdf-to-0-verapdf-errors-ghostscript-cidfonts-pikepdf-5g99",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 08 Dec 2026 09:50:15 +0000",
+      "summary": "With the US ADA Title II (April 2026 / April 2027) and EU EAA deadlines coming up, I spent the past few weeks building a PDF/UA-1 (ISO 14289-1) and PDF/UA-2 (ISO 14289-2) validator and automated remed",
+      "score": 5,
+      "titleZh": "我如何将 5,182 个错误的联邦 PDF 删除为 0 个 veraPDF 错误（Ghostscript、CIDFonts 和 pikepdf）"
+    },
+    {
+      "title": "5 Free PDF Tools Every Funeral Home Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-funeral-home-needs-no-signup-no-uploads-jk8",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 08 Dec 2026 09:49:22 +0000",
+      "summary": "5 Free PDF Tools Every Funeral Home Needs — No Signup, No Uploads A funeral home runs on paper as much as it runs on care: a hand-written service arrangement form filled in with a grieving family, a s",
+      "score": 5,
+      "titleZh": "每个殡仪馆都需要的 5 个免费 PDF 工具 — 无需注册，无需上传"
+    },
+    {
+      "title": "What a countdown list needs: five details that make it useful",
+      "link": "https://dev.to/nortiqtools/what-a-countdown-list-needs-five-details-that-make-it-useful-3fm3",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 08 Dec 2026 09:48:52 +0000",
+      "summary": "Important dates sneak up when they live in your head. Trips, weddings, deadlines and holidays all end up in one vague pile of \"later\", and checking each one means counting on a calendar again. Here is",
+      "score": 5,
+      "titleZh": "倒计时列表需要什么：使它有用的五个细节"
+    },
+    {
+      "title": "Erreurs 404, 500, 503 : que veulent-elles dire ?",
+      "link": "https://dev.to/souinihosting/erreurs-404-500-503-que-veulent-elles-dire--1ald",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 08 Dec 2026 09:46:52 +0000",
+      "summary": "Transparence : article rédigé par l'équipe SOUINIHOSTING, hébergeur basé au Maroc. Quand une page ne s'ouvre pas, le navigateur affiche souvent un code. Voici les plus courants. 404, page introuvable.",
+      "score": 5,
+      "titleZh": "错误 404、500、503 ： que veulent-elles dire ？"
+    },
+    {
+      "title": "Pure-TypeScript Imperial Construction Calculators: Concrete Slabs, Post-Frame Pole Barns, and IRC R310.2 Basement Egress",
+      "link": "https://dev.to/plumbdraft/pure-typescript-imperial-construction-calculators-concrete-slabs-post-frame-pole-barns-and-irc-2abe",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 08 Dec 2026 09:46:38 +0000",
+      "summary": "Most online construction calculators are either ad-riddled jQuery forms that hide half their assumptions, or thin LLM wrappers that routinely confuse square feet with cubic yards and fail basic buildi",
+      "score": 5,
+      "titleZh": "Pure-TypeScript 帝国建筑计算器：混凝土板、柱框杆谷仓和 IRC R310.2 地下室出口"
+    },
+    {
+      "title": "Converting a folder of images to SVG with an API",
+      "link": "https://dev.to/svgmaker-io/converting-a-folder-of-images-to-svg-with-an-api-li2",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 07 Dec 2026 23:33:02 +0000",
-      "summary": "We audit GA4 and Google Tag Manager setups for a living, and Consent Mode v2 is where most of them quietly break. In our study of 1,000 top websites, 72% of sites sending GA4 data had no Consent Mode ",
+      "date": "Tue, 08 Dec 2026 09:45:49 +0000",
+      "summary": "Converting one PNG to SVG is a drag and drop. Converting four hundred is a script. Here is how we would write that script against our API. There are two ways to turn pixels into vectors, and they suit",
       "score": 5,
-      "titleZh": "5 Consent Mode v2 mistakes we keep finding in GTM audits"
+      "titleZh": "使用 API 将图像文件夹转换为 SVG"
     },
     {
-      "title": "Build a \"chat with your docs\" assistant with Next.js, Supabase pgvector and Ollama",
-      "link": "https://dev.to/rizqihamid41/build-a-chat-with-your-docs-assistant-with-nextjs-supabase-pgvector-and-ollama-i4i",
-      "source": "Dev.to Next.js",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 07 Dec 2026 23:30:40 +0000",
-      "summary": "Ask a general-purpose LLM how long your product keeps raw data and you'll get one of two answers: a polite refusal, or a confident number it made up. The model has never seen your docs. Retrieval-augm",
-      "score": 5,
-      "titleZh": "Build a \"chat with your docs\" assistant with Next.js, Supabase pgvector and Ollama"
-    },
-    {
-      "title": "5 Free PDF Tools Every Home Inspection Service Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-home-inspection-service-needs-no-signup-no-uploads-3hn0",
+      "title": "Odoo Implementation Services: From Initial Scoping to System Integration",
+      "link": "https://dev.to/mahir_amaan_0f5bfc60bb9b7/odoo-implementation-services-from-initial-scoping-to-system-integration-hj5",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 07 Dec 2026 23:29:28 +0000",
-      "summary": "A home inspection service's day runs on paper in every sense: a handwritten checklist at a property, the inspection report and photos that have to reach a buyer as one file, a photo-heavy report that ",
+      "date": "Tue, 08 Dec 2026 09:44:08 +0000",
+      "summary": "An Odoo deployment can have correctly configured modules and still fail operationally when business rules, legacy data, and external systems do not agree. This usually surfaces when sales orders reach",
       "score": 5,
-      "titleZh": "5 Free PDF Tools Every Home Inspection Service Needs — No Signup, No Uploads"
+      "titleZh": "Odoo 实施服务：从初始范围界定到系统集成"
     },
     {
-      "title": "Fixing GA4's AI Assistant Channel Undercount on a Law Firm Site",
-      "link": "https://dev.to/sbdmarketing/fixing-ga4s-ai-assistant-channel-undercount-on-a-law-firm-site-1a22",
+      "title": "Offline-First React Native & Low-Latency WebRTC vs. HLS Architecture for EdTech Apps (2026)",
+      "link": "https://dev.to/katyaayani_astrologe/offline-first-react-native-low-latency-webrtc-vs-hls-architecture-for-edtech-apps-2026-2131",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 07 Dec 2026 23:28:05 +0000",
-      "summary": "In May 2026, Google Analytics 4 added an \"AI Assistant\" channel to its default channel group. For anyone maintaining analytics on a law firm site, that looked like the end of hand-built AI traffic rep",
+      "date": "Tue, 08 Dec 2026 09:42:28 +0000",
+      "summary": "Delivering uninterrupted video lectures and live interactive doubt-solving across Tier-2 and Tier-3 Indian telecom networks requires combining an offline-first mobile storage engine with adaptive low-",
       "score": 5,
-      "titleZh": "Fixing GA4's AI Assistant Channel Undercount on a Law Firm Site"
+      "titleZh": "EdTech 应用程序的离线优先 React Native 和低延迟 WebRTC 与 HLS 架构 (2026)"
     },
     {
-      "title": "What You Actually Keep on $1,000/mo in Digital Sales: Gumroad vs. Payhip vs. TekDonut",
-      "link": "https://dev.to/tekdonut/what-you-actually-keep-on-1000mo-in-digital-sales-gumroad-vs-payhip-vs-tekdonut-3kaf",
+      "title": "How Web3 Technology Is Transforming the Future of Game Development",
+      "link": "https://dev.to/reyofficial/how-web3-technology-is-transforming-the-future-of-game-development-3dfo",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 07 Dec 2026 23:27:35 +0000",
-      "summary": "If you sell code kits, templates, 3D packs, audio, or PDFs online, platform fees eat into your margin faster than most creators realize. Here is a factual side-by-side breakdown of published platform ",
+      "date": "Tue, 08 Dec 2026 09:42:17 +0000",
+      "summary": "How Web3 Technology Is Transforming the Future of Game Development Web3 technology is introducing new possibilities in the gaming industry by combining blockchain, digital ownership, and decentralized",
       "score": 5,
-      "titleZh": "What You Actually Keep on $1,000/mo in Digital Sales: Gumroad vs. Payhip vs. TekDonut"
+      "titleZh": "Web3 技术如何改变游戏开发的未来"
     },
     {
-      "title": "License-driven architecture: how an admin framework picked a print designer by treating LGPL as a one-vote veto",
-      "link": "https://dev.to/tx7do/license-driven-architecture-how-an-admin-framework-picked-a-print-designer-by-treating-lgpl-as-a-5h1k",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 07 Dec 2026 23:27:30 +0000",
-      "summary": "Deep dive into GoWind Admin's print-template module (workflow module was the last one). The design doc opens with a decision record that deserves to be quoted in any \"how to choose a dependency\" meeti",
-      "score": 5,
-      "titleZh": "License-driven architecture: how an admin framework picked a print designer by treating LGPL as a one-vote veto"
-    },
-    {
-      "title": "A BI dashboard designer where the backend never parses your schema: three frontends, optimistic locking, reversible history",
-      "link": "https://dev.to/tx7do/a-bi-dashboard-designer-where-the-backend-never-parses-your-schema-three-frontends-optimistic-2ikj",
-      "source": "Dev.to React",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 07 Dec 2026 23:25:48 +0000",
-      "summary": "Deep dive into GoWind Admin's BI dashboard module (part 8 introduced the scaffold; part 25 covered its contract philosophy). Every admin framework eventually grows a \"dashboard designer\", and most gro",
-      "score": 5,
-      "titleZh": "A BI dashboard designer where the backend never parses your schema: three frontends, optimistic locking, reversible history"
-    },
-    {
-      "title": "PNG vs Lossless WebP for 2D Game Sprite Sheets: Real Download Bytes, Decoded RGBA8 VRAM, and Hidden Alpha Pixels",
-      "link": "https://dev.to/member_ecae9f8e/png-vs-lossless-webp-for-2d-game-sprite-sheets-real-download-bytes-decoded-rgba8-vram-and-hidden-2l25",
+      "title": "How seek-bar preview thumbnails work: sprite sheets, WebVTT and a little JavaScript",
+      "link": "https://dev.to/monisha_90/how-seek-bar-preview-thumbnails-work-sprite-sheets-webvtt-and-a-little-javascript-2ja9",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 07 Dec 2026 23:25:44 +0000",
-      "summary": "If you build 2D games for the web (Phaser 3, PixiJS, HTML5 Canvas) or mobile (Unity, Godot, Cocos), you have probably wondered: Should I ship my transparent sprite sheets as PNG or lossless WebP—and d",
+      "date": "Tue, 08 Dec 2026 09:42:15 +0000",
+      "summary": "Disclosure: I work at TPStreams. Hover over the progress bar on most streaming sites and a small frame pops up showing what happens at that point in the video. These are called preview thumbnails, hov",
       "score": 5,
-      "titleZh": "PNG vs Lossless WebP for 2D Game Sprite Sheets: Real Download Bytes, Decoded RGBA8 VRAM, and Hidden Alpha Pixels"
-    },
-    {
-      "title": "How to Trim Audio for a Flower Arranging Video — Free, in Your Browser",
-      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-flower-arranging-video-free-in-your-browser-299a",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 07 Dec 2026 23:22:41 +0000",
-      "summary": "A flower arranging video works when the sound stays as calm as the hands on screen. Long silences while stems are trimmed, background chatter, and a slow start can all pull attention away from the arr",
-      "score": 5,
-      "titleZh": "How to Trim Audio for a Flower Arranging Video — Free, in Your Browser"
-    },
-    {
-      "title": "Déployer un serveur MCP en production sur Next.js en 2026 : architecture, sécurité et retour d'expérience",
-      "link": "https://dev.to/koudous13/deployer-un-serveur-mcp-en-production-sur-nextjs-en-2026-architecture-securite-et-retour-2fbj",
-      "source": "Dev.to Next.js",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 07 Dec 2026 23:21:34 +0000",
-      "summary": "En bref : En 2026, le transport Streamable HTTP permet de déployer un serveur MCP (Model Context Protocol) directement dans une Route Handler Next.js stateless sans maintenir de VPS dédié. Ce guide d'",
-      "score": 5,
-      "titleZh": "Déployer un serveur MCP en production sur Next.js en 2026 : architecture, sécurité et retour d'expérience"
+      "titleZh": "搜索栏预览缩略图的工作原理：精灵表、WebVTT 和一些 JavaScript"
     }
   ]
 }
