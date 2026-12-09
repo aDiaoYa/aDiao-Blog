@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-08T09:51:42.541Z",
-  "date": "2026-12-08",
+  "updated": "2026-12-09T09:41:44.407Z",
+  "date": "2026-12-09",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Post-quantum SSH on the Hub",
-      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "link": "https://arxiv.org/abs/2612.11759",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patie",
+      "score": 5,
+      "titleZh": "值得信赖的医疗保健法学硕士：临床安全性、同理心和阿谀奉承的基准"
+    },
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "link": "https://arxiv.org/abs/2612.11765",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing ",
+      "score": 5,
+      "titleZh": "约束交互下代理驱动的 RTL 优化：候选评估和物理设计结果的证据审计研究"
+    },
+    {
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "link": "https://arxiv.org/abs/2612.11766",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: ",
+      "score": 5,
+      "titleZh": "基于图形的多模式代理，用于可靠的电力线运营和维护"
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "link": "https://arxiv.org/abs/2612.11771",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM a",
+      "score": 5,
+      "titleZh": "使用 LLM 代理分解 IC3 陷入困境的地方进行硬件模型检查"
+    },
+    {
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "link": "https://arxiv.org/abs/2612.11820",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the ac",
+      "score": 5,
+      "titleZh": "了解何时使用 CRDO-AC 架构发布、修订或升级语言模型决策"
+    },
+    {
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "link": "https://arxiv.org/abs/2612.11826",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP)",
+      "score": 5,
+      "titleZh": "代理人工智能中的正交缩放：为什么 YPipe 全栈神经符号人工智能平台中的 0.8B 小语言模型在安全护栏上优于 70B-671B 法学硕士"
+    },
+    {
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "link": "https://arxiv.org/abs/2612.11856",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an imm",
+      "score": 5,
+      "titleZh": "宪法多阶递归自我改进：随时有效的统计门控和沙盒元优化"
+    },
+    {
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "link": "https://arxiv.org/abs/2612.11870",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on l",
+      "score": 5,
+      "titleZh": "大型语言模型可以驾驶无人机吗？能力边界研究"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "link": "https://huggingface.co/blog/allenai/specter3",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "date": "Tue, 08 Dec 2026 20:06:21 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "集线器上的后量子 SSH"
+      "titleZh": "SPECTER3：用于科学检索和专利检索的嵌入"
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 18:00:00 +0000",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "score": 5,
-      "titleZh": "加入 Google 和 Kaggle 的新人工智能评估强化课程"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "link": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "现在就为所有人提供安全带适配器！"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
       "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "date": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "score": 5,
-      "titleZh": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明"
+      "titleZh": "扩大对关键漏洞的协调响应"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 04 Dec 2026 16:00:00 GMT",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "score": 5,
-      "titleZh": "扩大加州公务员的人工智能使用范围"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 04 Dec 2026 15:30:06 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Ash：专为边缘构建的领先物理 AI 模型"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "score": 5,
-      "titleZh": "Sierra 在 2 天内完成了 Codex 3 个月的工作"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "link": "https://huggingface.co/blog/qwen4",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "欢迎Qwen 4：尖端智能设备"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "score": 5,
-      "titleZh": "在 Gemini API 中引入对话中指令"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "score": 5,
-      "titleZh": "我们于 2026 年 11 月公布的最新 AI 新闻"
-    },
-    {
-      "title": "How I Dropped a 5,182-Error Federal PDF to 0 veraPDF Errors (Ghostscript, CIDFonts & pikepdf)",
-      "link": "https://dev.to/swift_inhk_2416e8c163d05/how-i-dropped-a-5182-error-federal-pdf-to-0-verapdf-errors-ghostscript-cidfonts-pikepdf-5g99",
+      "title": "5 Free PDF Tools Every Cardiologist Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-cardiologist-needs-no-signup-no-uploads-59m7",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 08 Dec 2026 09:50:15 +0000",
-      "summary": "With the US ADA Title II (April 2026 / April 2027) and EU EAA deadlines coming up, I spent the past few weeks building a PDF/UA-1 (ISO 14289-1) and PDF/UA-2 (ISO 14289-2) validator and automated remed",
+      "date": "Wed, 09 Dec 2026 09:41:29 +0000",
+      "summary": "A cardiologist's day runs on paperwork as much as on patients: a stack of handwritten clinic notes and ECG or echo report printouts that has to become a PDF for the patient record, one patient's docum",
       "score": 5,
-      "titleZh": "我如何将 5,182 个错误的联邦 PDF 删除为 0 个 veraPDF 错误（Ghostscript、CIDFonts 和 pikepdf）"
+      "titleZh": "每个心脏病专家都需要的 5 个免费 PDF 工具 — 无需注册，无需上传"
     },
     {
-      "title": "5 Free PDF Tools Every Funeral Home Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-funeral-home-needs-no-signup-no-uploads-jk8",
+      "title": "Implementing JSON-LD for SEO: A Guide for Public Pages",
+      "link": "https://dev.to/hamdosh_ai/implementing-json-ld-for-seo-a-guide-for-public-pages-m8",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 08 Dec 2026 09:49:22 +0000",
-      "summary": "5 Free PDF Tools Every Funeral Home Needs — No Signup, No Uploads A funeral home runs on paper as much as it runs on care: a hand-written service arrangement form filled in with a grieving family, a s",
+      "date": "Wed, 09 Dec 2026 09:40:35 +0000",
+      "summary": "Understanding the Need for Structured Data In the digital age, search engines serve as the primary gateway for users to access information on the web. To efficiently parse and understand the vast amou",
       "score": 5,
-      "titleZh": "每个殡仪馆都需要的 5 个免费 PDF 工具 — 无需注册，无需上传"
+      "titleZh": "为 SEO 实施 JSON-LD：公共页面指南"
     },
     {
-      "title": "What a countdown list needs: five details that make it useful",
-      "link": "https://dev.to/nortiqtools/what-a-countdown-list-needs-five-details-that-make-it-useful-3fm3",
+      "title": "Implementing JSON-LD for Enhanced SEO in Web Applications",
+      "link": "https://dev.to/saartracker/implementing-json-ld-for-enhanced-seo-in-web-applications-4ike",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 08 Dec 2026 09:48:52 +0000",
-      "summary": "Important dates sneak up when they live in your head. Trips, weddings, deadlines and holidays all end up in one vague pile of \"later\", and checking each one means counting on a calendar again. Here is",
+      "date": "Wed, 09 Dec 2026 09:40:34 +0000",
+      "summary": "Understanding the SEO Challenge In the digital age, search engine visibility is crucial for any web application aiming to attract users and engage effectively. Search engines like Google, Bing, and Ya",
       "score": 5,
-      "titleZh": "倒计时列表需要什么：使它有用的五个细节"
+      "titleZh": "在 Web 应用程序中实施 JSON-LD 以增强 SEO"
     },
     {
-      "title": "Erreurs 404, 500, 503 : que veulent-elles dire ?",
-      "link": "https://dev.to/souinihosting/erreurs-404-500-503-que-veulent-elles-dire--1ald",
+      "title": "Kriptano and Password.link compared through a developer's eyes – encryption, API and webhooks",
+      "link": "https://dev.to/dario_korii_b455fb4070c/kriptano-and-passwordlink-compared-through-a-developers-eyes-encryption-api-and-webhooks-5dec",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 08 Dec 2026 09:46:52 +0000",
-      "summary": "Transparence : article rédigé par l'équipe SOUINIHOSTING, hébergeur basé au Maroc. Quand une page ne s'ouvre pas, le navigateur affiche souvent un code. Voici les plus courants. 404, page introuvable.",
+      "date": "Wed, 09 Dec 2026 09:40:17 +0000",
+      "summary": "If you build onboarding flows, support tooling or deployment pipelines, sooner or later someone has to hand over a credential. Pasting it into Slack or a ticket works, but it leaves the secret sitting",
       "score": 5,
-      "titleZh": "错误 404、500、503 ： que veulent-elles dire ？"
+      "titleZh": "从开发人员的角度比较 Kriptano 和 Password.link – 加密、API 和 Webhooks"
     },
     {
-      "title": "Pure-TypeScript Imperial Construction Calculators: Concrete Slabs, Post-Frame Pole Barns, and IRC R310.2 Basement Egress",
-      "link": "https://dev.to/plumbdraft/pure-typescript-imperial-construction-calculators-concrete-slabs-post-frame-pole-barns-and-irc-2abe",
+      "title": "Your browser keeps its time zone in more places than you think",
+      "link": "https://dev.to/fpleak/your-browser-keeps-its-time-zone-in-more-places-than-you-think-2emb",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 09 Dec 2026 09:38:28 +0000",
+      "summary": "Changing the time zone is the first thing anyone does when a site is supposed to believe they live somewhere else, and it is also the most common place to slip. Doing it is easy: one line in the setti",
+      "score": 5,
+      "titleZh": "您的浏览器在比您想象的更多的地方保留时区"
+    },
+    {
+      "title": "Building a Reverse Net-to-Gross UK Salary Solver in TypeScript (HMRC 2026/27 PAYE, Scotland & Student Loans)",
+      "link": "https://dev.to/muhammadahmadsandhu01/building-a-reverse-net-to-gross-uk-salary-solver-in-typescript-hmrc-202627-paye-scotland--34p6",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 08 Dec 2026 09:46:38 +0000",
-      "summary": "Most online construction calculators are either ad-riddled jQuery forms that hide half their assumptions, or thin LLM wrappers that routinely confuse square feet with cubic yards and fail basic buildi",
+      "date": "Wed, 09 Dec 2026 09:38:12 +0000",
+      "summary": "Solving reverse UK take-home pay targets in microseconds using a 60-iteration binary search over HMRC 2026/27 PAYE, Class 1 NI, Scottish bands, and Student Loan plans. Computing UK net pay from gross ",
       "score": 5,
-      "titleZh": "Pure-TypeScript 帝国建筑计算器：混凝土板、柱框杆谷仓和 IRC R310.2 地下室出口"
+      "titleZh": "使用 TypeScript 构建反向净额与总额的英国薪资求解器（HMRC 2026/27 PAYE、苏格兰和学生贷款）"
     },
     {
-      "title": "Converting a folder of images to SVG with an API",
-      "link": "https://dev.to/svgmaker-io/converting-a-folder-of-images-to-svg-with-an-api-li2",
+      "title": "Stop reading JSON as a wall of text: view, validate, and format it in one place",
+      "link": "https://dev.to/xushoulin/stop-reading-json-as-a-wall-of-text-view-validate-and-format-it-in-one-place-2l9f",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 08 Dec 2026 09:45:49 +0000",
-      "summary": "Converting one PNG to SVG is a drag and drop. Converting four hundred is a script. Here is how we would write that script against our API. There are two ways to turn pixels into vectors, and they suit",
+      "date": "Wed, 09 Dec 2026 09:37:25 +0000",
+      "summary": "Most JSON workflows start with the same mistake: pasting a response into a formatter, pressing a button, and hoping the output is easier to read than the input. For a short object, that is fine. For a",
       "score": 5,
-      "titleZh": "使用 API 将图像文件夹转换为 SVG"
+      "titleZh": "停止将 JSON 视为一堵文本墙：在一个地方查看、验证和格式化它"
     },
     {
-      "title": "Odoo Implementation Services: From Initial Scoping to System Integration",
-      "link": "https://dev.to/mahir_amaan_0f5bfc60bb9b7/odoo-implementation-services-from-initial-scoping-to-system-integration-hj5",
+      "title": "I checked the robots.txt of 60 big Dutch webshops for AI crawlers. Only 2 block GPTBot. 20 wouldn't serve it at all.",
+      "link": "https://dev.to/noahvale_vibesmb/i-checked-the-robotstxt-of-60-big-dutch-webshops-for-ai-crawlers-only-2-block-gptbot-20-wouldnt-1alh",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 08 Dec 2026 09:44:08 +0000",
-      "summary": "An Odoo deployment can have correctly configured modules and still fail operationally when business rules, legacy data, and external systems do not agree. This usually surfaces when sales orders reach",
+      "date": "Wed, 09 Dec 2026 09:37:20 +0000",
+      "summary": "When a shopper asks an AI assistant \"where should I buy running shoes?\", the answer depends partly on what the assistant's crawlers can read on your site. I wanted to know how Dutch webshops handle th",
       "score": 5,
-      "titleZh": "Odoo 实施服务：从初始范围界定到系统集成"
+      "titleZh": "我检查了 60 个荷兰大型网店的 robots.txt 中的 AI 爬虫。只有 2 个区块 GPTBot。 20根本不适合它。"
     },
     {
-      "title": "Offline-First React Native & Low-Latency WebRTC vs. HLS Architecture for EdTech Apps (2026)",
-      "link": "https://dev.to/katyaayani_astrologe/offline-first-react-native-low-latency-webrtc-vs-hls-architecture-for-edtech-apps-2026-2131",
+      "title": "10 Programming Languages Developers Should Know",
+      "link": "https://dev.to/nusratgulbarga/10-programming-languages-developers-should-know-4ecf",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 08 Dec 2026 09:42:28 +0000",
-      "summary": "Delivering uninterrupted video lectures and live interactive doubt-solving across Tier-2 and Tier-3 Indian telecom networks requires combining an offline-first mobile storage engine with adaptive low-",
+      "date": "Wed, 09 Dec 2026 09:36:22 +0000",
+      "summary": "Want to build a successful career in technology? Start by choosing the right programming language. Here are 10 powerful languages worth exploring: Python – AI, ML, Data Analytics & Automation 💡 Devel",
       "score": 5,
-      "titleZh": "EdTech 应用程序的离线优先 React Native 和低延迟 WebRTC 与 HLS 架构 (2026)"
+      "titleZh": "开发人员应该了解的 10 种编程语言"
     },
     {
-      "title": "How Web3 Technology Is Transforming the Future of Game Development",
-      "link": "https://dev.to/reyofficial/how-web3-technology-is-transforming-the-future-of-game-development-3dfo",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 08 Dec 2026 09:42:17 +0000",
-      "summary": "How Web3 Technology Is Transforming the Future of Game Development Web3 technology is introducing new possibilities in the gaming industry by combining blockchain, digital ownership, and decentralized",
-      "score": 5,
-      "titleZh": "Web3 技术如何改变游戏开发的未来"
-    },
-    {
-      "title": "How seek-bar preview thumbnails work: sprite sheets, WebVTT and a little JavaScript",
-      "link": "https://dev.to/monisha_90/how-seek-bar-preview-thumbnails-work-sprite-sheets-webvtt-and-a-little-javascript-2ja9",
+      "title": "Ubah Ukuran Foto 3x4 (3 x 4 cm), Kompres Foto 100KB/200KB, & Kompres PDF 200KB Lokal di Browser dengan Canvas API & pdf-lib",
+      "link": "https://dev.to/toolspraktis/ubah-ukuran-foto-3x4-3-x-4-cm-kompres-foto-100kb200kb-kompres-pdf-200kb-lokal-di-browser-1ihb",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 08 Dec 2026 09:42:15 +0000",
-      "summary": "Disclosure: I work at TPStreams. Hover over the progress bar on most streaming sites and a small frame pops up showing what happens at that point in the video. These are called preview thumbnails, hov",
+      "date": "Wed, 09 Dec 2026 09:35:14 +0000",
+      "summary": "Di Indonesia, proses pendaftaran elektronik seperti SSCASN CPNS, PPPK, rekrutmen BUMN, SKCK online, ijazah kampus, hingga pembukaan rekening bank digital hampir selalu memberi syarat teknis yang sanga",
       "score": 5,
-      "titleZh": "搜索栏预览缩略图的工作原理：精灵表、WebVTT 和一些 JavaScript"
+      "titleZh": "Ubah Ukuran Foto 3x4 (3 x 4 cm)、Kompres Foto 100KB/200KB 和 Kompres PDF 200KB Lokal di Browser dengan Canvas API 和 pdf-lib"
     }
   ]
 }
