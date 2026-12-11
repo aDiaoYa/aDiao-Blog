@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-10T00:35:50.739Z",
-  "date": "2026-12-10",
+  "updated": "2026-12-11T03:01:52.451Z",
+  "date": "2026-12-11",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 09 Dec 2026 18:24:12 +0000",
-      "summary": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.com/item?id=50826435",
-      "score": 289,
-      "titleZh": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
-    },
-    {
-      "title": "Anthropic announces Explore, a Claude artifacts app store",
-      "link": "https://claude.com/resources/articles/explore-artifacts",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 09 Dec 2026 21:50:25 +0000",
-      "summary": "Article URL: https://claude.com/resources/articles/explore-artifacts Comments URL: https://news.ycombinator.com/item?id=50829443",
-      "score": 10,
-      "titleZh": "Anthropic announces Explore, a Claude artifacts app store"
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 09 Dec 2026 22:30:00 +0000",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "score": 5,
-      "titleZh": "Try your Google AI Ultra plan in eligible coding agents"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "title": "The Open Data Behind Nemotron Models",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 09 Dec 2026 19:14:53 GMT",
+      "date": "Thu, 10 Dec 2026 19:15:09 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+      "titleZh": "The Open Data Behind Nemotron Models"
     },
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "score": 5,
-      "titleZh": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 09 Dec 2026 17:04:49 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
-    },
-    {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "date": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "score": 5,
-      "titleZh": "We’re co-designing an AI research assistant for policymakers."
+      "titleZh": "New updates to SynthID Detector"
     },
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "score": 5,
+      "titleZh": "Playground is expanding to more countries and languages around the world."
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "score": 5,
+      "titleZh": "Search Live adds new visual responses for your voice conversations."
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "score": 5,
+      "titleZh": "Our work with the Farm Bureau to support U.S. farmers"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 10 Dec 2026 15:05:52 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "Training the next Olmo with Google Cloud TPUs"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "date": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "score": 5,
-      "titleZh": "How Mazda and OpenAI are rethinking automotive design with Astra"
+      "titleZh": "Investing in San Francisco"
     },
     {
-      "title": "How much water and electricity does AI use?",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 09 Dec 2026 09:00:00 GMT",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "date": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "score": 5,
-      "titleZh": "How much water and electricity does AI use?"
+      "titleZh": "Honoring human rights defenders"
     },
     {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "link": "https://arxiv.org/abs/2612.11759",
-      "source": "ArXiv AI",
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patie",
+      "date": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "score": 5,
-      "titleZh": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy"
+      "titleZh": "Additional privacy information for Australian users"
     },
     {
-      "title": "My 'Free + Freemium' tab advertises 3,706 tools. Pages 1, 2 and 94 return the same 48 cards.",
-      "link": "https://dev.to/li_yi_dcec96bf2647dec1b7e/my-free-freemium-tab-advertises-3706-tools-pages-1-2-and-94-return-the-same-48-cards-1d4p",
-      "source": "Dev.to Next.js",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "HuggingFace",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Thu, 10 Dec 2026 00:33:01 +0000",
-      "summary": "My directory has a page called Free AI Tools. It opens on a \"Free only\" tab: 2,239 tools, 24 cards per page, 94 pages of pagination. Next to it is a second tab labeled \"Free + Freemium\", and that one ",
+      "date": "Thu, 10 Dec 2026 09:18:08 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "My 'Free + Freemium' tab advertises 3,706 tools. Pages 1, 2 and 94 return the same 48 cards."
+      "titleZh": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
     },
     {
-      "title": "Building a Zero-Auth Remote MCP Server and Client-Side Preflight Engine for Large-Format Print",
-      "link": "https://dev.to/farhanmunshi/building-a-zero-auth-remote-mcp-server-and-client-side-preflight-engine-for-large-format-print-212c",
+      "title": "Аудит SaaS-підписок бізнесу",
+      "link": "https://dev.to/nexoralabs_h/audit-saas-pidpisok-bizniesu-3mah",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 10 Dec 2026 00:32:51 +0000",
-      "summary": "When people talk about \"agentic commerce,\" most demos stop at digital SaaS subscriptions. Physical large-format print—8 ft and 10 ft tension fabric trade show walls, backlit SEG lightboxes, 40mm hex c",
+      "date": "Fri, 11 Dec 2026 03:01:06 +0000",
+      "summary": "Коли компанія зростає, витрати на SaaS-сервіси непомітно з'їдають до 15% операційного бюджету. Інженер взяв інструмент під короткий тест і забув скасувати триал, маркетолог платить за акаунт звільнено",
       "score": 5,
-      "titleZh": "Building a Zero-Auth Remote MCP Server and Client-Side Preflight Engine for Large-Format Print"
+      "titleZh": "Аудит SaaS-підписок бізнесу"
     },
     {
-      "title": "How to copy a live website into Figma, from the browser, a terminal or Claude",
-      "link": "https://dev.to/lofting/how-to-copy-a-live-website-into-figma-from-the-browser-a-terminal-or-claude-46nf",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 10 Dec 2026 00:32:28 +0000",
-      "summary": "Sometimes you need a page that already exists in Figma: your own app before a redesign, a marketing site that was built without a design file, or another product's page to mark up. A screenshot gives ",
-      "score": 5,
-      "titleZh": "How to copy a live website into Figma, from the browser, a terminal or Claude"
-    },
-    {
-      "title": "5 Free PDF Tools Every Air Traffic Controller Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-air-traffic-controller-needs-no-signup-no-uploads-1ob5",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 10 Dec 2026 00:31:11 +0000",
-      "summary": "5 Free PDF Tools Every Air Traffic Controller Needs — No Signup, No Uploads An air traffic controller's day runs on paperwork as much as on the radio: a stack of handwritten shift handover notes and a",
-      "score": 5,
-      "titleZh": "5 Free PDF Tools Every Air Traffic Controller Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "One HTML File, No Network, a Checklist That Still Reconciles",
-      "link": "https://dev.to/aibizautomation/one-html-file-no-network-a-checklist-that-still-reconciles-c1i",
+      "title": "A cold investor pitch landed in our shop's inbox. Now the inbox flags it before anyone replies.",
+      "link": "https://dev.to/matthew_douglas_2fa684680/a-cold-investor-pitch-landed-in-our-shops-inbox-now-the-inbox-flags-it-before-anyone-replies-3hml",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 10 Dec 2026 00:27:02 +0000",
-      "summary": "A form that needs a signal is a form that fails in a basement. A form that saves nothing is worse. AI disclosure. This post was drafted with an AI assistant from design notes, page layouts and referen",
+      "date": "Fri, 11 Dec 2026 03:00:14 +0000",
+      "summary": "Our shop's inbox got a cold pitch this morning. A stranger wrote in asking whether the shop was \"still open and busy\" — he and a couple of partners were \"looking to back a few businesses going into ne",
       "score": 5,
-      "titleZh": "One HTML File, No Network, a Checklist That Still Reconciles"
+      "titleZh": "A cold investor pitch landed in our shop's inbox. Now the inbox flags it before anyone replies."
     },
     {
-      "title": "Why Building an AI Product Is Much Harder Than Just Connecting an API",
-      "link": "https://dev.to/vroqn/why-building-an-ai-product-is-much-harder-than-just-connecting-an-api-31ak",
-      "source": "Dev.to WebDev",
+      "title": "WAG Solves Cloud OAuth Permissions, Not Your Self-Hosted Agent's LLM Burn",
+      "link": "https://dev.to/llmfork/wag-solves-cloud-oauth-permissions-not-your-self-hosted-agents-llm-burn-1eb3",
+      "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 10 Dec 2026 00:26:02 +0000",
-      "summary": "When I started building AI-powered applications, I thought the hardest part would be integrating an AI API. I was wrong. Connecting an API is often the easiest part. Building something reliable around",
+      "date": "Fri, 11 Dec 2026 02:59:55 +0000",
+      "summary": "The IETF Workload Authorization Grant (draft-carleton-workload-authz-grant, an RFC 7523 JWT Authorization Grant profile by Carleton et al.) lays out a clean story for hosted agent platforms: let an id",
       "score": 5,
-      "titleZh": "Why Building an AI Product Is Much Harder Than Just Connecting an API"
+      "titleZh": "WAG Solves Cloud OAuth Permissions, Not Your Self-Hosted Agent's LLM Burn"
     },
     {
-      "title": "A fake technical test tried to steal my environment variables. npm install was enough",
-      "link": "https://dev.to/wendelas/a-fake-technical-test-tried-to-steal-my-environment-variables-npm-install-was-enough-3e48",
+      "title": "Data & Rumus UMP/UMK 2027 (44 Wilayah), Simulasi KPR 2026 (FLPP 5%–BCA/BRI/Mandiri), & Hitung Bobot Nilai UAS",
+      "link": "https://dev.to/toolspraktis/data-rumus-umpumk-2027-44-wilayah-simulasi-kpr-2026-flpp-5-bcabrimandiri-hitung-bobot-52fn",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 10 Dec 2026 00:25:32 +0000",
-      "summary": "Last month I wrote about the Binance attack that started with a fake job interview, and I promised to tell how the same kind of approach reached me. Here it is: it happened in June. A recruiter contac",
+      "date": "Fri, 11 Dec 2026 02:57:03 +0000",
+      "summary": "Dalam membangun kalkulator finansial dan utilitas publik untuk Indonesia, ada tiga topik data numerik yang paling sering dicari ulang tiap Desember hingga Januari: penetapan resmi UMP & UMK 2027 (berl",
       "score": 5,
-      "titleZh": "A fake technical test tried to steal my environment variables. npm install was enough"
+      "titleZh": "Data & Rumus UMP/UMK 2027 (44 Wilayah), Simulasi KPR 2026 (FLPP 5%–BCA/BRI/Mandiri), & Hitung Bobot Nilai UAS"
     },
     {
-      "title": "Hi DEV, we're Stackray: a free website checker that shows the proof behind every result",
-      "link": "https://dev.to/stackray/hi-dev-were-stackray-a-free-website-checker-that-shows-the-proof-behind-every-result-1jd9",
+      "title": "1,252 aria-current=\"page\" declarations. 701 of them point at a page you are not on.",
+      "link": "https://dev.to/autocatsol/1252-aria-currentpage-declarations-701-of-them-point-at-a-page-you-are-not-on-2275",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 10 Dec 2026 00:24:47 +0000",
-      "summary": "Hi everyone, we're the Stackray team. This is a short introduction to what we've built, why, and what it can't do yet. Stackray is a free website checker. You paste a URL and get one report with: The ",
+      "date": "Fri, 11 Dec 2026 02:56:27 +0000",
+      "summary": "I added a breadcrumb to my pages last month and thought nothing of it. This morning I counted what those breadcrumbs tell a screen reader, and 701 of the 1,252 links involved say \"this is the current ",
       "score": 5,
-      "titleZh": "Hi DEV, we're Stackray: a free website checker that shows the proof behind every result"
+      "titleZh": "1,252 aria-current=\"page\" declarations. 701 of them point at a page you are not on."
     },
     {
-      "title": "How to Trim Audio for a Flower Market Tour Video — Free, in Your Browser",
-      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-flower-market-tour-video-free-in-your-browser-2be0",
+      "title": "How to Trim Audio for a Deli Tour Video — Free, in Your Browser",
+      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-deli-tour-video-free-in-your-browser-32n5",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 10 Dec 2026 00:24:20 +0000",
-      "summary": "A flower market tour video moves at the pace of a slow walk past the flower stalls, the buckets of fresh blooms, and the vendors calling out prices. The splash of water, the vendors talking, and the c",
+      "date": "Fri, 11 Dec 2026 02:53:34 +0000",
+      "summary": "A deli tour video moves at the pace of a slow walk past the sandwich counter, the cured meats, and the owner talks. The hum of the slicer, the owner talking, and the chatter of the customers and the c",
       "score": 5,
-      "titleZh": "How to Trim Audio for a Flower Market Tour Video — Free, in Your Browser"
+      "titleZh": "How to Trim Audio for a Deli Tour Video — Free, in Your Browser"
     },
     {
-      "title": "Facial Thirds and the Golden Ratio: What These Proportion Ideas Mean",
-      "link": "https://dev.to/wumaker_ai/facial-thirds-and-the-golden-ratio-what-these-proportion-ideas-mean-5ab4",
+      "title": "5 Free PDF Tools Every Bell Ringer Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-bell-ringer-needs-no-signup-no-uploads-1h0j",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 10 Dec 2026 00:24:02 +0000",
-      "summary": "You may have seen images of faces divided into horizontal bands, or covered with spirals and grids labeled \"golden ratio.\" These ideas come from classical art and proportion studies. They are often us",
+      "date": "Fri, 11 Dec 2026 02:51:41 +0000",
+      "summary": "5 Free PDF Tools Every Bell Ringer Needs — No Signup, No Uploads A bell ringer's day runs on paperwork as much as on ropes, bells and towers: a hand-written peal record that has to become a PDF for th",
       "score": 5,
-      "titleZh": "Facial Thirds and the Golden Ratio: What These Proportion Ideas Mean"
+      "titleZh": "5 Free PDF Tools Every Bell Ringer Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "How to Ask Google to Crawl Your Site (and Check the AI Crawlers Too)",
+      "link": "https://dev.to/thesearchshift/how-to-ask-google-to-crawl-your-site-and-check-the-ai-crawlers-too-j99",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 11 Dec 2026 02:49:35 +0000",
+      "summary": "An r/SEO thread from August 31, 2026 is titled \"I checked the robots files: LinkedIn, Instagram and TikTok all hard block GPTBot and ClaudeBot while Googlebot gets an allow list\", and it showed 14 upv",
+      "score": 5,
+      "titleZh": "How to Ask Google to Crawl Your Site (and Check the AI Crawlers Too)"
+    },
+    {
+      "title": "Compare AI Image Tools with One Quickstart Example",
+      "link": "https://dev.to/liorabennett/compare-ai-image-tools-with-one-quickstart-example-544j",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 11 Dec 2026 02:46:38 +0000",
+      "summary": "Imagine a quickstart explaining how to select a local preview mode in a sample application. Prepare a cleared screenshot of the demo workspace and a short written description of where the setting sits",
+      "score": 5,
+      "titleZh": "Compare AI Image Tools with One Quickstart Example"
+    },
+    {
+      "title": "Signup OTP Architecture: Connecting SMS, Email Fallback, Login Polling, and Support",
+      "link": "https://dev.to/peregrineshaw9645/signup-otp-architecture-connecting-sms-email-fallback-login-polling-and-support-38ja",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 11 Dec 2026 02:46:06 +0000",
+      "summary": "Use SMS as the primary signup OTP path, keep email fallback under application control, and let support inspect delivery through bounded polling. The deciding constraint is evidence: a provider accepti",
+      "score": 5,
+      "titleZh": "Signup OTP Architecture: Connecting SMS, Email Fallback, Login Polling, and Support"
     }
   ]
 }
