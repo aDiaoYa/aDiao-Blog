@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-11T03:01:52.451Z",
-  "date": "2026-12-11",
+  "updated": "2026-12-12T03:01:51.573Z",
+  "date": "2026-12-12",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "The Open Data Behind Nemotron Models",
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 10 Dec 2026 19:15:09 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "The Open Data Behind Nemotron Models"
-    },
-    {
-      "title": "New updates to SynthID Detector",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "score": 5,
-      "titleZh": "New updates to SynthID Detector"
-    },
-    {
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "score": 5,
-      "titleZh": "Playground is expanding to more countries and languages around the world."
-    },
-    {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "score": 5,
-      "titleZh": "Search Live adds new visual responses for your voice conversations."
-    },
-    {
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 10 Dec 2026 16:00:00 +0000",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "score": 5,
-      "titleZh": "Our work with the Farm Bureau to support U.S. farmers"
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 10 Dec 2026 15:05:52 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Training the next Olmo with Google Cloud TPUs"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "date": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "score": 5,
-      "titleZh": "Investing in San Francisco"
+      "titleZh": "Introducing GPT‑6.3 Astra"
     },
     {
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "link": "https://arxiv.org/abs/2612.15599",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibil",
+      "score": 5,
+      "titleZh": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening"
+    },
+    {
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "link": "https://arxiv.org/abs/2612.15625",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but ma",
+      "score": 5,
+      "titleZh": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "link": "https://arxiv.org/abs/2612.15631",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these ",
+      "score": 5,
+      "titleZh": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+    },
+    {
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "link": "https://arxiv.org/abs/2612.15677",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-opt",
+      "score": 5,
+      "titleZh": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems"
+    },
+    {
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "link": "https://arxiv.org/abs/2612.15697",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, ",
+      "score": 5,
+      "titleZh": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context"
+    },
+    {
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "link": "https://arxiv.org/abs/2612.15820",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic asse",
+      "score": 5,
+      "titleZh": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI"
+    },
+    {
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "link": "https://arxiv.org/abs/2612.15841",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However",
+      "score": 5,
+      "titleZh": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation"
+    },
+    {
+      "title": "Personal Agent Market with Verification",
+      "link": "https://arxiv.org/abs/2612.15861",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort",
+      "score": 5,
+      "titleZh": "Personal Agent Market with Verification"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "score": 5,
-      "titleZh": "Honoring human rights defenders"
+      "titleZh": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
     },
     {
-      "title": "Additional privacy information for Australian users",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "score": 5,
-      "titleZh": "Additional privacy information for Australian users"
-    },
-    {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 10 Dec 2026 09:18:08 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
-    },
-    {
-      "title": "Аудит SaaS-підписок бізнесу",
-      "link": "https://dev.to/nexoralabs_h/audit-saas-pidpisok-bizniesu-3mah",
+      "title": "Політика використання AI",
+      "link": "https://dev.to/nexoralabs_h/politika-vikoristannia-ai-1kkn",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 11 Dec 2026 03:01:06 +0000",
-      "summary": "Коли компанія зростає, витрати на SaaS-сервіси непомітно з'їдають до 15% операційного бюджету. Інженер взяв інструмент під короткий тест і забув скасувати триал, маркетолог платить за акаунт звільнено",
+      "date": "Sat, 12 Dec 2026 03:01:04 +0000",
+      "summary": "Команда масово використовує ChatGPT та Copilot, але чи знаєте ви, куди ідуть ваші дані? Без чіткої політики використання ШІ бізнес ризикує злити комерційну таємницю або сирцевий код клієнтів у публічн",
       "score": 5,
-      "titleZh": "Аудит SaaS-підписок бізнесу"
+      "titleZh": "Політика використання AI"
     },
     {
-      "title": "A cold investor pitch landed in our shop's inbox. Now the inbox flags it before anyone replies.",
-      "link": "https://dev.to/matthew_douglas_2fa684680/a-cold-investor-pitch-landed-in-our-shops-inbox-now-the-inbox-flags-it-before-anyone-replies-3hml",
+      "title": "XRPL Batch Amendment: What Batch Transactions Are and Why They Are Over a Fifth of All XRP Ledger Transactions",
+      "link": "https://dev.to/xrplto/xrpl-batch-amendment-what-batch-transactions-are-and-why-they-are-over-a-fifth-of-all-xrp-ledger-2n60",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 11 Dec 2026 03:00:14 +0000",
-      "summary": "Our shop's inbox got a cold pitch this morning. A stranger wrote in asking whether the shop was \"still open and busy\" — he and a couple of partners were \"looking to back a few businesses going into ne",
+      "date": "Sat, 12 Dec 2026 03:00:49 +0000",
+      "summary": "The XRPL Batch amendment, BatchV1_1, switched on October 9, 2026 at 14:47:52 UTC. It added the Batch transaction: one signed transaction that carries 2 to 8 others, from one account or several, and ru",
       "score": 5,
-      "titleZh": "A cold investor pitch landed in our shop's inbox. Now the inbox flags it before anyone replies."
+      "titleZh": "XRPL Batch Amendment: What Batch Transactions Are and Why They Are Over a Fifth of All XRP Ledger Transactions"
     },
     {
-      "title": "WAG Solves Cloud OAuth Permissions, Not Your Self-Hosted Agent's LLM Burn",
-      "link": "https://dev.to/llmfork/wag-solves-cloud-oauth-permissions-not-your-self-hosted-agents-llm-burn-1eb3",
-      "source": "Dev.to TS",
+      "title": "Indie dev credits and free tiers: December 2026 roundup",
+      "link": "https://dev.to/catking/indie-dev-credits-and-free-tiers-december-2026-roundup-4bpe",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 11 Dec 2026 02:59:55 +0000",
-      "summary": "The IETF Workload Authorization Grant (draft-carleton-workload-authz-grant, an RFC 7523 JWT Authorization Grant profile by Carleton et al.) lays out a clean story for hosted agent platforms: let an id",
+      "date": "Sat, 12 Dec 2026 03:00:24 +0000",
+      "summary": "This is the December 2026 snapshot of what an indie developer can actually get for free. Every item links to its entry on IndiePerks, which shows the official page, the eligibility rules, what happens",
       "score": 5,
-      "titleZh": "WAG Solves Cloud OAuth Permissions, Not Your Self-Hosted Agent's LLM Burn"
+      "titleZh": "Indie dev credits and free tiers: December 2026 roundup"
     },
     {
-      "title": "Data & Rumus UMP/UMK 2027 (44 Wilayah), Simulasi KPR 2026 (FLPP 5%–BCA/BRI/Mandiri), & Hitung Bobot Nilai UAS",
-      "link": "https://dev.to/toolspraktis/data-rumus-umpumk-2027-44-wilayah-simulasi-kpr-2026-flpp-5-bcabrimandiri-hitung-bobot-52fn",
+      "title": "5 Free PDF Tools Every Sprinkler Installer Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-sprinkler-installer-needs-no-signup-no-uploads-3a07",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 12 Dec 2026 02:59:22 +0000",
+      "summary": "A sprinkler installer's day runs on paperwork as much as on pipework and sprinkler heads: a paper site survey that has to become a PDF for the job file, one job's papers — the site survey, the pipewor",
+      "score": 5,
+      "titleZh": "5 Free PDF Tools Every Sprinkler Installer Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "4 free garden tools for Indian home gardeners, each in a single HTML file",
+      "link": "https://dev.to/krisikartdesign/4-free-garden-tools-for-indian-home-gardeners-each-in-a-single-html-file-5cd2",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 11 Dec 2026 02:57:03 +0000",
-      "summary": "Dalam membangun kalkulator finansial dan utilitas publik untuk Indonesia, ada tiga topik data numerik yang paling sering dicari ulang tiap Desember hingga Januari: penetapan resmi UMP & UMK 2027 (berl",
+      "date": "Sat, 12 Dec 2026 02:55:23 +0000",
+      "summary": "Most plant calculators online assume acres, feet and a temperate climate. Gardeners in India talk in katha, bigha and decimal, water through a long summer and a monsoon, and grow on balconies more oft",
       "score": 5,
-      "titleZh": "Data & Rumus UMP/UMK 2027 (44 Wilayah), Simulasi KPR 2026 (FLPP 5%–BCA/BRI/Mandiri), & Hitung Bobot Nilai UAS"
+      "titleZh": "4 free garden tools for Indian home gardeners, each in a single HTML file"
     },
     {
-      "title": "1,252 aria-current=\"page\" declarations. 701 of them point at a page you are not on.",
-      "link": "https://dev.to/autocatsol/1252-aria-currentpage-declarations-701-of-them-point-at-a-page-you-are-not-on-2275",
-      "source": "Dev.to WebDev",
+      "title": "4 open-source calculators for India: EMI, GST, CGPA and age",
+      "link": "https://dev.to/krisikartdesign/4-open-source-calculators-for-india-emi-gst-cgpa-and-age-i63",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 11 Dec 2026 02:56:27 +0000",
-      "summary": "I added a breadcrumb to my pages last month and thought nothing of it. This morning I counted what those breadcrumbs tell a screen reader, and 701 of the 1,252 links involved say \"this is the current ",
+      "date": "Sat, 12 Dec 2026 02:55:17 +0000",
+      "summary": "Calculator.Gallery is our collection of free online calculators for India. We took four of the most used ones and published them as open-source, single-file versions that anyone can read, copy or embe",
       "score": 5,
-      "titleZh": "1,252 aria-current=\"page\" declarations. 701 of them point at a page you are not on."
+      "titleZh": "4 open-source calculators for India: EMI, GST, CGPA and age"
     },
     {
-      "title": "How to Trim Audio for a Deli Tour Video — Free, in Your Browser",
-      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-deli-tour-video-free-in-your-browser-32n5",
-      "source": "Dev.to WebDev",
+      "title": "Shoe, watch and ring sizes plus body shape: 4 free fashion tools in plain JavaScript",
+      "link": "https://dev.to/krisikartdesign/shoe-watch-and-ring-sizes-plus-body-shape-4-free-fashion-tools-in-plain-javascript-5h11",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 11 Dec 2026 02:53:34 +0000",
-      "summary": "A deli tour video moves at the pace of a slow walk past the sandwich counter, the cured meats, and the owner talks. The hum of the slicer, the owner talking, and the chatter of the customers and the c",
+      "date": "Sat, 12 Dec 2026 02:55:11 +0000",
+      "summary": "Buying shoes, watches or rings online in India means converting between Indian/UK, US and EU charts that rarely agree. We made four small helpers for FashionDart readers and published the code so anyo",
       "score": 5,
-      "titleZh": "How to Trim Audio for a Deli Tour Video — Free, in Your Browser"
+      "titleZh": "Shoe, watch and ring sizes plus body shape: 4 free fashion tools in plain JavaScript"
     },
     {
-      "title": "5 Free PDF Tools Every Bell Ringer Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-bell-ringer-needs-no-signup-no-uploads-1h0j",
-      "source": "Dev.to WebDev",
+      "title": "4 free shopping calculators for India: real deal price, no-cost EMI, electricity cost and gift ideas",
+      "link": "https://dev.to/krisikartdesign/4-free-shopping-calculators-for-india-real-deal-price-no-cost-emi-electricity-cost-and-gift-ideas-3ico",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 11 Dec 2026 02:51:41 +0000",
-      "summary": "5 Free PDF Tools Every Bell Ringer Needs — No Signup, No Uploads A bell ringer's day runs on paperwork as much as on ropes, bells and towers: a hand-written peal record that has to become a PDF for th",
+      "date": "Sat, 12 Dec 2026 02:55:05 +0000",
+      "summary": "Sale banners in India stack an MRP discount, a coupon, a capped bank offer and cashback, and \"no-cost EMI\" is not always free. We built four calculators for Online Shopping Stores readers that show th",
       "score": 5,
-      "titleZh": "5 Free PDF Tools Every Bell Ringer Needs — No Signup, No Uploads"
+      "titleZh": "4 free shopping calculators for India: real deal price, no-cost EMI, electricity cost and gift ideas"
     },
     {
-      "title": "How to Ask Google to Crawl Your Site (and Check the AI Crawlers Too)",
-      "link": "https://dev.to/thesearchshift/how-to-ask-google-to-crawl-your-site-and-check-the-ai-crawlers-too-j99",
-      "source": "Dev.to WebDev",
+      "title": "Building printable planner makers with HTML and print CSS",
+      "link": "https://dev.to/krisikartdesign/building-printable-planner-makers-with-html-and-print-css-4bgn",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 11 Dec 2026 02:49:35 +0000",
-      "summary": "An r/SEO thread from August 31, 2026 is titled \"I checked the robots files: LinkedIn, Instagram and TikTok all hard block GPTBot and ClaudeBot while Googlebot gets an allow list\", and it showed 14 upv",
+      "date": "Sat, 12 Dec 2026 02:54:57 +0000",
+      "summary": "Amezly sells printable planners. Alongside them we built four free planner makers that run in the browser and print cleanly on A4 or Letter paper: a calendar maker, a habit tracker, a 50/30/20 budget ",
       "score": 5,
-      "titleZh": "How to Ask Google to Crawl Your Site (and Check the AI Crawlers Too)"
+      "titleZh": "Building printable planner makers with HTML and print CSS"
     },
     {
-      "title": "Compare AI Image Tools with One Quickstart Example",
-      "link": "https://dev.to/liorabennett/compare-ai-image-tools-with-one-quickstart-example-544j",
-      "source": "Dev.to WebDev",
+      "title": "4 free kitchen tools for Indian cooking: recipe scaler, cups to grams, unit price and meal planner",
+      "link": "https://dev.to/krisikartdesign/4-free-kitchen-tools-for-indian-cooking-recipe-scaler-cups-to-grams-unit-price-and-meal-planner-1f22",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 11 Dec 2026 02:46:38 +0000",
-      "summary": "Imagine a quickstart explaining how to select a local preview mode in a sample application. Prepare a cleared screenshot of the demo workspace and a short written description of where the setting sits",
+      "date": "Sat, 12 Dec 2026 02:54:50 +0000",
+      "summary": "Fortkart sells pickles and pantry foods, and our customers cook a lot. These four tools help with the everyday maths of an Indian kitchen: scaling recipes, converting cups to grams for atta or besan, ",
       "score": 5,
-      "titleZh": "Compare AI Image Tools with One Quickstart Example"
-    },
-    {
-      "title": "Signup OTP Architecture: Connecting SMS, Email Fallback, Login Polling, and Support",
-      "link": "https://dev.to/peregrineshaw9645/signup-otp-architecture-connecting-sms-email-fallback-login-polling-and-support-38ja",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 11 Dec 2026 02:46:06 +0000",
-      "summary": "Use SMS as the primary signup OTP path, keep email fallback under application control, and let support inspect delivery through bounded polling. The deciding constraint is evidence: a provider accepti",
-      "score": 5,
-      "titleZh": "Signup OTP Architecture: Connecting SMS, Email Fallback, Login Polling, and Support"
+      "titleZh": "4 free kitchen tools for Indian cooking: recipe scaler, cups to grams, unit price and meal planner"
     }
   ]
 }
