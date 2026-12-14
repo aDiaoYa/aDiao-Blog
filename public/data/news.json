@@ -1,22 +1,10 @@
 {
-  "updated": "2026-12-13T01:48:04.495Z",
-  "date": "2026-12-13",
+  "updated": "2026-12-14T01:33:56.390Z",
+  "date": "2026-12-14",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
-    {
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "link": "https://math.mit.edu/~drew/erh/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Sat, 12 Dec 2026 22:48:46 +0000",
-      "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672",
-      "score": 140,
-      "titleZh": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
-    },
     {
       "title": "Introducing GPT‑6.3 Astra",
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -126,124 +114,136 @@
       "titleZh": "Our work with the Farm Bureau to support U.S. farmers"
     },
     {
-      "title": "Hello World!",
-      "link": "https://dev.to/y_errachid/hello-world-2h",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 10 Dec 2026 15:05:52 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "Training the next Olmo with Google Cloud TPUs"
+    },
+    {
+      "title": "2 Free Browser Tools: Vibe-Coded Launch Grader & AI Voice Cost Calculator",
+      "link": "https://dev.to/so_mo_912916eaad5389ead0a/2-free-browser-tools-vibe-coded-launch-grader-ai-voice-cost-calculator-2c08",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 13 Dec 2026 01:43:17 +0000",
-      "summary": "Hello World! Hello DEV Community! I'm Youssef, a Full Stack Developer passionate about building web applications and continuously learning new technologies. My main tech stack includes: Java & Spring ",
+      "date": "Mon, 14 Dec 2026 01:25:09 +0000",
+      "summary": "Free Browser Kit (Zero Login): Benchmark production launch risks and live phone AI costs in 30 seconds, or compare vetted fixed-scope engineers in our StackRescue Specialist Directory. We just shipped",
       "score": 5,
-      "titleZh": "Hello World!"
+      "titleZh": "2 Free Browser Tools: Vibe-Coded Launch Grader & AI Voice Cost Calculator"
     },
     {
-      "title": "Node.js Enrollment Packets: One PDF or Separate ZIP Files Explained",
-      "link": "https://dev.to/linusholm3764/nodejs-enrollment-packets-one-pdf-or-separate-zip-files-explained-30gf",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 13 Dec 2026 01:42:23 +0000",
-      "summary": "Template ownership decides how an edtech enrollment packet should travel. A school that owns each form needs replaceable source files; a server-side signing workflow needs an exact document to sign an",
-      "score": 5,
-      "titleZh": "Node.js Enrollment Packets: One PDF or Separate ZIP Files Explained"
-    },
-    {
-      "title": "5 Free PDF Tools Every Heckelphone Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-heckelphone-maker-needs-no-signup-no-uploads-304m",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 13 Dec 2026 01:41:25 +0000",
-      "summary": "A heckelphone maker's day runs on paperwork as much as on turning the maple body of this bass member of the oboe family, reaming its wide conical bore, drilling and undercutting the tone holes, fittin",
-      "score": 5,
-      "titleZh": "5 Free PDF Tools Every Heckelphone Maker Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "Your Content Pipeline Is a Distributed System in Disguise",
-      "link": "https://dev.to/germey/your-content-pipeline-is-a-distributed-system-in-disguise-4kdh",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 13 Dec 2026 01:37:56 +0000",
-      "summary": "Shipping the code is often the easy part. The awkward part begins five minutes later, when the release needs a readable explanation. The repository has a changelog, the issue tracker has the context, ",
-      "score": 5,
-      "titleZh": "Your Content Pipeline Is a Distributed System in Disguise"
-    },
-    {
-      "title": "A GIF cropper is a frame decision, not a rectangle decision",
-      "link": "https://dev.to/gifable/a-gif-cropper-is-a-frame-decision-not-a-rectangle-decision-9m5",
+      "title": "How we built a 3D glassblowing game that runs in your browser (Gaffer, WebGL)",
+      "link": "https://dev.to/vibearcade/how-we-built-a-3d-glassblowing-game-that-runs-in-your-browser-gaffer-webgl-340h",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 13 Dec 2026 01:37:51 +0000",
-      "summary": "Cropping a GIF looks like drawing a rectangle. It is not, because every frame has its own palette and its own delay, and the crop changes which pixels get re-encoded together. Crop before you resize, ",
+      "date": "Mon, 14 Dec 2026 01:23:17 +0000",
+      "summary": "Most browser games lean on familiar verbs: jump, shoot, match three, steer. When we started designing Gaffer, we wanted a completely different physical loop—running a lagoon glassworks in 3D WebGL whe",
       "score": 5,
-      "titleZh": "A GIF cropper is a frame decision, not a rectangle decision"
+      "titleZh": "How we built a 3D glassblowing game that runs in your browser (Gaffer, WebGL)"
     },
     {
-      "title": "How to schedule a Mastodon post with the API",
-      "link": "https://dev.to/dominic_frei_73028ac46c47/how-to-schedule-a-mastodon-post-with-the-api-2j5d",
+      "title": "How to Trim Audio for a Hectodecaspore Timelapse Video — Free, in Your Browser",
+      "link": "https://dev.to/zjch022/how-to-trim-audio-for-a-hectodecaspore-timelapse-video-free-in-your-browser-19bm",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 13 Dec 2026 01:36:54 +0000",
-      "summary": "To schedule a Mastodon post with the API, send POST /api/v1/statuses with your text and a scheduled_at timestamp at least 5 minutes in the future. Mastodon answers with a ScheduledStatus instead of a ",
+      "date": "Mon, 14 Dec 2026 01:21:19 +0000",
+      "summary": "A hectodecaspore timelapse compresses 110 frames of slow growth into about 4.40 seconds at 25 frames per second, and even a long capture sequence still lands well under a minute. The music or ambient ",
       "score": 5,
-      "titleZh": "How to schedule a Mastodon post with the API"
+      "titleZh": "How to Trim Audio for a Hectodecaspore Timelapse Video — Free, in Your Browser"
     },
     {
-      "title": "Online Cat Food Calculator: kcal/kg Labels, Grams, and Why Cups Lie",
-      "link": "https://dev.to/onlinecatfoodcalc/online-cat-food-calculator-kcalkg-labels-grams-and-why-cups-lie-1l1i",
+      "title": "How I Fixed a Subtle CSS Layout Bug That Only Showed Up on Mobile",
+      "link": "https://dev.to/kedarnath_r_915cb626a097b/how-i-fixed-a-subtle-css-layout-bug-that-only-showed-up-on-mobile-5di2",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 14 Dec 2026 01:21:02 +0000",
+      "summary": "The Symptom: What broke and how it looked on screen. The Investigation: What you tried first that didn't work (and why). The Root Cause & Fix: The exact CSS rule or browser quirk behind it, with a qui",
+      "score": 5,
+      "titleZh": "How I Fixed a Subtle CSS Layout Bug That Only Showed Up on Mobile"
+    },
+    {
+      "title": "5 Free PDF Tools Every Charango Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-charango-maker-needs-no-signup-no-uploads-5d54",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 14 Dec 2026 01:20:44 +0000",
+      "summary": "A charango maker's day runs on paperwork as much as on the bench — carving the deep vaulted back, fitting the short neck and flat fingerboard and stringing the ten nylon strings in five double courses",
+      "score": 5,
+      "titleZh": "5 Free PDF Tools Every Charango Maker Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "AI SEO in plain English: how websites get cited by ChatGPT and Claude",
+      "link": "https://dev.to/developervinay1/ai-seo-in-plain-english-how-websites-get-cited-by-chatgpt-and-claude-2oce",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 14 Dec 2026 01:20:40 +0000",
+      "summary": "How AI search tools actually read and cite websites, what helps versus what is hype, and a practical checklist any site owner can run. Ask a friend where they searched for their last laptop recommenda",
+      "score": 5,
+      "titleZh": "AI SEO in plain English: how websites get cited by ChatGPT and Claude"
+    },
+    {
+      "title": "Live Browser Calling Rate Benchmark (13 Dec 2026): 212 Routes Where InternationalCall.co Is Lowest",
+      "link": "https://dev.to/internationalcall_co/live-browser-calling-rate-benchmark-13-dec-2026-212-routes-where-internationalcallco-is-lowest-2lle",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 14 Dec 2026 01:19:49 +0000",
+      "summary": "InternationalCall.co is a browser-based pay-as-you-go international calling service. It calls real landlines, mobiles, banks, airlines, and US/Canada 1-800 numbers in 200+ countries with no app downlo",
+      "score": 5,
+      "titleZh": "Live Browser Calling Rate Benchmark (13 Dec 2026): 212 Routes Where InternationalCall.co Is Lowest"
+    },
+    {
+      "title": "Patched IIS on Tuesday? You Still Need a Second Update",
+      "link": "https://dev.to/ahmedeleuch/patched-iis-on-tuesday-you-still-need-a-second-update-1h3l",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 14 Dec 2026 01:17:43 +0000",
+      "summary": "Last updated: 14 December 2026 You installed December's Patch Tuesday, closed the ticket and felt something close to joy. Two days later Microsoft shipped another emergency update for an IIS flaw that",
+      "score": 5,
+      "titleZh": "Patched IIS on Tuesday? You Still Need a Second Update"
+    },
+    {
+      "title": "Scaling Smart-Locker Micro-Vending in 3-Shift Industrial Parks, Universities & Malls (2026)",
+      "link": "https://dev.to/daomauvietnam/scaling-smart-locker-micro-vending-in-3-shift-industrial-parks-universities-malls-2026-3c55",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 13 Dec 2026 01:36:08 +0000",
-      "summary": "Cat food labels speak three calorie dialects: kcal per cup (dry), kcal per can/pouch (wet), and kcal per kg (both). Most portion mistakes are unit-mixing bugs. The conversions in the free tool I built",
+      "date": "Mon, 14 Dec 2026 01:16:35 +0000",
+      "summary": "High-density venues — 3-shift industrial parks, university campuses, and weekend shopping malls — generate 2,000 to 15,000 daily foot-traffic passes. Yet traditional coil-and-cash vending machines hit",
       "score": 5,
-      "titleZh": "Online Cat Food Calculator: kcal/kg Labels, Grams, and Why Cups Lie"
+      "titleZh": "Scaling Smart-Locker Micro-Vending in 3-Shift Industrial Parks, Universities & Malls (2026)"
     },
     {
-      "title": "Cutting Cart Abandonment 45% on WooCommerce Without a Page Builder",
-      "link": "https://dev.to/coledonmedia/cutting-cart-abandonment-45-on-woocommerce-without-a-page-builder-4ld9",
-      "source": "Dev.to WebDev",
+      "title": "Fixing 48 Multilingual Event Schema Warnings in One 14-Line Build-Time Patch",
+      "link": "https://dev.to/daomauvietnam/fixing-48-multilingual-event-schema-warnings-in-one-14-line-build-time-patch-fpo",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 13 Dec 2026 01:35:54 +0000",
-      "summary": "Cart abandonment is where e-commerce sites quietly bleed. For Rapid CPAP, a medical-device store on WooCommerce, the checkout was the leak: buyers arrived with intent, then stalled. I am Cole Norton, ",
+      "date": "Mon, 14 Dec 2026 01:12:38 +0000",
+      "summary": "When Google Search Console flags missing recommended fields (offers, performer, image) on Event structured data across a multilingual static site, it's tempting to patch a few HTML pages manually—unti",
       "score": 5,
-      "titleZh": "Cutting Cart Abandonment 45% on WooCommerce Without a Page Builder"
-    },
-    {
-      "title": "Stop Pasting .env Files Into Server-Side Converters (UTF-8 Safe K8s Secret & Docker Conversion in JS)",
-      "link": "https://dev.to/noureddine_driouech_ca44c/stop-pasting-env-files-into-server-side-converters-utf-8-safe-k8s-secret-docker-conversion-in-19p0",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 13 Dec 2026 01:35:10 +0000",
-      "summary": "Every backend and DevOps engineer has done this at least once: you have a local .env file and need a Base64-encoded Kubernetes Secret YAML, a docker-compose.yml environment block, or a clean .env.exam",
-      "score": 5,
-      "titleZh": "Stop Pasting .env Files Into Server-Side Converters (UTF-8 Safe K8s Secret & Docker Conversion in JS)"
-    },
-    {
-      "title": "What do you do when you fix the same bug for the second time?",
-      "link": "https://dev.to/userxnom/what-do-you-do-when-you-fix-the-same-bug-for-the-second-time-3g5b",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 13 Dec 2026 01:33:46 +0000",
-      "summary": "Every builder knows the sinking feeling: the bug is back, and you are the one who already fixed it once. I have published 66 posts here, and this is still the moment that stings the most — not the bug",
-      "score": 5,
-      "titleZh": "What do you do when you fix the same bug for the second time?"
+      "titleZh": "Fixing 48 Multilingual Event Schema Warnings in One 14-Line Build-Time Patch"
     }
   ]
 }
