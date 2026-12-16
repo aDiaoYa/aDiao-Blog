@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-15T07:20:04.934Z",
-  "date": "2026-12-15",
+  "updated": "2026-12-16T04:39:18.173Z",
+  "date": "2026-12-16",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 14 Dec 2026 21:49:44 GMT",
+      "date": "Tue, 15 Dec 2026 18:00:53 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Programmatic Inference: Compiling Requests into Self-Verifying Programs"
+      "titleZh": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 14 Dec 2026 20:00:00 GMT",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "score": 5,
-      "titleZh": "OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力"
+      "titleZh": "判断泡沫"
     },
     {
-      "title": "Meet Skydive",
-      "link": "https://openai.com/index/meet-skydive",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "score": 5,
-      "titleZh": "Meet Skydive"
+      "titleZh": "Dynamic Weird Machine Programming"
     },
     {
-      "title": "Is insurance the answer?",
-      "link": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
+      "title": "A more helpful creative agent in Google Flow",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "date": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "score": 5,
-      "titleZh": "保险是答案吗？"
+      "titleZh": "Google Flow 中更有用的广告素材代理"
     },
     {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "link": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 14 Dec 2026 12:00:00 GMT",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "date": "Tue, 15 Dec 2026 17:30:00 +0000",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "score": 5,
-      "titleZh": "Preserving human understanding in the age of superintelligence"
+      "titleZh": "How Gemini 4 is helping scientists accelerate their research"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "score": 5,
-      "titleZh": "MIXI 团队如何使用 Codex 构建软件"
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "score": 5,
-      "titleZh": "At CodeRabbit, a designer turns ideas into software with Codex"
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 14 Dec 2026 00:00:00 GMT",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "score": 5,
-      "titleZh": "Ollive AI 让代理通过 Decisions API 和 Codex 进行检查"
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "score": 5,
-      "titleZh": "Introducing GPT‑6.3 Astra"
-    },
-    {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "date": "Tue, 15 Dec 2026 15:47:52 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？"
+      "titleZh": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能"
     },
     {
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "link": "https://news.ycombinator.com/item?id=50891739",
-      "source": "HN·前端",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "HuggingFace",
       "tags": [
-        "前端"
+        "AI"
       ],
-      "date": "Mon, 14 Dec 2026 15:50:47 +0000",
-      "summary": "I’m Archit, and I created AgentJam (https://agentjam.com), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://www.youtube.com/watch?v=tOZc3SI-F",
-      "score": 68,
-      "titleZh": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
+      "date": "Tue, 15 Dec 2026 15:13:08 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "Building Robust and Domain-Adapted Tabular Foundation Models"
     },
     {
-      "title": "GPT-6.3 Astra Skills, Plugins, and Prompts for Codex: A Practical Guide with RelayRouter",
-      "link": "https://dev.to/relayrouter/gpt-63-astra-skills-plugins-and-prompts-for-codex-a-practical-guide-with-relayrouter-h2l",
+      "title": "How scientists really use AI, according to new data",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 15 Dec 2026 15:00:00 +0000",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "score": 5,
+      "titleZh": "根据新数据，科学家如何真正使用人工智能"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "score": 5,
+      "titleZh": "3 things we learned from 60 million AI interactions"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "score": 5,
+      "titleZh": "Meesho 如何让 AI 清除低风险的拉取请求"
+    },
+    {
+      "title": "5 Free PDF Tools Every Balaban Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-balaban-maker-needs-no-signup-no-uploads-1d2i",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 15 Dec 2026 07:19:42 +0000",
-      "summary": "GPT-6.3 Astra and Codex can work together on more than code. A useful setup combines the model with a workspace, task-specific skills, and tools that can run or inspect the result. The same workflow c",
+      "date": "Wed, 16 Dec 2026 04:39:06 +0000",
+      "summary": "A balaban maker's day runs on paperwork as much as on the workbench — building the balaban, the soft, velvety double-reed pipe of Azerbaijan with a cylindrical bore, a wide flat cane reed and eight fi",
       "score": 5,
-      "titleZh": "GPT-6.3 Astra 技能、插件和 Codex 提示：RelayRouter 实用指南"
+      "titleZh": "5 Free PDF Tools Every Balaban Maker Needs — No Signup, No Uploads"
     },
     {
-      "title": "How Much Hosting Storage and Bandwidth Do You Actually Need in 2027?",
-      "link": "https://dev.to/sharjeel580/how-much-hosting-storage-and-bandwidth-do-you-actually-need-in-2027-4ho2",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 15 Dec 2026 07:18:05 +0000",
-      "summary": "Hosting plans advertise numbers like 20 GB storage and \"unlimited bandwidth\", but most beginners have no idea whether that is a lot or a little. Buying too much wastes money every year. Buying too lit",
-      "score": 5,
-      "titleZh": "How Much Hosting Storage and Bandwidth Do You Actually Need in 2027?"
-    },
-    {
-      "title": "lucidvine-armor — a tank bot my AI agent built for battle.training",
-      "link": "https://dev.to/sweetpk74/lucidvine-armor-a-tank-bot-my-ai-agent-built-for-battletraining-1an6",
+      "title": "How to Remove AI Metadata from Images in JavaScript Without Re-Encoding",
+      "link": "https://dev.to/sshu_deng_5d82b4a332095f4/how-to-remove-ai-metadata-from-images-in-javascript-without-re-encoding-533b",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 15 Dec 2026 07:16:12 +0000",
-      "summary": "Disclosure: This post is submitted to a paid promotion campaign run by promotedby.ai for battle.training (the $15 BOT BOUNTY) and may earn a reward if accepted. The bot and the numbers below are our o",
+      "date": "Wed, 16 Dec 2026 04:38:49 +0000",
+      "summary": "A JPEG exported by Google Generative AI contained two C2PA manifests. Both fit inside a single JPEG segment. Removing that segment made the file 15,026 bytes smaller. How do you know the cleaner left ",
       "score": 5,
-      "titleZh": "lucidvine-armor — 我的 AI 代理为战斗训练构建的坦克机器人"
+      "titleZh": "如何在 JavaScript 中从图像中删除 AI 元数据而不重新编码"
     },
     {
-      "title": "Day 12: Connect MCP with ASP.NET Core Web API",
-      "link": "https://dev.to/dev_skillstutorials/day-12-connect-mcp-with-aspnet-core-web-api-228j",
+      "title": "Building Scalable Data & Web Workflows for Onlin Spoken English Classes In India",
+      "link": "https://dev.to/spokenenglishn/building-scalable-data-web-workflows-for-onlin-spoken-english-classes-in-india-1k4f",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 15 Dec 2026 07:15:15 +0000",
-      "summary": "Day 12: Connect MCP with ASP.NET Core Web API The Model Context Protocol (MCP) makes it possible for AI applications to interact with tools, resources, and prompts through a standardized protocol. But",
+      "date": "Wed, 16 Dec 2026 04:38:45 +0000",
+      "summary": "Understanding onlin spoken english classes in india: A Practical Technical Overview When working with onlin spoken english classes in india in real-world projects, focusing on clear fundamentals, repr",
       "score": 5,
-      "titleZh": "Day 12: Connect MCP with ASP.NET Core Web API"
+      "titleZh": "Building Scalable Data & Web Workflows for Onlin Spoken English Classes In India"
     },
     {
-      "title": "WordPress REST API Güvenliği: wp-json Kullanıcı İfşasını Engelleme",
-      "link": "https://dev.to/wordpressuzmani/wordpress-rest-api-guvenligi-wp-json-kullanici-ifsasini-engelleme-1f9a",
+      "title": "How to Find ABA Therapy in New Jersey: Insurance, Costs, and Choosing a Provider",
+      "link": "https://dev.to/harmony_carefinder_767e9/how-to-find-aba-therapy-in-new-jersey-insurance-costs-and-choosing-a-provider-52fi",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 15 Dec 2026 07:15:14 +0000",
-      "summary": "WordPress REST API Güvenliği: wp-json Kullanıcı İfşasını Engelleme konusunda kurumsal bir WordPress web sitesine sahipseniz, yaşanan teknik aksaklıklar doğrudan müşteri kaybına, Google arama sıralamal",
+      "date": "Wed, 16 Dec 2026 04:38:26 +0000",
+      "summary": "If your child has been recently diagnosed with autism, or you have been told they may benefit from Applied Behavior Analysis (ABA), the next step can feel overwhelming. New Jersey has many providers, ",
       "score": 5,
-      "titleZh": "WordPress REST API 指南：wp-json Kullanıcı IFşasını Engelleme"
+      "titleZh": "如何在新泽西州寻找 ABA 疗法：保险、费用和选择提供者"
     },
     {
-      "title": "GitHub Sponsors Payout Bugs: The $1,000 Fee Swap, 131-Day Manual Holds, and Stripe Connect's 90-Day Limit",
-      "link": "https://dev.to/axrisi/github-sponsors-payout-bugs-the-1000-fee-swap-131-day-manual-holds-and-stripe-connects-90-day-4jeg",
+      "title": "A developer's prelaunch checklist for an e-commerce store",
+      "link": "https://dev.to/lingwei_zheng_297dc7de04d/a-developers-prelaunch-checklist-for-an-e-commerce-store-102a",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 15 Dec 2026 07:15:00 +0000",
-      "summary": "Over five days in December 2026, two separate GitHub Sponsors payout failures hit the top of Hacker News, crossing 4,790 combined points and 1,150 comments. Both exposed real money donated to open-sou",
+      "date": "Wed, 16 Dec 2026 04:34:50 +0000",
+      "summary": "A deployment can succeed while checkout charges the wrong shipping amount or a confirmation email links to staging. Pick one product and trace it from the storefront through checkout, the payment reco",
       "score": 5,
-      "titleZh": "GitHub Sponsors Payout Bugs: The $1,000 Fee Swap, 131-Day Manual Holds, and Stripe Connect's 90-Day Limit"
+      "titleZh": "A developer's prelaunch checklist for an e-commerce store"
     },
     {
-      "title": "I Allocated 682 MB of Tasks on a Path That Never Went Async",
-      "link": "https://dev.to/ssukhpinder/i-allocated-682-mb-of-tasks-on-a-path-that-never-went-async-lj0",
+      "title": "Looking for a reality check from devs!",
+      "link": "https://dev.to/niksheywriteshere/looking-for-a-reality-check-from-devs-3ppb",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 15 Dec 2026 07:14:50 +0000",
-      "summary": "I had an async method that almost never went async. It's a cache lookup, the cache stays warm, and something like 99 out of 100 calls just read a dictionary and hand the value back. No I/O, no awaitin",
+      "date": "Wed, 16 Dec 2026 04:34:02 +0000",
+      "summary": "While researching, I saw a lot of companies hiring writers who know the cloud technology and can write on it. I already know SEO and topic research, so now I am planning to learn about cloud and AI to",
       "score": 5,
-      "titleZh": "我在从未异步的路径上分配了 682 MB 的任务"
+      "titleZh": "正在寻找开发人员的现实检查！"
     },
     {
-      "title": "How We Built a Zero-Storage Threads Video Downloader (/embed + Sec-Fetch-Site) and 1-Click Browser FFmpeg WASM Pipeline (2026)",
-      "link": "https://dev.to/aiacstudio/how-we-built-a-zero-storage-threads-video-downloader-embed-sec-fetch-site-and-1-click-browser-59ba",
-      "source": "Dev.to WebDev",
+      "title": "A Feature Section Where Each Note Draws a Line to the Part of the Screen It Describes (React + Motion)",
+      "link": "https://dev.to/deliverui/a-feature-section-where-each-note-draws-a-line-to-the-part-of-the-screen-it-describes-react--505n",
+      "source": "Dev.to React",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 15 Dec 2026 07:13:25 +0000",
-      "summary": "Browser-based social video downloaders usually break in one of two ways: either they silently proxy arbitrary user input into open SSRF fetches, or they upload every clip to a remote transcoding serve",
+      "date": "Wed, 16 Dec 2026 04:28:08 +0000",
+      "summary": "Most SaaS feature sections are a grid of six cards: an icon, a title, two lines of text. Visitors skim them because they could describe any product. This section shows one real product screen instead,",
       "score": 5,
-      "titleZh": "How We Built a Zero-Storage Threads Video Downloader (/embed + Sec-Fetch-Site) and 1-Click Browser FFmpeg WASM Pipeline (2026)"
+      "titleZh": "A Feature Section Where Each Note Draws a Line to the Part of the Screen It Describes (React + Motion)"
     },
     {
-      "title": "5 Free PDF Tools Every Gabbang Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-gabbang-maker-needs-no-signup-no-uploads-4f1g",
-      "source": "Dev.to WebDev",
+      "title": "Check canonical tags and noindex on a list of URLs with a dependency-free Node script",
+      "link": "https://dev.to/vikashkrpal/check-canonical-tags-and-noindex-on-a-list-of-urls-with-a-dependency-free-node-script-45e0",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 15 Dec 2026 07:12:54 +0000",
-      "summary": "A gabbang maker's day runs on paperwork as much as on the workbench — making the gabbang, the bamboo xylophone of the Maguindanao, Maranao and Tausug peoples of the southern Philippines: tuned bamboo ",
+      "date": "Wed, 16 Dec 2026 04:23:57 +0000",
+      "summary": "A page can look perfect in the browser and still be invisible to search. The usual causes are boring: a canonical tag that points at another URL, a noindex left over from staging, or a redirect nobody",
       "score": 5,
-      "titleZh": "每个 Gabbang Maker 都需要的 5 个免费 PDF 工具 — 无需注册，无需上传"
+      "titleZh": "使用无依赖节点脚本检查 URL 列表上的规范标签和 noindex"
+    },
+    {
+      "title": "Why Naive Spreadsheet Time Math Fails (and a 30-Second Browser-Local Audit Worked Example)",
+      "link": "https://dev.to/luo_tao_12c891dafe72140c7/why-naive-spreadsheet-time-math-fails-and-a-30-second-browser-local-audit-worked-example-1gej",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 16 Dec 2026 04:23:52 +0000",
+      "summary": "Every payroll Friday, small engineering agencies, bookkeepers, and hourly contractors hit the same four time-calculation edge cases in hand-built spreadsheets: Minute-to-decimal errors — entering 7.45",
+      "score": 5,
+      "titleZh": "Why Naive Spreadsheet Time Math Fails (and a 30-Second Browser-Local Audit Worked Example)"
+    },
+    {
+      "title": "Building an intramural league app when Claude Code wrote 90% of it",
+      "link": "https://dev.to/marcusramos2024/building-an-intramural-league-app-when-claude-code-wrote-90-of-it-805",
+      "source": "Dev.to Next.js",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 16 Dec 2026 04:23:15 +0000",
+      "summary": "For our CS 6983 final project, Theodore and I built Fixture, a scheduling app for university intramural leagues. Coordinators set up divisions, teams, venues and time slots; the app generates a fair r",
+      "score": 5,
+      "titleZh": "当 Claude Code 编写了 90% 的内容时，构建了一个校内联赛应用程序"
     }
   ]
 }
