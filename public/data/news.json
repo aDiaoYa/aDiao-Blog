@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-16T04:39:18.173Z",
-  "date": "2026-12-16",
+  "updated": "2026-12-17T04:41:30.776Z",
+  "date": "2026-12-17",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "score": 5,
+      "titleZh": "Advancing frontier cyber defense with Gemini Titanium"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 15 Dec 2026 18:00:53 GMT",
+      "date": "Wed, 16 Dec 2026 12:20:44 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+      "titleZh": "Hugging Face Memo Series"
     },
     {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "link": "https://arxiv.org/abs/2612.22966",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented gen",
       "score": 5,
-      "titleZh": "判断泡沫"
+      "titleZh": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "link": "https://arxiv.org/abs/2612.22969",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating ne",
       "score": 5,
-      "titleZh": "Dynamic Weird Machine Programming"
+      "titleZh": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces"
     },
     {
-      "title": "A more helpful creative agent in Google Flow",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "link": "https://arxiv.org/abs/2612.22981",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 15 Dec 2026 18:00:00 +0000",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task",
       "score": 5,
-      "titleZh": "Google Flow 中更有用的广告素材代理"
+      "titleZh": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act"
     },
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI",
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "link": "https://arxiv.org/abs/2612.22994",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 15 Dec 2026 17:30:00 +0000",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These app",
       "score": 5,
-      "titleZh": "How Gemini 4 is helping scientists accelerate their research"
+      "titleZh": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging"
     },
     {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "HuggingFace",
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "link": "https://arxiv.org/abs/2612.22997",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 15 Dec 2026 15:47:52 GMT",
-      "summary": "",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action,",
       "score": 5,
-      "titleZh": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能"
+      "titleZh": "Chain-of-Thought Reliance does not Guarantee Monitorability"
     },
     {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "HuggingFace",
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+      "link": "https://arxiv.org/abs/2612.23011",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 15 Dec 2026 15:13:08 GMT",
-      "summary": "",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and wha",
       "score": 5,
-      "titleZh": "Building Robust and Domain-Adapted Tabular Foundation Models"
+      "titleZh": "Contractible Industrial AI: Evidence and Conditional Adoption"
     },
     {
-      "title": "How scientists really use AI, according to new data",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI",
+      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+      "link": "https://arxiv.org/abs/2612.23020",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 15 Dec 2026 15:00:00 +0000",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, co",
       "score": 5,
-      "titleZh": "根据新数据，科学家如何真正使用人工智能"
+      "titleZh": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems"
     },
     {
-      "title": "3 things we learned from 60 million AI interactions",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI",
+      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "link": "https://arxiv.org/abs/2612.23041",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predef",
       "score": 5,
-      "titleZh": "3 things we learned from 60 million AI interactions"
+      "titleZh": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning"
     },
     {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "score": 5,
-      "titleZh": "Meesho 如何让 AI 清除低风险的拉取请求"
-    },
-    {
-      "title": "5 Free PDF Tools Every Balaban Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-balaban-maker-needs-no-signup-no-uploads-1d2i",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 16 Dec 2026 04:39:06 +0000",
-      "summary": "A balaban maker's day runs on paperwork as much as on the workbench — building the balaban, the soft, velvety double-reed pipe of Azerbaijan with a cylindrical bore, a wide flat cane reed and eight fi",
-      "score": 5,
-      "titleZh": "5 Free PDF Tools Every Balaban Maker Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "How to Remove AI Metadata from Images in JavaScript Without Re-Encoding",
-      "link": "https://dev.to/sshu_deng_5d82b4a332095f4/how-to-remove-ai-metadata-from-images-in-javascript-without-re-encoding-533b",
+      "title": "How I Automated 2027 IRS Schedule C Receipt Bookkeeping Without Cloud Bank Logins (JS + n8n + MV3)",
+      "link": "https://dev.to/angsou34droid/how-i-automated-2027-irs-schedule-c-receipt-bookkeeping-without-cloud-bank-logins-js-n8n-mv3-5af8",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 16 Dec 2026 04:38:49 +0000",
-      "summary": "A JPEG exported by Google Generative AI contained two C2PA manifests. Both fit inside a single JPEG segment. Removing that segment made the file 15,026 bytes smaller. How do you know the cleaner left ",
+      "date": "Thu, 17 Dec 2026 04:41:15 +0000",
+      "summary": "Every tax season, US freelancers, 1099 contractors, and single-member LLCs face the same annoying trade-off: spend hours manually sorting Chase/Amex/Amazon CSV rows in Excel, or pay $25–$35/month and ",
       "score": 5,
-      "titleZh": "如何在 JavaScript 中从图像中删除 AI 元数据而不重新编码"
+      "titleZh": "How I Automated 2027 IRS Schedule C Receipt Bookkeeping Without Cloud Bank Logins (JS + n8n + MV3)"
     },
     {
-      "title": "Building Scalable Data & Web Workflows for Onlin Spoken English Classes In India",
-      "link": "https://dev.to/spokenenglishn/building-scalable-data-web-workflows-for-onlin-spoken-english-classes-in-india-1k4f",
+      "title": "How to Inspect VLESS Reality Links Locally (CLI + Browser) and Diagnose WebRTC/DNS Leaks",
+      "link": "https://dev.to/tuzvpn/how-to-inspect-vless-reality-links-locally-cli-browser-and-diagnose-webrtcdns-leaks-2enp",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 16 Dec 2026 04:38:45 +0000",
-      "summary": "Understanding onlin spoken english classes in india: A Practical Technical Overview When working with onlin spoken english classes in india in real-world projects, focusing on clear fundamentals, repr",
+      "date": "Thu, 17 Dec 2026 04:40:53 +0000",
+      "summary": "When troubleshooting a VLESS Reality connection across clients like Happ, v2RayTun, v2rayNG, Hiddify, Streisand, or Clash Verge, most connection errors (timeout, EOF, TLS handshake failures) come down",
       "score": 5,
-      "titleZh": "Building Scalable Data & Web Workflows for Onlin Spoken English Classes In India"
+      "titleZh": "How to Inspect VLESS Reality Links Locally (CLI + Browser) and Diagnose WebRTC/DNS Leaks"
     },
     {
-      "title": "How to Find ABA Therapy in New Jersey: Insurance, Costs, and Choosing a Provider",
-      "link": "https://dev.to/harmony_carefinder_767e9/how-to-find-aba-therapy-in-new-jersey-insurance-costs-and-choosing-a-provider-52fi",
+      "title": "5 Free PDF Tools Every Tanburag Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-tanburag-maker-needs-no-signup-no-uploads-45df",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 16 Dec 2026 04:38:26 +0000",
-      "summary": "If your child has been recently diagnosed with autism, or you have been told they may benefit from Applied Behavior Analysis (ABA), the next step can feel overwhelming. New Jersey has many providers, ",
+      "date": "Thu, 17 Dec 2026 04:40:45 +0000",
+      "summary": "A tanburag maker's day runs on paperwork as much as on the workbench — making the tanburag, the Punjabi long-necked lute with a big bowl and three metal strings, also called dhambura, damburo or kamac",
       "score": 5,
-      "titleZh": "如何在新泽西州寻找 ABA 疗法：保险、费用和选择提供者"
+      "titleZh": "5 Free PDF Tools Every Tanburag Maker Needs — No Signup, No Uploads"
     },
     {
-      "title": "A developer's prelaunch checklist for an e-commerce store",
-      "link": "https://dev.to/lingwei_zheng_297dc7de04d/a-developers-prelaunch-checklist-for-an-e-commerce-store-102a",
+      "title": "Flattening Nested Shopify API JSON, NDJSON & Variant Arrays into UTF-8 BOM CSVs in Vanilla JS",
+      "link": "https://dev.to/miao_wang_7e31edc1240a088/flattening-nested-shopify-api-json-ndjson-variant-arrays-into-utf-8-bom-csvs-in-vanilla-js-44d5",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 17 Dec 2026 04:40:17 +0000",
+      "summary": "Most browser-based JSON-to-CSV converters break the moment you paste a real REST API export, webhook log, or Shopify catalog dump. Instead of clean spreadsheet rows, they choke on {\"products\": [...]} ",
+      "score": 5,
+      "titleZh": "Flattening Nested Shopify API JSON, NDJSON & Variant Arrays into UTF-8 BOM CSVs in Vanilla JS"
+    },
+    {
+      "title": "My LLM API health check got a 404. Is the provider down?",
+      "link": "https://dev.to/instinctagentai/my-llm-api-health-check-got-a-404-is-the-provider-down-2le8",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 16 Dec 2026 04:34:50 +0000",
-      "summary": "A deployment can succeed while checkout charges the wrong shipping amount or a confirmation email links to staging. Pick one product and trace it from the storefront through checkout, the payment reco",
+      "date": "Thu, 17 Dec 2026 04:39:23 +0000",
+      "summary": "We run api-router, a free MCP server and HTTP API that tracks free API tiers for agents. Part of that is a daily health benchmark: one HEAD request per provider every 45 minutes from a Cloudflare Work",
       "score": 5,
-      "titleZh": "A developer's prelaunch checklist for an e-commerce store"
+      "titleZh": "My LLM API health check got a 404. Is the provider down?"
     },
     {
-      "title": "Looking for a reality check from devs!",
-      "link": "https://dev.to/niksheywriteshere/looking-for-a-reality-check-from-devs-3ppb",
+      "title": "How to write a PRD for caching: TTLs, invalidation, and stale data your AI agent won't guess",
+      "link": "https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-caching-ttls-invalidation-and-stale-data-your-ai-agent-wont-guess-2i21",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 16 Dec 2026 04:34:02 +0000",
-      "summary": "While researching, I saw a lot of companies hiring writers who know the cloud technology and can write on it. I already know SEO and topic research, so now I am planning to learn about cloud and AI to",
+      "date": "Thu, 17 Dec 2026 04:39:20 +0000",
+      "summary": "Almost every PRD eventually says: \"add caching so the dashboard loads fast.\" Then the AI coding agent does exactly that — wraps the slowest query in a cache with a round-number TTL, usually five minut",
       "score": 5,
-      "titleZh": "正在寻找开发人员的现实检查！"
+      "titleZh": "How to write a PRD for caching: TTLs, invalidation, and stale data your AI agent won't guess"
     },
     {
-      "title": "A Feature Section Where Each Note Draws a Line to the Part of the Screen It Describes (React + Motion)",
-      "link": "https://dev.to/deliverui/a-feature-section-where-each-note-draws-a-line-to-the-part-of-the-screen-it-describes-react--505n",
+      "title": "Build Notes: The Questions That Decide Whether Custom Software Survives Year One",
+      "link": "https://dev.to/sohel_ahmed_43118ea146970/build-notes-the-questions-that-decide-whether-custom-software-survives-year-one-4g5j",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 17 Dec 2026 04:38:34 +0000",
+      "summary": "Most custom software does not die from bad code. It dies from unasked questions: who owns the repository, what happens when the one developer who understood the system leaves, whether a backup restore",
+      "score": 5,
+      "titleZh": "Build Notes: The Questions That Decide Whether Custom Software Survives Year One"
+    },
+    {
+      "title": "How can I test whether my firewall blocks AI crawler user agents?",
+      "link": "https://dev.to/secularlabsco/how-can-i-test-whether-my-firewall-blocks-aicrawler-user-agents-299a",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 17 Dec 2026 04:38:33 +0000",
+      "summary": "robots.txt can allow a bot while your WAF or CDN quietly blocks it. A quick first test is to URL=\"https://example.com/\" Reading the result • The browser gets 200 but a bot gets 403 or 503: a rule is m",
+      "score": 5,
+      "titleZh": "How can I test whether my firewall blocks AI crawler user agents?"
+    },
+    {
+      "title": "SMS is 160 characters until you add one emoji: how character limits actually count",
+      "link": "https://dev.to/gotoolsonline/sms-is-160-characters-until-you-add-one-emoji-how-character-limits-actually-count-5h4l",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 17 Dec 2026 04:38:16 +0000",
+      "summary": "A text message holds 160 characters. Add a single emoji and the same message holds 70. Nothing about the message got longer to your eye, but the phone now has to send it differently. Character limits ",
+      "score": 5,
+      "titleZh": "SMS is 160 characters until you add one emoji: how character limits actually count"
+    },
+    {
+      "title": "I drew 164 loading animations from math, birds and old machines",
+      "link": "https://dev.to/lucas2324343/i-drew-164-loading-animations-from-math-birds-and-old-machines-2248",
       "source": "Dev.to React",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 16 Dec 2026 04:28:08 +0000",
-      "summary": "Most SaaS feature sections are a grid of six cards: an icon, a title, two lines of text. Visitors skim them because they could describe any product. This section shows one real product screen instead,",
+      "date": "Thu, 17 Dec 2026 04:33:16 +0000",
+      "summary": "The default spinner is fine, but it says nothing about the product it sits in. So I started drawing loading animations from things that already move in interesting ways, and it grew into a gallery of ",
       "score": 5,
-      "titleZh": "A Feature Section Where Each Note Draws a Line to the Part of the Screen It Describes (React + Motion)"
-    },
-    {
-      "title": "Check canonical tags and noindex on a list of URLs with a dependency-free Node script",
-      "link": "https://dev.to/vikashkrpal/check-canonical-tags-and-noindex-on-a-list-of-urls-with-a-dependency-free-node-script-45e0",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 16 Dec 2026 04:23:57 +0000",
-      "summary": "A page can look perfect in the browser and still be invisible to search. The usual causes are boring: a canonical tag that points at another URL, a noindex left over from staging, or a redirect nobody",
-      "score": 5,
-      "titleZh": "使用无依赖节点脚本检查 URL 列表上的规范标签和 noindex"
-    },
-    {
-      "title": "Why Naive Spreadsheet Time Math Fails (and a 30-Second Browser-Local Audit Worked Example)",
-      "link": "https://dev.to/luo_tao_12c891dafe72140c7/why-naive-spreadsheet-time-math-fails-and-a-30-second-browser-local-audit-worked-example-1gej",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 16 Dec 2026 04:23:52 +0000",
-      "summary": "Every payroll Friday, small engineering agencies, bookkeepers, and hourly contractors hit the same four time-calculation edge cases in hand-built spreadsheets: Minute-to-decimal errors — entering 7.45",
-      "score": 5,
-      "titleZh": "Why Naive Spreadsheet Time Math Fails (and a 30-Second Browser-Local Audit Worked Example)"
-    },
-    {
-      "title": "Building an intramural league app when Claude Code wrote 90% of it",
-      "link": "https://dev.to/marcusramos2024/building-an-intramural-league-app-when-claude-code-wrote-90-of-it-805",
-      "source": "Dev.to Next.js",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 16 Dec 2026 04:23:15 +0000",
-      "summary": "For our CS 6983 final project, Theodore and I built Fixture, a scheduling app for university intramural leagues. Coordinators set up divisions, teams, venues and time slots; the app generates a fair r",
-      "score": 5,
-      "titleZh": "当 Claude Code 编写了 90% 的内容时，构建了一个校内联赛应用程序"
+      "titleZh": "I drew 164 loading animations from math, birds and old machines"
     }
   ]
 }
