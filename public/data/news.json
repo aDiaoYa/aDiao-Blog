@@ -1,129 +1,129 @@
 {
-  "updated": "2026-12-18T03:57:52.568Z",
+  "updated": "2026-12-18T16:03:31.804Z",
   "date": "2026-12-18",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 17 Dec 2026 17:05:34 +0000",
-      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868",
-      "score": 525,
-      "titleZh": "Claude Conjectures"
-    },
-    {
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "link": "https://lukstei.com/dsh-plugins/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 17 Dec 2026 22:30:17 +0000",
-      "summary": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885",
-      "score": 49,
-      "titleZh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
-    },
-    {
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "link": "https://www.workatastartup.com/jobs/131519",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 17 Dec 2026 21:00:10 +0000",
-      "summary": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629",
-      "score": 20,
-      "titleZh": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco"
-    },
-    {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Thu, 17 Dec 2026 22:51:03 GMT",
+      "date": "Fri, 18 Dec 2026 05:00:13 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+      "titleZh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要"
     },
     {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "link": "https://arxiv.org/abs/2612.27260",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements li",
+      "score": 5,
+      "titleZh": "药物警戒中可疑重复报告第二阶段裁决的概率锚定方法：算法开发和验证"
+    },
+    {
+      "title": "Reliable Activation Steering under Sampling",
+      "link": "https://arxiv.org/abs/2612.27282",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature",
+      "score": 5,
+      "titleZh": "采样下可靠的激活转向"
+    },
+    {
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "link": "https://arxiv.org/abs/2612.27320",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not a",
+      "score": 5,
+      "titleZh": "从助理到同事：企业中的人工智能代理"
+    },
+    {
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "link": "https://arxiv.org/abs/2612.27331",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challengin",
+      "score": 5,
+      "titleZh": "Agent Arena：人工智能评估的大规模随机对照试验"
+    },
+    {
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "link": "https://arxiv.org/abs/2612.27408",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from com",
+      "score": 5,
+      "titleZh": "经验不是证据：临床诊断试剂的循证记忆"
+    },
+    {
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "link": "https://arxiv.org/abs/2612.27429",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attenti",
+      "score": 5,
+      "titleZh": "针对目标的自适应人类监督：动态状态变量框架"
+    },
+    {
+      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "link": "https://arxiv.org/abs/2612.27533",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.27533v1 Announce Type: new Abstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We dete",
+      "score": 5,
+      "titleZh": "有限字母策略评估中冻结日志策略的成本"
+    },
+    {
+      "title": "acumen: optimizing package-specific agentic skills",
+      "link": "https://arxiv.org/abs/2612.27552",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.27552v1 Announce Type: new Abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It r",
+      "score": 5,
+      "titleZh": "acumen：优化特定于包的代理技能"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Thu, 17 Dec 2026 19:24:18 GMT",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
-    },
-    {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 17 Dec 2026 17:52:43 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
-    },
-    {
-      "title": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "score": 5,
-      "titleZh": "Global post-election report"
-    },
-    {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "score": 5,
-      "titleZh": "Introducing EmbeddingGemma for Biomedicine"
-    },
-    {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "score": 5,
-      "titleZh": "Try the new Google Finance app on iOS for real-time market data and instant insights."
-    },
-    {
-      "title": "What artists taught us about creative tools in 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "score": 5,
-      "titleZh": "What artists taught us about creative tools in 2026"
+      "titleZh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码"
     },
     {
       "title": "Goodbye Electron: Native desktop and web on Rune",
@@ -134,116 +134,116 @@
       ],
       "date": "Thu, 17 Dec 2026 15:01:06 +0000",
       "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753",
-      "score": 846,
-      "titleZh": "Goodbye Electron: Native desktop and web on Rune"
+      "score": 992,
+      "titleZh": "再见 Electron：Rune 上的本机桌面和 Web"
     },
     {
-      "title": "Making Multi-Platform Products Discoverable to Autonomous AI Agents (llms.txt, A2A, MCP, and x402)",
-      "link": "https://dev.to/hobster6615/making-multi-platform-products-discoverable-to-autonomous-ai-agents-llmstxt-a2a-mcp-and-x402-ngl",
+      "title": "Why Mermaid Throws \"Syntax error in text\" (and How to Fix 6 Common Failures)",
+      "link": "https://dev.to/li_jiajun/why-mermaid-throws-syntax-error-in-text-and-how-to-fix-6-common-failures-247o",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 18 Dec 2026 03:57:09 +0000",
-      "summary": "Most websites are still built as if the only visitors are humans clicking through HTML pages or classic search crawlers indexing sitemap.xml. In 2026, a growing share of product discovery, vendor eval",
+      "date": "Fri, 18 Dec 2026 16:03:22 +0000",
+      "summary": "Almost everyone who keeps architecture notes in Markdown runs into the same wall sooner or later. You paste a 15-line flowchart into a pull request, Notion, or a browser editor, and instead of a diagr",
       "score": 5,
-      "titleZh": "Making Multi-Platform Products Discoverable to Autonomous AI Agents (llms.txt, A2A, MCP, and x402)"
+      "titleZh": "为什么 Mermaid 抛出“文本中的语法错误”（以及如何修复 6 个常见故障）"
     },
     {
-      "title": "What runs when you open one picture",
-      "link": "https://dev.to/ansaribilal/what-runs-when-you-open-one-picture-10e0",
+      "title": "Password Reset Is Where Users Decide Whether They Trust You",
+      "link": "https://dev.to/og_gravix/password-reset-is-where-users-decide-whether-they-trust-you-23dc",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 16:03:06 +0000",
+      "summary": "Disclosure: I build PencilTale, a hand-drawn illustration library. I am not neutral here. But the argument below is about copy, feedback and honesty first - illustration is the smallest part of it. No",
+      "score": 5,
+      "titleZh": "密码重置是用户决定是否信任您的地方"
+    },
+    {
+      "title": "Google Business Profile API at scale",
+      "link": "https://dev.to/listingsapi/google-business-profile-api-at-scale-d5o",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 16:03:01 +0000",
+      "summary": "Originally published on the Listings API blog: Google Business Profile API at scale This post is the Listings API blog article, drafted with AI assistance from the video and reviewed by our team befor",
+      "score": 5,
+      "titleZh": "大规模 Google 商家资料 API"
+    },
+    {
+      "title": "ROI of AI Assisted Software Development",
+      "link": "https://dev.to/tobyskt2/roi-of-ai-assisted-software-development-20kk",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 16:02:46 +0000",
+      "summary": "AI coding tools are changing how software development teams approach everyday tasks, from writing code to testing and documentation. However, faster code generation does not necessarily translate into",
+      "score": 5,
+      "titleZh": "人工智能辅助软件开发的投资回报率"
+    },
+    {
+      "title": "How I Built a Zero-Server Freelance E-Signature & Proposal Studio Using URL Fragments, CompressionStream, and SHA-256",
+      "link": "https://dev.to/modamer/how-i-built-a-zero-server-freelance-e-signature-proposal-studio-using-url-fragments-1f",
+      "source": "Dev.to React",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 16:01:21 +0000",
+      "summary": "Every time I needed to send a freelance proposal, Statement of Work (SOW), and 50/50 deposit invoice, I hated paying $25–$49/month to HoneyBook or Bonsai for software that mostly sat idle between proj",
+      "score": 5,
+      "titleZh": "我如何使用 URL 片段、压缩流和 SHA-256 构建零服务器自由电子签名和提案工作室"
+    },
+    {
+      "title": "A logo on a messy photo: cutting out an icon background without uploading it",
+      "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/a-logo-on-a-messy-photo-cutting-out-an-icon-background-without-uploading-it-86",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 16:01:06 +0000",
+      "summary": "Sooner or later an app icon starts life as something that was never meant to be an icon: a photo of a sign, a screenshot of a sketch, a logo scanned off a receipt. The mark is fine. The background is ",
+      "score": 5,
+      "titleZh": "凌乱照片上的徽标：剪掉图标背景而不上传"
+    },
+    {
+      "title": "Redesigning a WooCommerce store without starting from zero",
+      "link": "https://dev.to/usmanazhar_dev/redesigning-a-woocommerce-store-without-starting-from-zero-39m0",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 16:00:11 +0000",
+      "summary": "I just put out a one-minute reel about a client project, and I'd like to know what other developers think of the process. Watch it here: New design, same pages (YouTube Short) The store is Tools Tende",
+      "score": 5,
+      "titleZh": "无需从零开始重新设计 WooCommerce 商店"
+    },
+    {
+      "title": "Designing Zero-Spoiler QR Rooms and Ink-Friendly Print Kits for Living-Room Web Games",
+      "link": "https://dev.to/andystanly/designing-zero-spoiler-qr-rooms-and-ink-friendly-print-kits-for-living-room-web-games-892",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 18 Dec 2026 03:56:20 +0000",
-      "summary": "Every picture on ansaribilal.art has its own page, 19,244 of them, and the page you get from the server is 4.7 KB. Everything you actually see on it arrives afterwards, from four places. The HTML hold",
+      "date": "Fri, 18 Dec 2026 15:59:34 +0000",
+      "summary": "Most browser party games assume one of two extremes: either everyone stares at one laptop screen, or every player downloads an app and creates an account before the first round even starts. Around a r",
       "score": 5,
-      "titleZh": "What runs when you open one picture"
+      "titleZh": "为客厅网页游戏设计零剧透 QR 房间和墨水友好的打印套件"
     },
     {
-      "title": "Browser-Based Post-Quantum Encrypted Messaging: Architecture, Trade-Offs, and Vault Rollback Detection",
-      "link": "https://dev.to/hobster6615/browser-based-post-quantum-encrypted-messaging-architecture-trade-offs-and-vault-rollback-5bp0",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 18 Dec 2026 03:56:07 +0000",
-      "summary": "Most end-to-end encrypted (E2EE) messaging systems assume a native mobile or desktop binary. That model works well for everyday chat, but it introduces real onboarding friction when an executive, atto",
-      "score": 5,
-      "titleZh": "Browser-Based Post-Quantum Encrypted Messaging: Architecture, Trade-Offs, and Vault Rollback Detection"
-    },
-    {
-      "title": "Orphan pages: the internal-link fix I check first",
-      "link": "https://dev.to/creativeseoexpert/orphan-pages-the-internal-link-fix-i-check-first-2k5o",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 18 Dec 2026 03:55:03 +0000",
-      "summary": "An orphan page has no internal links pointing to it, so crawlers and readers both struggle to find it. My quick check: export the sitemap URL list, crawl the site, and diff the two. Any URL in the sit",
-      "score": 5,
-      "titleZh": "Orphan pages: the internal-link fix I check first"
-    },
-    {
-      "title": "5 Free PDF Tools Every Ebune Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-ebune-maker-needs-no-signup-no-uploads-55h5",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 18 Dec 2026 03:53:03 +0000",
-      "summary": "An ebune maker's day runs on paperwork as much as on the workbench — preparing the ebune, also called elamaru, the end-blown oblique flute of the Turkana people of northwestern Kenya, one of the indig",
-      "score": 5,
-      "titleZh": "5 Free PDF Tools Every Ebune Maker Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "Click fraud for small businesses: how to tell if you are paying for fake clicks",
-      "link": "https://dev.to/ultratechai/click-fraud-for-small-businesses-how-to-tell-if-you-are-paying-for-fake-clicks-4ino",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 18 Dec 2026 03:52:55 +0000",
-      "summary": "If you run ads for a small business, part of your budget may be going to clicks that no customer ever made: bots, scripts, people clicking their own ads, or the same visitor clicking ten times. Here i",
-      "score": 5,
-      "titleZh": "Click fraud for small businesses: how to tell if you are paying for fake clicks"
-    },
-    {
-      "title": "Pricing a Solana wallet's long tail with CoinGecko's on-chain API: 6 things the response won't tell you",
-      "link": "https://dev.to/edycutjong/pricing-a-solana-wallets-long-tail-with-coingeckos-on-chain-api-6-things-the-response-wont-tell-3ih9",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 18 Dec 2026 03:50:57 +0000",
-      "summary": "If you want to know what a Solana wallet's long-tail tokens would really pay out, the obvious recipe is CoinGecko price × balance. On one real wallet that recipe says $3,005.84 for its long-tail posit",
-      "score": 5,
-      "titleZh": "Pricing a Solana wallet's long tail with CoinGecko's on-chain API: 6 things the response won't tell you"
-    },
-    {
-      "title": "Counting Leads by ID Only: A Traffic-Only Design That Never Touches Homeowner Data",
-      "link": "https://dev.to/aivideoleads/counting-leads-by-id-only-a-traffic-only-design-that-never-touches-homeowner-data-2335",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 18 Dec 2026 03:50:46 +0000",
-      "summary": "I'm Eric Zhang. I run AI Video Leads, a remote one-person service that makes short videos for local service businesses. The videos point viewers to a form — and this post is about a design decision th",
-      "score": 5,
-      "titleZh": "Counting Leads by ID Only: A Traffic-Only Design That Never Touches Homeowner Data"
-    },
-    {
-      "title": "The preview tab is not the page your reader gets",
-      "link": "https://dev.to/petix_pleasure_2bbaae7ce9/the-preview-tab-is-not-the-page-your-reader-gets-3al8",
+      "title": "Building a Zero-Backend Printable Christmas Scavenger Hunt Generator in Vanilla JS",
+      "link": "https://dev.to/goral_kohli/building-a-zero-backend-printable-christmas-scavenger-hunt-generator-in-vanilla-js-hp0",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 18 Dec 2026 03:50:45 +0000",
-      "summary": "On 14 December I fetched a page I had published the day before and printed a dozen lines about it. Two of them are why this post exists: the anchor count came back 1, and the link's host appeared in t",
+      "date": "Fri, 18 Dec 2026 15:59:03 +0000",
+      "summary": "Most holiday printable sites lock simple clue cards behind email signups or ads, so I built a 100% static Christmas Scavenger Hunt Generator using only HTML, CSS, and vanilla JavaScript: https://chris",
       "score": 5,
-      "titleZh": "The preview tab is not the page your reader gets"
+      "titleZh": "用 Vanilla JS 构建一个零后端可打印的圣诞寻宝游戏生成器"
     }
   ]
 }
