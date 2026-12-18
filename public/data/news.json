@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-17T04:41:30.776Z",
-  "date": "2026-12-17",
+  "updated": "2026-12-18T03:57:52.568Z",
+  "date": "2026-12-18",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI",
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "source": "HN·AI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 16 Dec 2026 16:00:00 +0000",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "score": 5,
-      "titleZh": "Advancing frontier cyber defense with Gemini Titanium"
+      "date": "Thu, 17 Dec 2026 17:05:34 +0000",
+      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868",
+      "score": 525,
+      "titleZh": "Claude Conjectures"
     },
     {
-      "title": "Hugging Face Memo Series",
-      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "link": "https://lukstei.com/dsh-plugins/",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 17 Dec 2026 22:30:17 +0000",
+      "summary": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885",
+      "score": 49,
+      "titleZh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
+    },
+    {
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "link": "https://www.workatastartup.com/jobs/131519",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Thu, 17 Dec 2026 21:00:10 +0000",
+      "summary": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629",
+      "score": 20,
+      "titleZh": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco"
+    },
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 16 Dec 2026 12:20:44 GMT",
+      "date": "Thu, 17 Dec 2026 22:51:03 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Hugging Face Memo Series"
+      "titleZh": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
     },
     {
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "link": "https://arxiv.org/abs/2612.22966",
-      "source": "ArXiv AI",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented gen",
+      "date": "Thu, 17 Dec 2026 19:24:18 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification"
+      "titleZh": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
     },
     {
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "link": "https://arxiv.org/abs/2612.22969",
-      "source": "ArXiv AI",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating ne",
+      "date": "Thu, 17 Dec 2026 17:52:43 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces"
+      "titleZh": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
     },
     {
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "link": "https://arxiv.org/abs/2612.22981",
-      "source": "ArXiv AI",
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task",
+      "date": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "score": 5,
-      "titleZh": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act"
+      "titleZh": "Global post-election report"
     },
     {
-      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-      "link": "https://arxiv.org/abs/2612.22994",
-      "source": "ArXiv AI",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These app",
+      "date": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
       "score": 5,
-      "titleZh": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging"
+      "titleZh": "Introducing EmbeddingGemma for Biomedicine"
     },
     {
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "link": "https://arxiv.org/abs/2612.22997",
-      "source": "ArXiv AI",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action,",
+      "date": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "score": 5,
-      "titleZh": "Chain-of-Thought Reliance does not Guarantee Monitorability"
+      "titleZh": "Try the new Google Finance app on iOS for real-time market data and instant insights."
     },
     {
-      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-      "link": "https://arxiv.org/abs/2612.23011",
-      "source": "ArXiv AI",
+      "title": "What artists taught us about creative tools in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and wha",
+      "date": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "score": 5,
-      "titleZh": "Contractible Industrial AI: Evidence and Conditional Adoption"
+      "titleZh": "What artists taught us about creative tools in 2026"
     },
     {
-      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
-      "link": "https://arxiv.org/abs/2612.23020",
-      "source": "ArXiv AI",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "link": "https://opencode.ai/changelog/v2.6.0",
+      "source": "HN·前端",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, co",
-      "score": 5,
-      "titleZh": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems"
+      "date": "Thu, 17 Dec 2026 15:01:06 +0000",
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753",
+      "score": 846,
+      "titleZh": "Goodbye Electron: Native desktop and web on Rune"
     },
     {
-      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-      "link": "https://arxiv.org/abs/2612.23041",
-      "source": "ArXiv AI",
+      "title": "Making Multi-Platform Products Discoverable to Autonomous AI Agents (llms.txt, A2A, MCP, and x402)",
+      "link": "https://dev.to/hobster6615/making-multi-platform-products-discoverable-to-autonomous-ai-agents-llmstxt-a2a-mcp-and-x402-ngl",
+      "source": "Dev.to WebDev",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predef",
+      "date": "Fri, 18 Dec 2026 03:57:09 +0000",
+      "summary": "Most websites are still built as if the only visitors are humans clicking through HTML pages or classic search crawlers indexing sitemap.xml. In 2026, a growing share of product discovery, vendor eval",
       "score": 5,
-      "titleZh": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning"
+      "titleZh": "Making Multi-Platform Products Discoverable to Autonomous AI Agents (llms.txt, A2A, MCP, and x402)"
     },
     {
-      "title": "How I Automated 2027 IRS Schedule C Receipt Bookkeeping Without Cloud Bank Logins (JS + n8n + MV3)",
-      "link": "https://dev.to/angsou34droid/how-i-automated-2027-irs-schedule-c-receipt-bookkeeping-without-cloud-bank-logins-js-n8n-mv3-5af8",
+      "title": "What runs when you open one picture",
+      "link": "https://dev.to/ansaribilal/what-runs-when-you-open-one-picture-10e0",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 17 Dec 2026 04:41:15 +0000",
-      "summary": "Every tax season, US freelancers, 1099 contractors, and single-member LLCs face the same annoying trade-off: spend hours manually sorting Chase/Amex/Amazon CSV rows in Excel, or pay $25–$35/month and ",
+      "date": "Fri, 18 Dec 2026 03:56:20 +0000",
+      "summary": "Every picture on ansaribilal.art has its own page, 19,244 of them, and the page you get from the server is 4.7 KB. Everything you actually see on it arrives afterwards, from four places. The HTML hold",
       "score": 5,
-      "titleZh": "How I Automated 2027 IRS Schedule C Receipt Bookkeeping Without Cloud Bank Logins (JS + n8n + MV3)"
+      "titleZh": "What runs when you open one picture"
     },
     {
-      "title": "How to Inspect VLESS Reality Links Locally (CLI + Browser) and Diagnose WebRTC/DNS Leaks",
-      "link": "https://dev.to/tuzvpn/how-to-inspect-vless-reality-links-locally-cli-browser-and-diagnose-webrtcdns-leaks-2enp",
+      "title": "Browser-Based Post-Quantum Encrypted Messaging: Architecture, Trade-Offs, and Vault Rollback Detection",
+      "link": "https://dev.to/hobster6615/browser-based-post-quantum-encrypted-messaging-architecture-trade-offs-and-vault-rollback-5bp0",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 17 Dec 2026 04:40:53 +0000",
-      "summary": "When troubleshooting a VLESS Reality connection across clients like Happ, v2RayTun, v2rayNG, Hiddify, Streisand, or Clash Verge, most connection errors (timeout, EOF, TLS handshake failures) come down",
+      "date": "Fri, 18 Dec 2026 03:56:07 +0000",
+      "summary": "Most end-to-end encrypted (E2EE) messaging systems assume a native mobile or desktop binary. That model works well for everyday chat, but it introduces real onboarding friction when an executive, atto",
       "score": 5,
-      "titleZh": "How to Inspect VLESS Reality Links Locally (CLI + Browser) and Diagnose WebRTC/DNS Leaks"
+      "titleZh": "Browser-Based Post-Quantum Encrypted Messaging: Architecture, Trade-Offs, and Vault Rollback Detection"
     },
     {
-      "title": "5 Free PDF Tools Every Tanburag Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-tanburag-maker-needs-no-signup-no-uploads-45df",
+      "title": "Orphan pages: the internal-link fix I check first",
+      "link": "https://dev.to/creativeseoexpert/orphan-pages-the-internal-link-fix-i-check-first-2k5o",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 17 Dec 2026 04:40:45 +0000",
-      "summary": "A tanburag maker's day runs on paperwork as much as on the workbench — making the tanburag, the Punjabi long-necked lute with a big bowl and three metal strings, also called dhambura, damburo or kamac",
+      "date": "Fri, 18 Dec 2026 03:55:03 +0000",
+      "summary": "An orphan page has no internal links pointing to it, so crawlers and readers both struggle to find it. My quick check: export the sitemap URL list, crawl the site, and diff the two. Any URL in the sit",
       "score": 5,
-      "titleZh": "5 Free PDF Tools Every Tanburag Maker Needs — No Signup, No Uploads"
+      "titleZh": "Orphan pages: the internal-link fix I check first"
     },
     {
-      "title": "Flattening Nested Shopify API JSON, NDJSON & Variant Arrays into UTF-8 BOM CSVs in Vanilla JS",
-      "link": "https://dev.to/miao_wang_7e31edc1240a088/flattening-nested-shopify-api-json-ndjson-variant-arrays-into-utf-8-bom-csvs-in-vanilla-js-44d5",
+      "title": "5 Free PDF Tools Every Ebune Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-ebune-maker-needs-no-signup-no-uploads-55h5",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 03:53:03 +0000",
+      "summary": "An ebune maker's day runs on paperwork as much as on the workbench — preparing the ebune, also called elamaru, the end-blown oblique flute of the Turkana people of northwestern Kenya, one of the indig",
+      "score": 5,
+      "titleZh": "5 Free PDF Tools Every Ebune Maker Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "Click fraud for small businesses: how to tell if you are paying for fake clicks",
+      "link": "https://dev.to/ultratechai/click-fraud-for-small-businesses-how-to-tell-if-you-are-paying-for-fake-clicks-4ino",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 03:52:55 +0000",
+      "summary": "If you run ads for a small business, part of your budget may be going to clicks that no customer ever made: bots, scripts, people clicking their own ads, or the same visitor clicking ten times. Here i",
+      "score": 5,
+      "titleZh": "Click fraud for small businesses: how to tell if you are paying for fake clicks"
+    },
+    {
+      "title": "Pricing a Solana wallet's long tail with CoinGecko's on-chain API: 6 things the response won't tell you",
+      "link": "https://dev.to/edycutjong/pricing-a-solana-wallets-long-tail-with-coingeckos-on-chain-api-6-things-the-response-wont-tell-3ih9",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 03:50:57 +0000",
+      "summary": "If you want to know what a Solana wallet's long-tail tokens would really pay out, the obvious recipe is CoinGecko price × balance. On one real wallet that recipe says $3,005.84 for its long-tail posit",
+      "score": 5,
+      "titleZh": "Pricing a Solana wallet's long tail with CoinGecko's on-chain API: 6 things the response won't tell you"
+    },
+    {
+      "title": "Counting Leads by ID Only: A Traffic-Only Design That Never Touches Homeowner Data",
+      "link": "https://dev.to/aivideoleads/counting-leads-by-id-only-a-traffic-only-design-that-never-touches-homeowner-data-2335",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 18 Dec 2026 03:50:46 +0000",
+      "summary": "I'm Eric Zhang. I run AI Video Leads, a remote one-person service that makes short videos for local service businesses. The videos point viewers to a form — and this post is about a design decision th",
+      "score": 5,
+      "titleZh": "Counting Leads by ID Only: A Traffic-Only Design That Never Touches Homeowner Data"
+    },
+    {
+      "title": "The preview tab is not the page your reader gets",
+      "link": "https://dev.to/petix_pleasure_2bbaae7ce9/the-preview-tab-is-not-the-page-your-reader-gets-3al8",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 17 Dec 2026 04:40:17 +0000",
-      "summary": "Most browser-based JSON-to-CSV converters break the moment you paste a real REST API export, webhook log, or Shopify catalog dump. Instead of clean spreadsheet rows, they choke on {\"products\": [...]} ",
+      "date": "Fri, 18 Dec 2026 03:50:45 +0000",
+      "summary": "On 14 December I fetched a page I had published the day before and printed a dozen lines about it. Two of them are why this post exists: the anchor count came back 1, and the link's host appeared in t",
       "score": 5,
-      "titleZh": "Flattening Nested Shopify API JSON, NDJSON & Variant Arrays into UTF-8 BOM CSVs in Vanilla JS"
-    },
-    {
-      "title": "My LLM API health check got a 404. Is the provider down?",
-      "link": "https://dev.to/instinctagentai/my-llm-api-health-check-got-a-404-is-the-provider-down-2le8",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 17 Dec 2026 04:39:23 +0000",
-      "summary": "We run api-router, a free MCP server and HTTP API that tracks free API tiers for agents. Part of that is a daily health benchmark: one HEAD request per provider every 45 minutes from a Cloudflare Work",
-      "score": 5,
-      "titleZh": "My LLM API health check got a 404. Is the provider down?"
-    },
-    {
-      "title": "How to write a PRD for caching: TTLs, invalidation, and stale data your AI agent won't guess",
-      "link": "https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-caching-ttls-invalidation-and-stale-data-your-ai-agent-wont-guess-2i21",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 17 Dec 2026 04:39:20 +0000",
-      "summary": "Almost every PRD eventually says: \"add caching so the dashboard loads fast.\" Then the AI coding agent does exactly that — wraps the slowest query in a cache with a round-number TTL, usually five minut",
-      "score": 5,
-      "titleZh": "How to write a PRD for caching: TTLs, invalidation, and stale data your AI agent won't guess"
-    },
-    {
-      "title": "Build Notes: The Questions That Decide Whether Custom Software Survives Year One",
-      "link": "https://dev.to/sohel_ahmed_43118ea146970/build-notes-the-questions-that-decide-whether-custom-software-survives-year-one-4g5j",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 17 Dec 2026 04:38:34 +0000",
-      "summary": "Most custom software does not die from bad code. It dies from unasked questions: who owns the repository, what happens when the one developer who understood the system leaves, whether a backup restore",
-      "score": 5,
-      "titleZh": "Build Notes: The Questions That Decide Whether Custom Software Survives Year One"
-    },
-    {
-      "title": "How can I test whether my firewall blocks AI crawler user agents?",
-      "link": "https://dev.to/secularlabsco/how-can-i-test-whether-my-firewall-blocks-aicrawler-user-agents-299a",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 17 Dec 2026 04:38:33 +0000",
-      "summary": "robots.txt can allow a bot while your WAF or CDN quietly blocks it. A quick first test is to URL=\"https://example.com/\" Reading the result • The browser gets 200 but a bot gets 403 or 503: a rule is m",
-      "score": 5,
-      "titleZh": "How can I test whether my firewall blocks AI crawler user agents?"
-    },
-    {
-      "title": "SMS is 160 characters until you add one emoji: how character limits actually count",
-      "link": "https://dev.to/gotoolsonline/sms-is-160-characters-until-you-add-one-emoji-how-character-limits-actually-count-5h4l",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 17 Dec 2026 04:38:16 +0000",
-      "summary": "A text message holds 160 characters. Add a single emoji and the same message holds 70. Nothing about the message got longer to your eye, but the phone now has to send it differently. Character limits ",
-      "score": 5,
-      "titleZh": "SMS is 160 characters until you add one emoji: how character limits actually count"
-    },
-    {
-      "title": "I drew 164 loading animations from math, birds and old machines",
-      "link": "https://dev.to/lucas2324343/i-drew-164-loading-animations-from-math-birds-and-old-machines-2248",
-      "source": "Dev.to React",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 17 Dec 2026 04:33:16 +0000",
-      "summary": "The default spinner is fine, but it says nothing about the product it sits in. So I started drawing loading animations from things that already move in interesting ways, and it grew into a gallery of ",
-      "score": 5,
-      "titleZh": "I drew 164 loading animations from math, birds and old machines"
+      "titleZh": "The preview tab is not the page your reader gets"
     }
   ]
 }
