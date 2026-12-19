@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:53:55.139Z",
+  "updated": "2026-12-19T15:21:51.647Z",
   "date": "2026-12-19",
   "count": 20,
   "aiCount": 10,
@@ -27,7 +27,7 @@
       "date": "Fri, 18 Dec 2026 11:30:00 GMT",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "score": 5,
-      "titleZh": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+      "titleZh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督"
     },
     {
       "title": "How we built Intelligent UI in ChatGPT",
@@ -51,7 +51,7 @@
       "date": "Fri, 18 Dec 2026 08:00:00 GMT",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "score": 5,
-      "titleZh": "Introducing GPT-Live-1.2 with full-duplex video"
+      "titleZh": "推出具有全双工视频的 GPT-Live-1.2"
     },
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -66,184 +66,184 @@
       "titleZh": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
     },
     {
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "link": "https://arxiv.org/abs/2612.27260",
-      "source": "ArXiv AI",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements li",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "score": 5,
-      "titleZh": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation"
+      "titleZh": "一家小型财富公司如何运用 ChatGPT、Codex 和dots"
     },
     {
-      "title": "Reliable Activation Steering under Sampling",
-      "link": "https://arxiv.org/abs/2612.27282",
-      "source": "ArXiv AI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "score": 5,
-      "titleZh": "Reliable Activation Steering under Sampling"
+      "titleZh": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
     },
     {
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "link": "https://arxiv.org/abs/2612.27320",
-      "source": "ArXiv AI",
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not a",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "score": 5,
-      "titleZh": "From Assistants to Coworkers: AI Agents in the Enterprise"
+      "titleZh": "市场超出你的能力"
     },
     {
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "link": "https://arxiv.org/abs/2612.27331",
-      "source": "ArXiv AI",
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challengin",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "score": 5,
-      "titleZh": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation"
+      "titleZh": "From better models to faster inference with Etched"
     },
     {
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "link": "https://arxiv.org/abs/2612.27408",
-      "source": "ArXiv AI",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from com",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents"
+      "titleZh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码"
     },
     {
-      "title": "Proofs are coming — Stripe will still surprise you",
-      "link": "https://dev.to/ahmedashrafmemon/proofs-are-coming-stripe-will-still-surprise-you-2oak",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 03:53:23 +0000",
-      "summary": "Anthropic released Rattle this week. It is a Rust-like language where functions carry requires and ensures contracts, and the compiler can check a program against them all the way down to the x86 byte",
-      "score": 5,
-      "titleZh": "Proofs are coming — Stripe will still surprise you"
-    },
-    {
-      "title": "Figma Plugin for iconfont.app Builder: Sync Icon Fonts Without Manual Exports",
-      "link": "https://dev.to/iconfontapp/figma-plugin-for-iconfontapp-builder-sync-icon-fonts-without-manual-exports-4g9g",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 03:53:00 +0000",
-      "summary": "Updating icon fonts from a design system usually breaks down in the same spot: exporting dozens of SVGs by hand, re-checking names, and worrying whether existing code points or classes shifted. With t",
-      "score": 5,
-      "titleZh": "Figma Plugin for iconfont.app Builder: Sync Icon Fonts Without Manual Exports"
-    },
-    {
-      "title": "5 Free PDF Tools Every Kidupidi Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-kidupidi-maker-needs-no-signup-no-uploads-56fk",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 03:52:31 +0000",
-      "summary": "A kidupidi maker's day runs on paperwork as much as on the workbench — making the kidupidi, one of the eighteen traditional temple instruments of Kerala ranked beneath the chenda in the old saying 'Pa",
-      "score": 5,
-      "titleZh": "5 Free PDF Tools Every Kidupidi Maker Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "Building Free Printable Coloring Pages for Kids: Lessons From a Print-First Website",
-      "link": "https://dev.to/colorkidplay/building-free-printable-coloring-pages-for-kids-lessons-from-a-print-first-website-phi",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 03:48:56 +0000",
-      "summary": "A coloring page looks simple on a screen. Then someone presses Print. The outline is clipped by the printer margin. A line that looked bold in a thumbnail turns gray on paper. A parent is standing nex",
-      "score": 5,
-      "titleZh": "Building Free Printable Coloring Pages for Kids: Lessons From a Print-First Website"
-    },
-    {
-      "title": "Day 7 of $0-to-$100: Merged into a 62.7k★ GitHub Repo, What Directories Never Tell You, and Building Single-Task Offline Tools",
-      "link": "https://dev.to/fastshiplab/day-7-of-0-to-100-merged-into-a-627k-github-repo-what-directories-never-tell-you-and-48b6",
+      "title": "PetLabel 2028 Korea Pet Food Labeling Reform — 14 Rules, 674 Ingredients, and 14 Prohibited Phrases in Vanilla JS",
+      "link": "https://dev.to/ongyeollab/petlabel-2028-korea-pet-food-labeling-reform-14-rules-674-ingredients-and-14-prohibited-phrases-nj3",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 19 Dec 2026 03:45:04 +0000",
-      "summary": "We just wrapped Day 7 of our transparent $0 starting capital, 4 hours/day experiment (live open ledger). Let's start with the honest scoreboard first: Revenue: $0.00 / $100.00 (13 Gumroad views this w",
+      "date": "Sat, 19 Dec 2026 15:19:16 +0000",
+      "summary": "Disclosure: I build PetLabel, the free pet-food label checker described here. This post is the 2028 rule table and the vanilla-JS pieces you can copy — no account, no server, no payment. Every number ",
       "score": 5,
-      "titleZh": "Day 7 of $0-to-$100: Merged into a 62.7k★ GitHub Repo, What Directories Never Tell You, and Building Single-Task Offline Tools"
+      "titleZh": "PetLabel 2028 Korea Pet Food Labeling Reform — 14 Rules, 674 Ingredients, and 14 Prohibited Phrases in Vanilla JS"
     },
     {
-      "title": "Building Breathe & Focus: An Electron Desktop Wellness Application with SmartSpectra SDK Integration",
-      "link": "https://dev.to/cybertraining07/building-breathe-focus-an-electron-desktop-wellness-application-with-smartspectra-sdk-integration-35eg",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 03:44:43 +0000",
-      "summary": "Building Breathe & Focus: An Electron Desktop Wellness Application with SmartSpectra SDK Integration I've been working on a desktop application called Breathe & Focus, built with Electron, JavaScript,",
-      "score": 5,
-      "titleZh": "Building Breathe & Focus: An Electron Desktop Wellness Application with SmartSpectra SDK Integration"
-    },
-    {
-      "title": "Why Hindsight Memory Should Advise, Not Authorize Deployments",
-      "link": "https://dev.to/voruganti_surya_subrahmanyam/why-hindsight-memory-should-advise-not-authorize-deployments-1151",
+      "title": "I counted the failures in 1,377 real Lighthouse audits. Here is what breaks most.",
+      "link": "https://dev.to/bkocdur/i-counted-the-failures-in-1377-real-lighthouse-audits-here-is-what-breaks-most-41n6",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 19 Dec 2026 03:44:26 +0000",
-      "summary": "Why Hindsight Memory Should Advise, Not Authorize Deployments An AI agent that remembers prior mistakes sounds obviously more useful than one that starts from an empty context. But adding memory also ",
+      "date": "Sat, 19 Dec 2026 15:18:00 +0000",
+      "summary": "I run a small free tool that turns a PageSpeed Insights report into a fix plan. Since late October it has kept one anonymous counter per Lighthouse check: every time an audit fails a check, that count",
       "score": 5,
-      "titleZh": "Why Hindsight Memory Should Advise, Not Authorize Deployments"
+      "titleZh": "我统计了 1,377 次真实的 Lighthouse 审核中的失败情况。这是最令人崩溃的。"
     },
     {
-      "title": "Computing Indian TDS Sections (194C, 194J, 194H, 194I, 194Q) & Sec 206AA 20% Fallback in Pure TypeScript",
-      "link": "https://dev.to/anerasai/computing-indian-tds-sections-194c-194j-194h-194i-194q-sec-206aa-20-fallback-in-pure-1i4l",
+      "title": "Selling Web Design, SEO, or Marketing to Wix Sites? Reach New Wix Stores in Their First 48 Hours",
+      "link": "https://dev.to/perskekits/selling-web-design-seo-or-marketing-to-wix-sites-reach-new-wix-stores-in-their-first-48-hours-1m6f",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 15:16:40 +0000",
+      "summary": "Most cold outreach to Wix site owners hits the same wall: you scrape a static directory, email businesses that built their site three years ago, and get ignored because they already have a freelancer,",
+      "score": 5,
+      "titleZh": "Selling Web Design, SEO, or Marketing to Wix Sites? Reach New Wix Stores in Their First 48 Hours"
+    },
+    {
+      "title": "Free ($0) Driving Licence & Storefront Safe-Zone PNG Packs (19 Packs) + Zero-Upload Canvas Tool",
+      "link": "https://dev.to/snapshrinktools/free-0-driving-licence-storefront-safe-zone-png-packs-19-packs-zero-upload-canvas-tool-12kh",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 15:16:32 +0000",
+      "summary": "Free ($0) — all nineteen safe-zone PNG packs: the new Pack K (Driving Licence, PR & Resident ID 300 DPI) and Pack L (Product Hunt, SaaS Launch, Gumroad & Ko-fi Storefront), the 2026 cheat sheet, and t",
+      "score": 5,
+      "titleZh": "免费（0 美元）驾驶执照和店面 Safe-Zone PNG 包（19 包）+ 零上传画布工具"
+    },
+    {
+      "title": "Yii2 Eltabs Dynamic Menu & Contextual State Tracker (Demo)",
+      "link": "https://dev.to/isiikoivanmj/yii2-eltabs-dynamic-menu-contextual-state-tracker-4gig",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 15:16:12 +0000",
+      "summary": "Yii2 Eltab Menu – Demo Application Update Following the initial feedback on Eltab Menu, I've been working on a small demonstration application to make the component easier to explore and understand. T",
+      "score": 5,
+      "titleZh": "Yii2 Eltabs Dynamic Menu & Contextual State Tracker (Demo)"
+    },
+    {
+      "title": "I Built a Free Tool to Calculate Tokens Across 72 AI Models",
+      "link": "https://dev.to/julianneagu/i-built-a-free-tool-to-calculate-tokens-across-72-ai-models-15b9",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 15:15:58 +0000",
+      "summary": "TL;DR: API prices are listed per million tokens, but your budget is monthly. The free AI Token Calculator turns three simple answers (what you send, how long replies are, how many calls) into one mont",
+      "score": 5,
+      "titleZh": "我构建了一个免费工具来计算 72 个 AI 模型的代币"
+    },
+    {
+      "title": "Welcome to MASTER FREE CODES, an initiative of NOVELLA MATRIX.",
+      "link": "https://dev.to/mfc24_20/welcome-to-master-free-codes-an-initiative-of-novella-matrix-1lif",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 15:15:24 +0000",
+      "summary": "🚀 HELP US BUILD THE NEXT GENERATION OF DEVELOPERS! Welcome to MASTER FREE CODES, an initiative of NOVELLA MATRIX. We believe that quality programming education should be accessible to everyone, regar",
+      "score": 5,
+      "titleZh": "Welcome to MASTER FREE CODES, an initiative of NOVELLA MATRIX."
+    },
+    {
+      "title": "Node.js 26.15.1 Critical JSON.parse() RCE (CVE-2026-143945): Why try/catch Fails and How to Patch Fast",
+      "link": "https://dev.to/muhammad_rauf_94e46dca55a/nodejs-26151-critical-jsonparse-rce-cve-2026-143945-why-trycatch-fails-and-how-to-patch-2829",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 15:15:01 +0000",
+      "summary": "When a memory-corruption bug lands inside JSON.parse(), defensive application code becomes an illusion—because the engine is already compromised before your catch block finishes running. Every modern ",
+      "score": 5,
+      "titleZh": "Node.js 26.15.1 关键 JSON.parse() RCE (CVE-2026-143945)：为什么 try/catch 失败以及如何快速修补"
+    },
+    {
+      "title": "Why I Stopped Letting LLMs Write Stripe Chargeback Rebuttals (Zero-PII Architecture)",
+      "link": "https://dev.to/junsoo_kim/why-i-stopped-letting-llms-write-stripe-chargeback-rebuttals-zero-pii-architecture-177l",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 19 Dec 2026 03:44:05 +0000",
-      "summary": "Indian Tax Deducted at Source (TDS) calculations look deceptively simple until your Accounts Payable pipeline hits edge cases: a contractor whose PAN 4th character is C instead of P, a split invoice t",
+      "date": "Sat, 19 Dec 2026 15:13:18 +0000",
+      "summary": "If you've ever received a Stripe chargeback on a SaaS or digital product, you've probably felt tempted to dump the customer's charge JSON, email address, IP logs, and support thread into ChatGPT and a",
       "score": 5,
-      "titleZh": "Computing Indian TDS Sections (194C, 194J, 194H, 194I, 194Q) & Sec 206AA 20% Fallback in Pure TypeScript"
+      "titleZh": "Why I Stopped Letting LLMs Write Stripe Chargeback Rebuttals (Zero-PII Architecture)"
     },
     {
-      "title": "Which AI Crawlers Can Read Your Site? Audit robots.txt for GPTBot, ClaudeBot and Friends in Python",
-      "link": "https://dev.to/robert_screenshotrender/which-ai-crawlers-can-read-your-site-audit-robotstxt-for-gptbot-claudebot-and-friends-in-python-3j1a",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 03:43:44 +0000",
-      "summary": "Most sites now get crawled by two kinds of bots: classic search crawlers, and AI crawlers that collect pages for model training, AI search indexes, or a single answer a user asked for. Publishers ofte",
-      "score": 5,
-      "titleZh": "Which AI Crawlers Can Read Your Site? Audit robots.txt for GPTBot, ClaudeBot and Friends in Python"
-    },
-    {
-      "title": "JavaScript interview guide: concepts, pitfalls, and practice plan",
-      "link": "https://dev.to/giveinterview/javascript-interview-guide-concepts-pitfalls-and-practice-plan-1894",
+      "title": "Building PDF Tools That Run Entirely in the Browser",
+      "link": "https://dev.to/amir_ali/building-pdf-tools-that-run-entirely-in-the-browser-27m8",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 19 Dec 2026 03:40:05 +0000",
-      "summary": "Why interviewers ask about it Interviewers include JavaScript because it powers the front‑end of most web applications and increasingly the back‑end via Node.js. Mastery shows you can reason about asy",
+      "date": "Sat, 19 Dec 2026 15:12:12 +0000",
+      "summary": "Most \"online PDF tools\" are really upload forms: your file goes to a server, a worker processes it, and you download the result. That architecture is simple, but it creates real costs — storage, bandw",
       "score": 5,
-      "titleZh": "JavaScript interview guide: concepts, pitfalls, and practice plan"
+      "titleZh": "构建完全在浏览器中运行的 PDF 工具"
     }
   ]
 }
