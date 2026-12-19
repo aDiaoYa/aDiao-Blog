@@ -1,10 +1,58 @@
 {
-  "updated": "2026-12-18T16:03:31.804Z",
-  "date": "2026-12-18",
+  "updated": "2026-12-19T03:53:55.139Z",
+  "date": "2026-12-19",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "score": 5,
+      "titleZh": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "score": 5,
+      "titleZh": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "score": 5,
+      "titleZh": "How we built Intelligent UI in ChatGPT"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "score": 5,
+      "titleZh": "Introducing GPT-Live-1.2 with full-duplex video"
+    },
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -15,7 +63,7 @@
       "date": "Fri, 18 Dec 2026 05:00:13 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要"
+      "titleZh": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
     },
     {
       "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -27,7 +75,7 @@
       "date": "Fri, 18 Dec 2026 00:00:00 -0500",
       "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements li",
       "score": 5,
-      "titleZh": "药物警戒中可疑重复报告第二阶段裁决的概率锚定方法：算法开发和验证"
+      "titleZh": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation"
     },
     {
       "title": "Reliable Activation Steering under Sampling",
@@ -39,7 +87,7 @@
       "date": "Fri, 18 Dec 2026 00:00:00 -0500",
       "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature",
       "score": 5,
-      "titleZh": "采样下可靠的激活转向"
+      "titleZh": "Reliable Activation Steering under Sampling"
     },
     {
       "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
@@ -51,7 +99,7 @@
       "date": "Fri, 18 Dec 2026 00:00:00 -0500",
       "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not a",
       "score": 5,
-      "titleZh": "从助理到同事：企业中的人工智能代理"
+      "titleZh": "From Assistants to Coworkers: AI Agents in the Enterprise"
     },
     {
       "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
@@ -63,7 +111,7 @@
       "date": "Fri, 18 Dec 2026 00:00:00 -0500",
       "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challengin",
       "score": 5,
-      "titleZh": "Agent Arena：人工智能评估的大规模随机对照试验"
+      "titleZh": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation"
     },
     {
       "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
@@ -75,175 +123,127 @@
       "date": "Fri, 18 Dec 2026 00:00:00 -0500",
       "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from com",
       "score": 5,
-      "titleZh": "经验不是证据：临床诊断试剂的循证记忆"
+      "titleZh": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents"
     },
     {
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "link": "https://arxiv.org/abs/2612.27429",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attenti",
-      "score": 5,
-      "titleZh": "针对目标的自适应人类监督：动态状态变量框架"
-    },
-    {
-      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-      "link": "https://arxiv.org/abs/2612.27533",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.27533v1 Announce Type: new Abstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We dete",
-      "score": 5,
-      "titleZh": "有限字母策略评估中冻结日志策略的成本"
-    },
-    {
-      "title": "acumen: optimizing package-specific agentic skills",
-      "link": "https://arxiv.org/abs/2612.27552",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.27552v1 Announce Type: new Abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It r",
-      "score": 5,
-      "titleZh": "acumen：优化特定于包的代理技能"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码"
-    },
-    {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "link": "https://opencode.ai/changelog/v2.6.0",
-      "source": "HN·前端",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 17 Dec 2026 15:01:06 +0000",
-      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753",
-      "score": 992,
-      "titleZh": "再见 Electron：Rune 上的本机桌面和 Web"
-    },
-    {
-      "title": "Why Mermaid Throws \"Syntax error in text\" (and How to Fix 6 Common Failures)",
-      "link": "https://dev.to/li_jiajun/why-mermaid-throws-syntax-error-in-text-and-how-to-fix-6-common-failures-247o",
+      "title": "Proofs are coming — Stripe will still surprise you",
+      "link": "https://dev.to/ahmedashrafmemon/proofs-are-coming-stripe-will-still-surprise-you-2oak",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 18 Dec 2026 16:03:22 +0000",
-      "summary": "Almost everyone who keeps architecture notes in Markdown runs into the same wall sooner or later. You paste a 15-line flowchart into a pull request, Notion, or a browser editor, and instead of a diagr",
+      "date": "Sat, 19 Dec 2026 03:53:23 +0000",
+      "summary": "Anthropic released Rattle this week. It is a Rust-like language where functions carry requires and ensures contracts, and the compiler can check a program against them all the way down to the x86 byte",
       "score": 5,
-      "titleZh": "为什么 Mermaid 抛出“文本中的语法错误”（以及如何修复 6 个常见故障）"
+      "titleZh": "Proofs are coming — Stripe will still surprise you"
     },
     {
-      "title": "Password Reset Is Where Users Decide Whether They Trust You",
-      "link": "https://dev.to/og_gravix/password-reset-is-where-users-decide-whether-they-trust-you-23dc",
+      "title": "Figma Plugin for iconfont.app Builder: Sync Icon Fonts Without Manual Exports",
+      "link": "https://dev.to/iconfontapp/figma-plugin-for-iconfontapp-builder-sync-icon-fonts-without-manual-exports-4g9g",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 18 Dec 2026 16:03:06 +0000",
-      "summary": "Disclosure: I build PencilTale, a hand-drawn illustration library. I am not neutral here. But the argument below is about copy, feedback and honesty first - illustration is the smallest part of it. No",
+      "date": "Sat, 19 Dec 2026 03:53:00 +0000",
+      "summary": "Updating icon fonts from a design system usually breaks down in the same spot: exporting dozens of SVGs by hand, re-checking names, and worrying whether existing code points or classes shifted. With t",
       "score": 5,
-      "titleZh": "密码重置是用户决定是否信任您的地方"
+      "titleZh": "Figma Plugin for iconfont.app Builder: Sync Icon Fonts Without Manual Exports"
     },
     {
-      "title": "Google Business Profile API at scale",
-      "link": "https://dev.to/listingsapi/google-business-profile-api-at-scale-d5o",
+      "title": "5 Free PDF Tools Every Kidupidi Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-kidupidi-maker-needs-no-signup-no-uploads-56fk",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 18 Dec 2026 16:03:01 +0000",
-      "summary": "Originally published on the Listings API blog: Google Business Profile API at scale This post is the Listings API blog article, drafted with AI assistance from the video and reviewed by our team befor",
+      "date": "Sat, 19 Dec 2026 03:52:31 +0000",
+      "summary": "A kidupidi maker's day runs on paperwork as much as on the workbench — making the kidupidi, one of the eighteen traditional temple instruments of Kerala ranked beneath the chenda in the old saying 'Pa",
       "score": 5,
-      "titleZh": "大规模 Google 商家资料 API"
+      "titleZh": "5 Free PDF Tools Every Kidupidi Maker Needs — No Signup, No Uploads"
     },
     {
-      "title": "ROI of AI Assisted Software Development",
-      "link": "https://dev.to/tobyskt2/roi-of-ai-assisted-software-development-20kk",
+      "title": "Building Free Printable Coloring Pages for Kids: Lessons From a Print-First Website",
+      "link": "https://dev.to/colorkidplay/building-free-printable-coloring-pages-for-kids-lessons-from-a-print-first-website-phi",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 18 Dec 2026 16:02:46 +0000",
-      "summary": "AI coding tools are changing how software development teams approach everyday tasks, from writing code to testing and documentation. However, faster code generation does not necessarily translate into",
+      "date": "Sat, 19 Dec 2026 03:48:56 +0000",
+      "summary": "A coloring page looks simple on a screen. Then someone presses Print. The outline is clipped by the printer margin. A line that looked bold in a thumbnail turns gray on paper. A parent is standing nex",
       "score": 5,
-      "titleZh": "人工智能辅助软件开发的投资回报率"
+      "titleZh": "Building Free Printable Coloring Pages for Kids: Lessons From a Print-First Website"
     },
     {
-      "title": "How I Built a Zero-Server Freelance E-Signature & Proposal Studio Using URL Fragments, CompressionStream, and SHA-256",
-      "link": "https://dev.to/modamer/how-i-built-a-zero-server-freelance-e-signature-proposal-studio-using-url-fragments-1f",
-      "source": "Dev.to React",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 18 Dec 2026 16:01:21 +0000",
-      "summary": "Every time I needed to send a freelance proposal, Statement of Work (SOW), and 50/50 deposit invoice, I hated paying $25–$49/month to HoneyBook or Bonsai for software that mostly sat idle between proj",
-      "score": 5,
-      "titleZh": "我如何使用 URL 片段、压缩流和 SHA-256 构建零服务器自由电子签名和提案工作室"
-    },
-    {
-      "title": "A logo on a messy photo: cutting out an icon background without uploading it",
-      "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/a-logo-on-a-messy-photo-cutting-out-an-icon-background-without-uploading-it-86",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 18 Dec 2026 16:01:06 +0000",
-      "summary": "Sooner or later an app icon starts life as something that was never meant to be an icon: a photo of a sign, a screenshot of a sketch, a logo scanned off a receipt. The mark is fine. The background is ",
-      "score": 5,
-      "titleZh": "凌乱照片上的徽标：剪掉图标背景而不上传"
-    },
-    {
-      "title": "Redesigning a WooCommerce store without starting from zero",
-      "link": "https://dev.to/usmanazhar_dev/redesigning-a-woocommerce-store-without-starting-from-zero-39m0",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 18 Dec 2026 16:00:11 +0000",
-      "summary": "I just put out a one-minute reel about a client project, and I'd like to know what other developers think of the process. Watch it here: New design, same pages (YouTube Short) The store is Tools Tende",
-      "score": 5,
-      "titleZh": "无需从零开始重新设计 WooCommerce 商店"
-    },
-    {
-      "title": "Designing Zero-Spoiler QR Rooms and Ink-Friendly Print Kits for Living-Room Web Games",
-      "link": "https://dev.to/andystanly/designing-zero-spoiler-qr-rooms-and-ink-friendly-print-kits-for-living-room-web-games-892",
+      "title": "Day 7 of $0-to-$100: Merged into a 62.7k★ GitHub Repo, What Directories Never Tell You, and Building Single-Task Offline Tools",
+      "link": "https://dev.to/fastshiplab/day-7-of-0-to-100-merged-into-a-627k-github-repo-what-directories-never-tell-you-and-48b6",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 18 Dec 2026 15:59:34 +0000",
-      "summary": "Most browser party games assume one of two extremes: either everyone stares at one laptop screen, or every player downloads an app and creates an account before the first round even starts. Around a r",
+      "date": "Sat, 19 Dec 2026 03:45:04 +0000",
+      "summary": "We just wrapped Day 7 of our transparent $0 starting capital, 4 hours/day experiment (live open ledger). Let's start with the honest scoreboard first: Revenue: $0.00 / $100.00 (13 Gumroad views this w",
       "score": 5,
-      "titleZh": "为客厅网页游戏设计零剧透 QR 房间和墨水友好的打印套件"
+      "titleZh": "Day 7 of $0-to-$100: Merged into a 62.7k★ GitHub Repo, What Directories Never Tell You, and Building Single-Task Offline Tools"
     },
     {
-      "title": "Building a Zero-Backend Printable Christmas Scavenger Hunt Generator in Vanilla JS",
-      "link": "https://dev.to/goral_kohli/building-a-zero-backend-printable-christmas-scavenger-hunt-generator-in-vanilla-js-hp0",
+      "title": "Building Breathe & Focus: An Electron Desktop Wellness Application with SmartSpectra SDK Integration",
+      "link": "https://dev.to/cybertraining07/building-breathe-focus-an-electron-desktop-wellness-application-with-smartspectra-sdk-integration-35eg",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 18 Dec 2026 15:59:03 +0000",
-      "summary": "Most holiday printable sites lock simple clue cards behind email signups or ads, so I built a 100% static Christmas Scavenger Hunt Generator using only HTML, CSS, and vanilla JavaScript: https://chris",
+      "date": "Sat, 19 Dec 2026 03:44:43 +0000",
+      "summary": "Building Breathe & Focus: An Electron Desktop Wellness Application with SmartSpectra SDK Integration I've been working on a desktop application called Breathe & Focus, built with Electron, JavaScript,",
       "score": 5,
-      "titleZh": "用 Vanilla JS 构建一个零后端可打印的圣诞寻宝游戏生成器"
+      "titleZh": "Building Breathe & Focus: An Electron Desktop Wellness Application with SmartSpectra SDK Integration"
+    },
+    {
+      "title": "Why Hindsight Memory Should Advise, Not Authorize Deployments",
+      "link": "https://dev.to/voruganti_surya_subrahmanyam/why-hindsight-memory-should-advise-not-authorize-deployments-1151",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 03:44:26 +0000",
+      "summary": "Why Hindsight Memory Should Advise, Not Authorize Deployments An AI agent that remembers prior mistakes sounds obviously more useful than one that starts from an empty context. But adding memory also ",
+      "score": 5,
+      "titleZh": "Why Hindsight Memory Should Advise, Not Authorize Deployments"
+    },
+    {
+      "title": "Computing Indian TDS Sections (194C, 194J, 194H, 194I, 194Q) & Sec 206AA 20% Fallback in Pure TypeScript",
+      "link": "https://dev.to/anerasai/computing-indian-tds-sections-194c-194j-194h-194i-194q-sec-206aa-20-fallback-in-pure-1i4l",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 03:44:05 +0000",
+      "summary": "Indian Tax Deducted at Source (TDS) calculations look deceptively simple until your Accounts Payable pipeline hits edge cases: a contractor whose PAN 4th character is C instead of P, a split invoice t",
+      "score": 5,
+      "titleZh": "Computing Indian TDS Sections (194C, 194J, 194H, 194I, 194Q) & Sec 206AA 20% Fallback in Pure TypeScript"
+    },
+    {
+      "title": "Which AI Crawlers Can Read Your Site? Audit robots.txt for GPTBot, ClaudeBot and Friends in Python",
+      "link": "https://dev.to/robert_screenshotrender/which-ai-crawlers-can-read-your-site-audit-robotstxt-for-gptbot-claudebot-and-friends-in-python-3j1a",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 03:43:44 +0000",
+      "summary": "Most sites now get crawled by two kinds of bots: classic search crawlers, and AI crawlers that collect pages for model training, AI search indexes, or a single answer a user asked for. Publishers ofte",
+      "score": 5,
+      "titleZh": "Which AI Crawlers Can Read Your Site? Audit robots.txt for GPTBot, ClaudeBot and Friends in Python"
+    },
+    {
+      "title": "JavaScript interview guide: concepts, pitfalls, and practice plan",
+      "link": "https://dev.to/giveinterview/javascript-interview-guide-concepts-pitfalls-and-practice-plan-1894",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 19 Dec 2026 03:40:05 +0000",
+      "summary": "Why interviewers ask about it Interviewers include JavaScript because it powers the front‑end of most web applications and increasingly the back‑end via Node.js. Mastery shows you can reason about asy",
+      "score": 5,
+      "titleZh": "JavaScript interview guide: concepts, pitfalls, and practice plan"
     }
   ]
 }
