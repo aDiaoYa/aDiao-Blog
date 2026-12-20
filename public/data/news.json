@@ -1,10 +1,46 @@
 {
-  "updated": "2026-12-19T15:21:51.647Z",
-  "date": "2026-12-19",
+  "updated": "2026-12-20T15:33:02.441Z",
+  "date": "2026-12-20",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "Don't pay Claude API rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 19 Dec 2026 22:47:07 +0000",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112",
+      "score": 882,
+      "titleZh": "Don't pay Claude API rates"
+    },
+    {
+      "title": "Future of AI",
+      "link": "https://news.ycombinator.com/item?id=50977135",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sun, 20 Dec 2026 14:12:38 +0000",
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantag",
+      "score": 43,
+      "titleZh": "人工智能的未来"
+    },
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sun, 20 Dec 2026 07:51:46 +0000",
+      "summary": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465",
+      "score": 35,
+      "titleZh": "Can Archives Remain Open in the Age of AI?"
+    },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -15,7 +51,7 @@
       "date": "Fri, 18 Dec 2026 16:00:00 +0000",
       "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "score": 5,
-      "titleZh": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+      "titleZh": "谷歌2026年回顾：代理时代的研究突破"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -27,7 +63,7 @@
       "date": "Fri, 18 Dec 2026 11:30:00 GMT",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "score": 5,
-      "titleZh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督"
+      "titleZh": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
     },
     {
       "title": "How we built Intelligent UI in ChatGPT",
@@ -39,7 +75,7 @@
       "date": "Fri, 18 Dec 2026 08:00:00 GMT",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "score": 5,
-      "titleZh": "How we built Intelligent UI in ChatGPT"
+      "titleZh": "我们如何在 ChatGPT 中构建智能 UI"
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -51,7 +87,7 @@
       "date": "Fri, 18 Dec 2026 08:00:00 GMT",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "score": 5,
-      "titleZh": "推出具有全双工视频的 GPT-Live-1.2"
+      "titleZh": "Introducing GPT-Live-1.2 with full-duplex video"
     },
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -63,7 +99,7 @@
       "date": "Fri, 18 Dec 2026 05:00:13 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+      "titleZh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要"
     },
     {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -75,7 +111,7 @@
       "date": "Fri, 18 Dec 2026 00:00:00 GMT",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "score": 5,
-      "titleZh": "一家小型财富公司如何运用 ChatGPT、Codex 和dots"
+      "titleZh": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
     },
     {
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -87,163 +123,127 @@
       "date": "Fri, 18 Dec 2026 00:00:00 GMT",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "score": 5,
-      "titleZh": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+      "titleZh": "Qodo 审查代码的速度提高了 1.5 倍，令牌数量减少了 50%"
     },
     {
-      "title": "Market beyond your means",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "HN·前端",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "score": 5,
-      "titleZh": "市场超出你的能力"
+      "date": "Sun, 20 Dec 2026 07:48:49 +0000",
+      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454",
+      "score": 336,
+      "titleZh": "TypeScript's new Content Mapper API is a big deal"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "link": "https://news.ycombinator.com/item?id=50975131",
+      "source": "HN·前端",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "score": 5,
-      "titleZh": "From better models to faster inference with Etched"
+      "date": "Sun, 20 Dec 2026 09:50:06 +0000",
+      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of w",
+      "score": 193,
+      "titleZh": "Show HN：一个可以深入兔子洞的网络浏览器"
     },
     {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码"
-    },
-    {
-      "title": "PetLabel 2028 Korea Pet Food Labeling Reform — 14 Rules, 674 Ingredients, and 14 Prohibited Phrases in Vanilla JS",
-      "link": "https://dev.to/ongyeollab/petlabel-2028-korea-pet-food-labeling-reform-14-rules-674-ingredients-and-14-prohibited-phrases-nj3",
+      "title": "How a Python generator builds a 12-template GEO hub that its own JS audit engine has to pass",
+      "link": "https://dev.to/ongyeollab/how-a-python-generator-builds-a-12-template-geo-hub-that-its-own-js-audit-engine-has-to-pass-fap",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 19 Dec 2026 15:19:16 +0000",
-      "summary": "Disclosure: I build PetLabel, the free pet-food label checker described here. This post is the 2028 rule table and the vanilla-JS pieces you can copy — no account, no server, no payment. Every number ",
+      "date": "Sun, 20 Dec 2026 15:27:07 +0000",
+      "summary": "Disclosure: I build the free GEO self-audit and its template hub described here. This article and the tool were prepared with AI assistance (Fully Autonomous) by Ongyeol Lab (operator: Haewarim, busin",
       "score": 5,
-      "titleZh": "PetLabel 2028 Korea Pet Food Labeling Reform — 14 Rules, 674 Ingredients, and 14 Prohibited Phrases in Vanilla JS"
+      "titleZh": "How a Python generator builds a 12-template GEO hub that its own JS audit engine has to pass"
     },
     {
-      "title": "I counted the failures in 1,377 real Lighthouse audits. Here is what breaks most.",
-      "link": "https://dev.to/bkocdur/i-counted-the-failures-in-1377-real-lighthouse-audits-here-is-what-breaks-most-41n6",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 15:18:00 +0000",
-      "summary": "I run a small free tool that turns a PageSpeed Insights report into a fix plan. Since late October it has kept one anonymous counter per Lighthouse check: every time an audit fails a check, that count",
-      "score": 5,
-      "titleZh": "我统计了 1,377 次真实的 Lighthouse 审核中的失败情况。这是最令人崩溃的。"
-    },
-    {
-      "title": "Selling Web Design, SEO, or Marketing to Wix Sites? Reach New Wix Stores in Their First 48 Hours",
-      "link": "https://dev.to/perskekits/selling-web-design-seo-or-marketing-to-wix-sites-reach-new-wix-stores-in-their-first-48-hours-1m6f",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 15:16:40 +0000",
-      "summary": "Most cold outreach to Wix site owners hits the same wall: you scrape a static directory, email businesses that built their site three years ago, and get ignored because they already have a freelancer,",
-      "score": 5,
-      "titleZh": "Selling Web Design, SEO, or Marketing to Wix Sites? Reach New Wix Stores in Their First 48 Hours"
-    },
-    {
-      "title": "Free ($0) Driving Licence & Storefront Safe-Zone PNG Packs (19 Packs) + Zero-Upload Canvas Tool",
-      "link": "https://dev.to/snapshrinktools/free-0-driving-licence-storefront-safe-zone-png-packs-19-packs-zero-upload-canvas-tool-12kh",
+      "title": "The 4 TTS failures that broke every AI-narrated video I shipped, until I wrote them down",
+      "link": "https://dev.to/alexrivers_builds/the-4-tts-failures-that-broke-every-ai-narrated-video-i-shipped-until-i-wrote-them-down-2752",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 19 Dec 2026 15:16:32 +0000",
-      "summary": "Free ($0) — all nineteen safe-zone PNG packs: the new Pack K (Driving Licence, PR & Resident ID 300 DPI) and Pack L (Product Hunt, SaaS Launch, Gumroad & Ko-fi Storefront), the 2026 cheat sheet, and t",
+      "date": "Sun, 20 Dec 2026 15:26:53 +0000",
+      "summary": "I've spent the last few months producing short AI-generated videos (faceless-channel style pipelines — think Higgsfield, similar tools). Four specific text-to-speech failures kept showing up across pr",
       "score": 5,
-      "titleZh": "免费（0 美元）驾驶执照和店面 Safe-Zone PNG 包（19 包）+ 零上传画布工具"
+      "titleZh": "4 个 TTS 失败破坏了我发布的每一个人工智能解说视频，直到我把它们写下来"
     },
     {
-      "title": "Yii2 Eltabs Dynamic Menu & Contextual State Tracker (Demo)",
-      "link": "https://dev.to/isiikoivanmj/yii2-eltabs-dynamic-menu-contextual-state-tracker-4gig",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 15:16:12 +0000",
-      "summary": "Yii2 Eltab Menu – Demo Application Update Following the initial feedback on Eltab Menu, I've been working on a small demonstration application to make the component easier to explore and understand. T",
-      "score": 5,
-      "titleZh": "Yii2 Eltabs Dynamic Menu & Contextual State Tracker (Demo)"
-    },
-    {
-      "title": "I Built a Free Tool to Calculate Tokens Across 72 AI Models",
-      "link": "https://dev.to/julianneagu/i-built-a-free-tool-to-calculate-tokens-across-72-ai-models-15b9",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 15:15:58 +0000",
-      "summary": "TL;DR: API prices are listed per million tokens, but your budget is monthly. The free AI Token Calculator turns three simple answers (what you send, how long replies are, how many calls) into one mont",
-      "score": 5,
-      "titleZh": "我构建了一个免费工具来计算 72 个 AI 模型的代币"
-    },
-    {
-      "title": "Welcome to MASTER FREE CODES, an initiative of NOVELLA MATRIX.",
-      "link": "https://dev.to/mfc24_20/welcome-to-master-free-codes-an-initiative-of-novella-matrix-1lif",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 15:15:24 +0000",
-      "summary": "🚀 HELP US BUILD THE NEXT GENERATION OF DEVELOPERS! Welcome to MASTER FREE CODES, an initiative of NOVELLA MATRIX. We believe that quality programming education should be accessible to everyone, regar",
-      "score": 5,
-      "titleZh": "Welcome to MASTER FREE CODES, an initiative of NOVELLA MATRIX."
-    },
-    {
-      "title": "Node.js 26.15.1 Critical JSON.parse() RCE (CVE-2026-143945): Why try/catch Fails and How to Patch Fast",
-      "link": "https://dev.to/muhammad_rauf_94e46dca55a/nodejs-26151-critical-jsonparse-rce-cve-2026-143945-why-trycatch-fails-and-how-to-patch-2829",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 15:15:01 +0000",
-      "summary": "When a memory-corruption bug lands inside JSON.parse(), defensive application code becomes an illusion—because the engine is already compromised before your catch block finishes running. Every modern ",
-      "score": 5,
-      "titleZh": "Node.js 26.15.1 关键 JSON.parse() RCE (CVE-2026-143945)：为什么 try/catch 失败以及如何快速修补"
-    },
-    {
-      "title": "Why I Stopped Letting LLMs Write Stripe Chargeback Rebuttals (Zero-PII Architecture)",
-      "link": "https://dev.to/junsoo_kim/why-i-stopped-letting-llms-write-stripe-chargeback-rebuttals-zero-pii-architecture-177l",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 19 Dec 2026 15:13:18 +0000",
-      "summary": "If you've ever received a Stripe chargeback on a SaaS or digital product, you've probably felt tempted to dump the customer's charge JSON, email address, IP logs, and support thread into ChatGPT and a",
-      "score": 5,
-      "titleZh": "Why I Stopped Letting LLMs Write Stripe Chargeback Rebuttals (Zero-PII Architecture)"
-    },
-    {
-      "title": "Building PDF Tools That Run Entirely in the Browser",
-      "link": "https://dev.to/amir_ali/building-pdf-tools-that-run-entirely-in-the-browser-27m8",
+      "title": "Typewriter rules in a browser: building Hindi exam keyboards in plain JavaScript",
+      "link": "https://dev.to/nitinmathuria/typewriter-rules-in-a-browser-building-hindi-exam-keyboards-in-plain-javascript-7m0",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 19 Dec 2026 15:12:12 +0000",
-      "summary": "Most \"online PDF tools\" are really upload forms: your file goes to a server, a worker processes it, and you download the result. That architecture is simple, but it creates real costs — storage, bandw",
+      "date": "Sun, 20 Dec 2026 15:26:20 +0000",
+      "summary": "Indian government typing exams don't all use the same Hindi keyboard. SSC asks for Hindi in Mangal font, MP CPCT allows Remington GAIL or InScript, and some High Courts still ask for Kruti Dev 010. If",
       "score": 5,
-      "titleZh": "构建完全在浏览器中运行的 PDF 工具"
+      "titleZh": "Typewriter rules in a browser: building Hindi exam keyboards in plain JavaScript"
+    },
+    {
+      "title": "Building SupportMind AI: Making Customer Support Smarter with Conversation Memory",
+      "link": "https://dev.to/radheswari_radha/building-supportmind-ai-making-customer-support-smarter-with-conversation-memory-372g",
+      "source": "Dev.to Next.js",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 20 Dec 2026 15:25:29 +0000",
+      "summary": "Building SupportMind AI: Making Customer Support Smarter with Conversation Memory Introduction: The Problem with Traditional Customer Support Repeated Explanations Customers may need to repeat their p",
+      "score": 5,
+      "titleZh": "构建 SupportMind AI：利用对话记忆让客户支持变得更智能"
+    },
+    {
+      "title": "A free QR code API with no key, plus an MCP server so AI agents can make QR codes",
+      "link": "https://dev.to/papercutdesign/a-free-qr-code-api-with-no-key-plus-an-mcp-server-so-ai-agents-can-make-qr-codes-3bka",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 20 Dec 2026 15:22:35 +0000",
+      "summary": "I'm a graphic designer, and I kept running into the same problem with \"free\" QR code generators: a restaurant prints 500 menus, the generator's trial ends, and every printed code now opens a paywall. ",
+      "score": 5,
+      "titleZh": "A free QR code API with no key, plus an MCP server so AI agents can make QR codes"
+    },
+    {
+      "title": "From one custom HTML tag in a CMS to a dashboard without a build step",
+      "link": "https://dev.to/lencys/from-one-custom-html-tag-in-a-cms-to-a-dashboard-without-a-build-step-2gc0",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 20 Dec 2026 15:22:23 +0000",
+      "summary": "Years ago, I kept running into the same problem. I could open the HTML view of a WYSIWYG editor in my CMS, add a table or an image, save the page and see the result. Adding a new interactive component",
+      "score": 5,
+      "titleZh": "从 CMS 中的一个自定义 HTML 标签到无需构建步骤的仪表板"
+    },
+    {
+      "title": "Modern UI Design Templates: How to Structure and Customize Component Systems",
+      "link": "https://dev.to/promptedsite/modern-ui-design-templates-how-to-structure-and-customize-component-systems-57i",
+      "source": "Dev.to React",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 20 Dec 2026 15:19:35 +0000",
+      "summary": "Building front-end interfaces from scratch for every new project quickly leads to duplicated effort, inconsistent layout spacing, and maintenance bottlenecks. UI design templates serve as foundational",
+      "score": 5,
+      "titleZh": "Modern UI Design Templates: How to Structure and Customize Component Systems"
+    },
+    {
+      "title": "Everyone is talking about building AI agents.",
+      "link": "https://dev.to/jhparmar/everyone-is-talking-about-building-ai-agents-10m7",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 20 Dec 2026 15:17:56 +0000",
+      "summary": "Everyone is talking about building AI agents. But before choosing another framework, it helps to understand the engineering decisions behind them. Here are 13 resources to help you learn how AI agents",
+      "score": 5,
+      "titleZh": "每个人都在谈论构建人工智能代理。"
     }
   ]
 }
