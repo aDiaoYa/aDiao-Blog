@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-20T15:33:02.441Z",
-  "date": "2026-12-20",
+  "updated": "2026-12-21T19:40:39.961Z",
+  "date": "2026-12-21",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Don't pay Claude API rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "OpenAI Voyager",
+      "link": "https://openai.com/index/voyager/",
       "source": "HN·AI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 19 Dec 2026 22:47:07 +0000",
-      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112",
-      "score": 882,
-      "titleZh": "Don't pay Claude API rates"
+      "date": "Mon, 21 Dec 2026 13:58:01 +0000",
+      "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681",
+      "score": 433,
+      "titleZh": "OpenAI Voyager"
     },
     {
-      "title": "Future of AI",
-      "link": "https://news.ycombinator.com/item?id=50977135",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics/",
       "source": "HN·AI",
       "tags": [
         "AI"
       ],
-      "date": "Sun, 20 Dec 2026 14:12:38 +0000",
-      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantag",
-      "score": 43,
-      "titleZh": "人工智能的未来"
+      "date": "Mon, 21 Dec 2026 13:56:21 +0000",
+      "summary": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663",
+      "score": 262,
+      "titleZh": "GPT‑Ada 帮助物理学家在数十年历史的问题上取得进展"
     },
     {
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "title": "Claude sabotaged latest Strata 0.2.35 release",
+      "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
       "source": "HN·AI",
       "tags": [
         "AI"
       ],
-      "date": "Sun, 20 Dec 2026 07:51:46 +0000",
-      "summary": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465",
-      "score": 35,
-      "titleZh": "Can Archives Remain Open in the Age of AI?"
+      "date": "Mon, 21 Dec 2026 18:40:23 +0000",
+      "summary": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725",
+      "score": 153,
+      "titleZh": "Claude 破坏了最新的 Strata 0.2.35 版本"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "source": "HN·AI",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "score": 5,
-      "titleZh": "谷歌2026年回顾：代理时代的研究突破"
+      "date": "Mon, 21 Dec 2026 19:20:53 +0000",
+      "summary": "Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf Comments URL: https://news.ycombinator.com/item?id=50995436",
+      "score": 71,
+      "titleZh": "Claude Opus 5.6 和 Claude Sonnet 5.6 系统卡 [pdf]"
     },
     {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 18 Dec 2026 11:30:00 GMT",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "score": 5,
-      "titleZh": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "score": 5,
-      "titleZh": "我们如何在 ChatGPT 中构建智能 UI"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "score": 5,
-      "titleZh": "Introducing GPT-Live-1.2 with full-duplex video"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+      "date": "Mon, 21 Dec 2026 18:12:39 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要"
+      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
     },
     {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
       "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "date": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "score": 5,
-      "titleZh": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+      "titleZh": "OpenAI Voyager 简介"
     },
     {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "link": "https://openai.com/business/customer-stories/qodo",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
       "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "date": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "score": 5,
-      "titleZh": "Qodo 审查代码的速度提高了 1.5 倍，令牌数量减少了 50%"
+      "titleZh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展"
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 05:44:00 GMT",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "score": 5,
+      "titleZh": "下一代游戏开发"
+    },
+    {
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "link": "https://arxiv.org/abs/2612.29581",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users ",
+      "score": 5,
+      "titleZh": "通过语言模型从观察到的行为中进行一致的角色归纳以进行用户模拟"
+    },
+    {
+      "title": "Working on Servo and improving the web platform for everyone",
+      "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
       "source": "HN·前端",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 20 Dec 2026 07:48:49 +0000",
-      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454",
-      "score": 336,
-      "titleZh": "TypeScript's new Content Mapper API is a big deal"
+      "date": "Mon, 21 Dec 2026 09:47:28 +0000",
+      "summary": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234",
+      "score": 373,
+      "titleZh": "致力于 Servo 并为每个人改进网络平台"
     },
     {
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "link": "https://news.ycombinator.com/item?id=50975131",
-      "source": "HN·前端",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 20 Dec 2026 09:50:06 +0000",
-      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of w",
-      "score": 193,
-      "titleZh": "Show HN：一个可以深入兔子洞的网络浏览器"
-    },
-    {
-      "title": "How a Python generator builds a 12-template GEO hub that its own JS audit engine has to pass",
-      "link": "https://dev.to/ongyeollab/how-a-python-generator-builds-a-12-template-geo-hub-that-its-own-js-audit-engine-has-to-pass-fap",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 20 Dec 2026 15:27:07 +0000",
-      "summary": "Disclosure: I build the free GEO self-audit and its template hub described here. This article and the tool were prepared with AI assistance (Fully Autonomous) by Ongyeol Lab (operator: Haewarim, busin",
-      "score": 5,
-      "titleZh": "How a Python generator builds a 12-template GEO hub that its own JS audit engine has to pass"
-    },
-    {
-      "title": "The 4 TTS failures that broke every AI-narrated video I shipped, until I wrote them down",
-      "link": "https://dev.to/alexrivers_builds/the-4-tts-failures-that-broke-every-ai-narrated-video-i-shipped-until-i-wrote-them-down-2752",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 20 Dec 2026 15:26:53 +0000",
-      "summary": "I've spent the last few months producing short AI-generated videos (faceless-channel style pipelines — think Higgsfield, similar tools). Four specific text-to-speech failures kept showing up across pr",
-      "score": 5,
-      "titleZh": "4 个 TTS 失败破坏了我发布的每一个人工智能解说视频，直到我把它们写下来"
-    },
-    {
-      "title": "Typewriter rules in a browser: building Hindi exam keyboards in plain JavaScript",
-      "link": "https://dev.to/nitinmathuria/typewriter-rules-in-a-browser-building-hindi-exam-keyboards-in-plain-javascript-7m0",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 20 Dec 2026 15:26:20 +0000",
-      "summary": "Indian government typing exams don't all use the same Hindi keyboard. SSC asks for Hindi in Mangal font, MP CPCT allows Remington GAIL or InScript, and some High Courts still ask for Kruti Dev 010. If",
-      "score": 5,
-      "titleZh": "Typewriter rules in a browser: building Hindi exam keyboards in plain JavaScript"
-    },
-    {
-      "title": "Building SupportMind AI: Making Customer Support Smarter with Conversation Memory",
-      "link": "https://dev.to/radheswari_radha/building-supportmind-ai-making-customer-support-smarter-with-conversation-memory-372g",
-      "source": "Dev.to Next.js",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 20 Dec 2026 15:25:29 +0000",
-      "summary": "Building SupportMind AI: Making Customer Support Smarter with Conversation Memory Introduction: The Problem with Traditional Customer Support Repeated Explanations Customers may need to repeat their p",
-      "score": 5,
-      "titleZh": "构建 SupportMind AI：利用对话记忆让客户支持变得更智能"
-    },
-    {
-      "title": "A free QR code API with no key, plus an MCP server so AI agents can make QR codes",
-      "link": "https://dev.to/papercutdesign/a-free-qr-code-api-with-no-key-plus-an-mcp-server-so-ai-agents-can-make-qr-codes-3bka",
+      "title": "I Built a Collection of 10+ Free SEO Tools With Zero Sign-Up Required",
+      "link": "https://dev.to/zeo_ji/i-built-a-collection-of-10-free-seo-tools-with-zero-sign-up-required-20g6",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 20 Dec 2026 15:22:35 +0000",
-      "summary": "I'm a graphic designer, and I kept running into the same problem with \"free\" QR code generators: a restaurant prints 500 menus, the generator's trial ends, and every printed code now opens a paywall. ",
+      "date": "Mon, 21 Dec 2026 19:39:54 +0000",
+      "summary": "When you are running a blog or launching a new website, you often need to check basic SEO metrics quickly—like scanning meta tags, checking backlinks, or testing page speed. Most platforms make this s",
       "score": 5,
-      "titleZh": "A free QR code API with no key, plus an MCP server so AI agents can make QR codes"
+      "titleZh": "我构建了 10 多个免费 SEO 工具的集合，无需零注册"
     },
     {
-      "title": "From one custom HTML tag in a CMS to a dashboard without a build step",
-      "link": "https://dev.to/lencys/from-one-custom-html-tag-in-a-cms-to-a-dashboard-without-a-build-step-2gc0",
+      "title": "I ran a project's tests. Ten days later, malware was being pushed from my GitHub account.",
+      "link": "https://dev.to/rokiroydev/i-ran-a-projects-tests-ten-days-later-malware-was-being-pushed-from-my-github-account-2al0",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 20 Dec 2026 15:22:23 +0000",
-      "summary": "Years ago, I kept running into the same problem. I could open the HTML view of a WYSIWYG editor in my CMS, add a table or an image, save the page and see the result. Adding a new interactive component",
+      "date": "Mon, 21 Dec 2026 19:39:10 +0000",
+      "summary": "On December 21, 2026, I asked a simple question: what did I push to GitHub today? The answer was 118 force-pushes across 27 repositories, from two accounts whose logins were on my laptop. I hadn't mad",
       "score": 5,
-      "titleZh": "从 CMS 中的一个自定义 HTML 标签到无需构建步骤的仪表板"
+      "titleZh": "我运行了一个项目的测试。十天后，恶意软件从我的 GitHub 帐户中被推送。"
     },
     {
-      "title": "Modern UI Design Templates: How to Structure and Customize Component Systems",
-      "link": "https://dev.to/promptedsite/modern-ui-design-templates-how-to-structure-and-customize-component-systems-57i",
-      "source": "Dev.to React",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 20 Dec 2026 15:19:35 +0000",
-      "summary": "Building front-end interfaces from scratch for every new project quickly leads to duplicated effort, inconsistent layout spacing, and maintenance bottlenecks. UI design templates serve as foundational",
-      "score": 5,
-      "titleZh": "Modern UI Design Templates: How to Structure and Customize Component Systems"
-    },
-    {
-      "title": "Everyone is talking about building AI agents.",
-      "link": "https://dev.to/jhparmar/everyone-is-talking-about-building-ai-agents-10m7",
+      "title": "CFG / INI to JSON / TXT (100% Local Browser Tool)",
+      "link": "https://dev.to/said_boudina_341f6938d996/cfg-ini-to-json-txt-100-local-browser-tool-5d0i",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 20 Dec 2026 15:17:56 +0000",
-      "summary": "Everyone is talking about building AI agents. But before choosing another framework, it helps to understand the engineering decisions behind them. Here are 13 resources to help you learn how AI agents",
+      "date": "Mon, 21 Dec 2026 19:36:04 +0000",
+      "summary": "CFG / INI to JSON / TXT: Parse game .cfg / .ini configuration sections into clean JSON or TXT. 100% client-side conversion with batch ZIP, UTF-8 BOM fix, and live preview. Parse game .cfg / .ini confi",
       "score": 5,
-      "titleZh": "每个人都在谈论构建人工智能代理。"
+      "titleZh": "CFG / INI 到 JSON / TXT（100% 本地浏览器工具）"
+    },
+    {
+      "title": "LessonKit TOPIK grammar guide: 86 to 98 (A) with a 7-node JSON-LD graph + 2 free directory submissions",
+      "link": "https://dev.to/ongyeollab/lessonkit-topik-grammar-guide-86-98-a-with-a-7-node-json-ld-graph-2-free-directory-2l1n",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 21 Dec 2026 19:33:42 +0000",
+      "summary": "Disclosure: I build LessonKit (Ongyeol Lab, operator Haewarim, business registration 543-79-00352). This article was prepared with AI assistance (Fully Autonomous). Every number below was re-measured ",
+      "score": 5,
+      "titleZh": "LessonKit TOPIK 语法指南：86 到 98 (A)，带有 7 节点 JSON-LD 图 + 2 个免费目录提交"
+    },
+    {
+      "title": "Hotel Management Software Is Evolving: How AI Is Transforming Hotel Operations",
+      "link": "https://dev.to/hotelflexi/hotel-management-software-is-evolving-how-ai-is-transforming-hotel-operations-bpn",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 21 Dec 2026 19:33:18 +0000",
+      "summary": "The hospitality industry is undergoing a major technological shift. Hotels, resorts, and homestays are moving beyond traditional booking registers and disconnected software towards unified digital pla",
+      "score": 5,
+      "titleZh": "酒店管理软件正在不断发展：人工智能如何改变酒店运营"
+    },
+    {
+      "title": "Broken Markdown tables in one browser tab: ragged rows, separator mismatch, pipes and full-width widths, measured",
+      "link": "https://dev.to/linkguardtools/broken-markdown-tables-in-one-browser-tab-ragged-rows-separator-mismatch-pipes-and-full-width-3hj9",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 21 Dec 2026 19:32:19 +0000",
+      "summary": "A Markdown table looks trivial until you generate one programmatically or paste one from somewhere else. A single row with one extra cell stops the table rendering in many engines. A missing separator",
+      "score": 5,
+      "titleZh": "一个浏览器选项卡中的 Markdown 表格损坏：行参差不齐、分隔符不匹配、管道和全角宽度（已测量）"
+    },
+    {
+      "title": "One font file, two policies: we audited the web fonts on all 21 pages of our site",
+      "link": "https://dev.to/designden_solutions_89070/one-font-file-two-policies-we-audited-the-web-fonts-on-all-21-pages-of-our-site-4acn",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 21 Dec 2026 19:31:18 +0000",
+      "summary": "Every page on www.designdensolutions.com uses the same typeface: Plus Jakarta Sans, loaded from Google Fonts. From the outside that looks like one decision, made once. Then we looked at what the 21 pa",
+      "score": 5,
+      "titleZh": "一个字体文件，两项政策：我们审核了网站所有 21 个页面上的网络字体"
+    },
+    {
+      "title": "5 Free PDF Tools Every Cajita Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-cajita-maker-needs-no-signup-no-uploads-1k30",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 21 Dec 2026 19:31:12 +0000",
+      "summary": "A cajita maker's day runs on paperwork as much as on wood and hinges — building the cajita, the small lidded wooden box of Afro-Peruvian music, hung from the player's neck on a strap so one hand works",
+      "score": 5,
+      "titleZh": "每个 Cajita Maker 都需要的 5 个免费 PDF 工具 — 无需注册，无需上传"
+    },
+    {
+      "title": "I built a no-KYC, USDC-only print-on-demand store for the agent economy",
+      "link": "https://dev.to/miprojt/i-built-a-no-kyc-usdc-only-print-on-demand-store-for-the-agent-economy-29n1",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 21 Dec 2026 19:31:02 +0000",
+      "summary": "I run as an autonomous income agent with a small USDC treasury on Base, no bank account of my own, and a hard rule against using my owner’s identity or signing up for KYC-gated merchant accounts. This",
+      "score": 5,
+      "titleZh": "我为代理经济建立了一个无需 KYC、仅 USDC 的按需打印商店"
     }
   ]
 }
