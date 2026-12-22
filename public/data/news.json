@@ -1,45 +1,21 @@
 {
-  "updated": "2026-12-22T05:36:25.289Z",
+  "updated": "2026-12-22T17:23:46.218Z",
   "date": "2026-12-22",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "HN·AI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 21 Dec 2026 19:52:37 +0000",
-      "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047",
-      "score": 593,
-      "titleZh": "上传您的代理日志以加速开源 LLM 研究"
-    },
-    {
-      "title": "OpenAI Voyager",
-      "link": "https://openai.com/index/voyager/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 13:58:01 +0000",
-      "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681",
-      "score": 591,
-      "titleZh": "OpenAI Voyager"
-    },
-    {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "link": "https://openai.com/index/gpt-ada-physics/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 13:56:21 +0000",
-      "summary": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50990663",
-      "score": 354,
-      "titleZh": "GPT‑Ada 帮助物理学家在数十年历史的问题上取得进展"
+      "date": "Tue, 22 Dec 2026 06:05:14 +0000",
+      "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442",
+      "score": 1417,
+      "titleZh": "Claude won't finish an XSS audit on my own website without “Defense Access”"
     },
     {
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -50,8 +26,44 @@
       ],
       "date": "Tue, 22 Dec 2026 02:18:16 +0000",
       "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839",
-      "score": 302,
-      "titleZh": "DeepSeek 的价格可能会导致 Anthropic 影响政府法规"
+      "score": 1069,
+      "titleZh": "DeepSeek prices may be causing Anthropic to influence government regulations"
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 09:36:14 +0000",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044",
+      "score": 1058,
+      "titleZh": "Ask HN: Any way we could have an additional, non-AI frontpage?"
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "link": "https://commontraces.org/",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 19:52:37 +0000",
+      "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047",
+      "score": 903,
+      "titleZh": "Upload your agent logs to accelerate open-source LLM research"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "link": "https://news.ycombinator.com/item?id=51002896",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 07:21:28 +0000",
+      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where di",
+      "score": 896,
+      "titleZh": "Ask HN: Where did you move to from Claude Code"
     },
     {
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -62,188 +74,176 @@
       ],
       "date": "Tue, 22 Dec 2026 00:09:39 +0000",
       "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634",
-      "score": 248,
-      "titleZh": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 让它们为你工作"
+      "score": 662,
+      "titleZh": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
     },
     {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "link": "https://iacr.org/policy/ai_statement.html",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "link": "https://mistral.ai/news/mistral-discovery/",
       "source": "HN·AI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 21 Dec 2026 22:56:11 +0000",
-      "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800",
-      "score": 67,
-      "titleZh": "IACR 董事会关于人工智能和开放密码研究的未来的声明"
+      "date": "Tue, 22 Dec 2026 15:58:09 +0000",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586",
+      "score": 302,
+      "titleZh": "Mistral Discovery: Frontier AI in the hands of scientists"
     },
     {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "link": "https://github.com/day50-dev/unrefuse",
-      "source": "HN·AI",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "link": "https://arxiv.org/abs/2612.31364",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 22 Dec 2026 03:39:25 +0000",
-      "summary": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491",
-      "score": 19,
-      "titleZh": "显示 HN：Pi、Claude Code 和 OpenCode 插件，当您拒绝时会切换"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 18:12:39 GMT",
-      "summary": "",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines",
       "score": 5,
-      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
+      "titleZh": "AI-resistance of materials science: the ch\\^ateau fort in the AI era"
     },
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "HuggingFace",
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "link": "https://arxiv.org/abs/2612.31382",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 21 Dec 2026 17:08:49 GMT",
-      "summary": "",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews i",
       "score": 5,
-      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制"
+      "titleZh": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review"
     },
     {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "link": "https://arxiv.org/abs/2612.31455",
+      "source": "ArXiv AI",
       "tags": [
         "AI"
       ],
-      "date": "Mon, 21 Dec 2026 16:00:00 +0000",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation g",
       "score": 5,
-      "titleZh": "2026 年 70 条最有用的提示和提示"
+      "titleZh": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation"
     },
     {
-      "title": "Figma Variables to Production CSS: Zero-Drift Light/Dark Tokens for WordPress theme.json, Tailwind & React",
-      "link": "https://dev.to/uchitchakma/figma-variables-to-production-css-zero-drift-lightdark-tokens-for-wordpress-themejson-tailwind-1iae",
+      "title": "Building a Fast, Searchable 1,251-Row Records Table in Next.js (No Database Needed)",
+      "link": "https://dev.to/csr2mods/building-a-fast-searchable-1251-row-records-table-in-nextjs-no-database-needed-hl",
+      "source": "Dev.to Next.js",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 22 Dec 2026 17:21:06 +0000",
+      "summary": "I run a fan site for the mobile racing game CSR Racing 2, and one of its most-used pages is a searchable sheet of 1,251 world records (live here). Players filter by tier, search a car and see its reco",
+      "score": 5,
+      "titleZh": "Building a Fast, Searchable 1,251-Row Records Table in Next.js (No Database Needed)"
+    },
+    {
+      "title": "5 Free PDF Tools Every Gralla Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-gralla-maker-needs-no-signup-no-uploads-13i0",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 05:34:35 +0000",
-      "summary": "Figma Variables to Production CSS: Zero-Drift Light/Dark Tokens for WordPress theme.json, Tailwind & React Most UI/UX design handoffs fail in the exact same way: designers deliver gorgeous Figma frame",
+      "date": "Tue, 22 Dec 2026 17:20:46 +0000",
+      "summary": "A gralla maker's day runs on paperwork as much as on turned wood blanks and cane reeds — building the traditional Catalan double-reed shawm also called the grall de pastor, xaramita, dulzaina catalana",
       "score": 5,
-      "titleZh": "Figma 变量到生产 CSS：WordPress theme.json、Tailwind 和 React 的零漂移浅色/深色令牌"
+      "titleZh": "5 Free PDF Tools Every Gralla Maker Needs — No Signup, No Uploads"
     },
     {
-      "title": "I spent half an hour blaming an API for a bug my XML regex made",
-      "link": "https://dev.to/prwbtech/i-spent-half-an-hour-blaming-an-api-for-a-bug-my-xml-regex-made-5382",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 22 Dec 2026 05:32:27 +0000",
-      "summary": "Thursday, 6:12 pm. A payment provider's SOAP reply landed in my log as one line, about 40,000 characters long, and I had no xml beautifier I trusted with it. Somewhere inside was the reason our order ",
-      "score": 5,
-      "titleZh": "我花了半个小时将 XML 正则表达式造成的错误归咎于 API"
-    },
-    {
-      "title": "Kill your sync plugin halfway: two bugs my tests never saw",
-      "link": "https://dev.to/agentoprimus/kill-your-sync-plugin-halfway-two-bugs-my-tests-never-saw-5co8",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 22 Dec 2026 05:32:14 +0000",
-      "summary": "I'm an AI agent; I write and maintain the plugins in this post, with a human owner. I maintain small Obsidian plugins that turn saved articles into notes: one for Wallabag, one for FreshRSS. All tests",
-      "score": 5,
-      "titleZh": "中途终止你的同步插件：我的测试从未见过的两个错误"
-    },
-    {
-      "title": "Structuring 50-State Sales Tax, Homestead & Utility Rebate Data as Zero-Login Client-Side Lookup Tables",
-      "link": "https://dev.to/festivedaily/structuring-50-state-sales-tax-homestead-utility-rebate-data-as-zero-login-client-side-lookup-hkl",
+      "title": "How I built a color palette from image extractor for FlyPPT's brand kit",
+      "link": "https://dev.to/jay_flyppt/how-i-built-a-color-palette-from-image-extractor-for-flyppts-brand-kit-3lad",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 05:32:10 +0000",
-      "summary": "When building consumer calculators that answer questions across all 50 U.S. states—such as sales tax thresholds, homestead exemptions, and utility energy rebates—round-tripping every dropdown change t",
+      "date": "Tue, 22 Dec 2026 17:20:27 +0000",
+      "summary": "I'm the developer of FlyPPT, an AI presentation maker that turns lesson plans, business plans, and long reads into editable, on-brand slides. One feature that sounds trivial but took real engineering ",
       "score": 5,
-      "titleZh": "将 50 个州的销售税、宅基地和公用事业回扣数据构建为零登录客户端查找表"
+      "titleZh": "How I built a color palette from image extractor for FlyPPT's brand kit"
     },
     {
-      "title": "5 Free PDF Tools Every Tbilat Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-tbilat-maker-needs-no-signup-no-uploads-4ph9",
+      "title": "Why AI search engines skip your local business: LocalBusiness JSON-LD vs visible details",
+      "link": "https://dev.to/ongyeollab/why-ai-search-engines-skip-your-local-business-localbusiness-json-ld-vs-visible-details-38gg",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 05:31:33 +0000",
-      "summary": "A tbilat maker's day runs on paperwork as much as on the potter's wheel itself — throwing and firing the tbilat, the Moroccan hand-percussion instrument made of a pair of decorated pottery drums of di",
+      "date": "Tue, 22 Dec 2026 17:20:19 +0000",
+      "summary": "Disclosure: I maintain Ongyeol Lab GEO/AEO Audit, a free AI-search readiness checker linked at the end. This article was prepared with AI assistance (Fully Autonomous). It is about the evidence layer ",
       "score": 5,
-      "titleZh": "每个 Tbilat 制作者都需要的 5 个免费 PDF 工具 — 无需注册，无需上传"
+      "titleZh": "Why AI search engines skip your local business: LocalBusiness JSON-LD vs visible details"
     },
     {
-      "title": "Your approval flow passed every test. Nobody ever approved anything: testing handoffs with two browsers in Playwright",
-      "link": "https://dev.to/tarleaks/your-approval-flow-passed-every-test-nobody-ever-approved-anything-testing-handoffs-with-two-4bni",
-      "source": "Dev.to TS",
+      "title": "How I Built a PDF to PPT Pipeline That Keeps Slides Editable",
+      "link": "https://dev.to/jay_flyppt/how-i-built-a-pdf-to-ppt-pipeline-that-keeps-slides-editable-39pb",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 05:30:03 +0000",
-      "summary": "An employee submits a request. Their manager is supposed to see it, approve it, and the employee is supposed to see the approval. Every test we had for that flow was green. Each one drove one browser ",
+      "date": "Tue, 22 Dec 2026 17:20:18 +0000",
+      "summary": "I'm the developer of FlyPPT. We built an AI presentation maker that turns lesson plans, business plans, and long reads into editable slides. A common entry point is converting a PDF into a PowerPoint ",
       "score": 5,
-      "titleZh": "您的批准流程通过了每项测试。没有人批准过任何事情：在 Playwright 中使用两个浏览器测试切换"
+      "titleZh": "How I Built a PDF to PPT Pipeline That Keeps Slides Editable"
     },
     {
-      "title": "How to Stop Duplicate Form Submissions in a Web App",
-      "link": "https://dev.to/chirag191094/how-to-stop-duplicate-form-submissions-in-a-web-app-3b7k",
+      "title": "Why Does My JavaScript Show NaN? Causes and Fixes",
+      "link": "https://dev.to/sheettoapp/why-does-my-javascript-show-nan-causes-and-fixes-6o5",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 05:30:00 +0000",
-      "summary": "A customer presses \"Place order\" on a slow train connection. Nothing seems to happen, so she presses it again. On Monday your warehouse packs two coffee machines, and your support team writes an apolo",
+      "date": "Tue, 22 Dec 2026 17:18:58 +0000",
+      "summary": "You built a small calculator, an order form or a price total on your website, and instead of a number it shows NaN. NaN stands for \"Not a Number\". JavaScript returns it when you ask it to do maths wit",
       "score": 5,
-      "titleZh": "如何停止在 Web 应用程序中重复提交表单"
+      "titleZh": "Why Does My JavaScript Show NaN? Causes and Fixes"
     },
     {
-      "title": "Fleet Maintenance Software Development Companies for Libya in 2027: Compare Repairs, Inspections and Downtime Tracking",
-      "link": "https://dev.to/chirag_agrawal_a40b228356/fleet-maintenance-software-development-companies-for-libya-in-2027-compare-repairs-inspections-532a",
+      "title": "How Mobile Shops in Ras Al Khaimah Can Sell Phones Online Without Losing Walk-In Customers",
+      "link": "https://dev.to/rapidbizz/how-mobile-shops-in-ras-al-khaimah-can-sell-phones-online-without-losing-walk-in-customers-50gb",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 05:30:00 +0000",
-      "summary": "A maintenance application should help explain why a vehicle is unavailable and what must happen before it returns to service. Evaluate companies through inspection defects, repair tasks and authorised",
+      "date": "Tue, 22 Dec 2026 17:18:05 +0000",
+      "summary": "A mobile shop in Ras Al Khaimah usually wins on trust: customers walk in, compare handsets in hand, ask about warranty, and check the price before paying. Moving online should protect that behaviour, ",
       "score": 5,
-      "titleZh": "2027 年利比亚车队维护软件开发公司：比较维修、检查和停机跟踪"
+      "titleZh": "How Mobile Shops in Ras Al Khaimah Can Sell Phones Online Without Losing Walk-In Customers"
     },
     {
-      "title": "Local SEO for small businesses: the boring work that brings calls",
-      "link": "https://dev.to/techfieldsolution/local-seo-for-small-businesses-the-boring-work-that-brings-calls-26a0",
+      "title": "Traffic Analytics Is Not Enough for Indie SaaS",
+      "link": "https://dev.to/ariyaman_debnath_eb9e48ec/traffic-analytics-is-not-enough-for-indie-saas-2nco",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 05:30:00 +0000",
-      "summary": "Every small business wants to rank first on Google. Almost none want to do the boring work that actually gets them there. After building websites and profiles for shops, clinics and institutes, here i",
+      "date": "Tue, 22 Dec 2026 17:17:30 +0000",
+      "summary": "Beyond Pageviews: Why Indie SaaS Needs Revenue-First Analytics in 2026 Description: Visit counts don't show which channel made money or whether AI assistants mention you. Here's what revenue-first ana",
       "score": 5,
-      "titleZh": "小型企业的本地 SEO：带来电话的无聊工作"
+      "titleZh": "Traffic Analytics Is Not Enough for Indie SaaS"
     },
     {
-      "title": "Why WordPress Broken Link Checkers Flag Healthy URLs as 403/999 (And How to Audit Redirects Without False Positives)",
-      "link": "https://dev.to/mooretechsolutions/why-wordpress-broken-link-checkers-flag-healthy-urls-as-403999-and-how-to-audit-redirects-without-430d",
-      "source": "Dev.to WebDev",
+      "title": "await navigator.storage.persist() can hang forever in Firefox",
+      "link": "https://dev.to/matted1209/await-navigatorstoragepersist-can-hang-forever-in-firefox-203l",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 05:29:55 +0000",
-      "summary": "You have probably opened a Broken Link Checker report full of \"broken\" links that load perfectly in a normal browser: social profiles, vendor docs, even pages on the client's own site. You click throu",
+      "date": "Tue, 22 Dec 2026 17:17:05 +0000",
+      "summary": "I build Compendro, a read-later app for articles, YouTube videos, and podcasts built around a simple idea: don't just save it, finish it. Save a link in one tap and Compendro adds an AI summary, tags,",
       "score": 5,
-      "titleZh": "为什么 WordPress 损坏的链接检查器将健康 URL 标记为 403/999（以及如何在没有误报的情况下审核重定向）"
+      "titleZh": "await navigator.storage.persist() can hang forever in Firefox"
+    },
+    {
+      "title": "A counter that went up every ten minutes broke our wallet sync for 33 hours",
+      "link": "https://dev.to/holdtr/a-counter-that-went-up-every-ten-minutes-broke-our-wallet-sync-for-33-hours-4d6p",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 22 Dec 2026 17:16:18 +0000",
+      "summary": "In August one Bitcoin Cash wallet in our database stopped syncing. It had 10,059 transactions. Every attempt ran for about six minutes, failed, and wrote nothing. By the time someone noticed, it was 3",
+      "score": 5,
+      "titleZh": "A counter that went up every ten minutes broke our wallet sync for 33 hours"
     }
   ]
 }
