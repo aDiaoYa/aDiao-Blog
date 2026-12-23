@@ -1,93 +1,33 @@
 {
-  "updated": "2026-12-22T17:23:46.218Z",
-  "date": "2026-12-22",
+  "updated": "2026-12-23T04:49:50.525Z",
+  "date": "2026-12-23",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "HN·AI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 22 Dec 2026 06:05:14 +0000",
-      "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442",
-      "score": 1417,
-      "titleZh": "Claude won't finish an XSS audit on my own website without “Defense Access”"
+      "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "score": 5,
+      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
     },
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "HN·AI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 22 Dec 2026 02:18:16 +0000",
-      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839",
-      "score": 1069,
-      "titleZh": "DeepSeek prices may be causing Anthropic to influence government regulations"
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 09:36:14 +0000",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044",
-      "score": 1058,
-      "titleZh": "Ask HN: Any way we could have an additional, non-AI frontpage?"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 19:52:37 +0000",
-      "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047",
-      "score": 903,
-      "titleZh": "Upload your agent logs to accelerate open-source LLM research"
-    },
-    {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "link": "https://news.ycombinator.com/item?id=51002896",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 07:21:28 +0000",
-      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where di",
-      "score": 896,
-      "titleZh": "Ask HN: Where did you move to from Claude Code"
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:09:39 +0000",
-      "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634",
-      "score": 662,
-      "titleZh": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "link": "https://mistral.ai/news/mistral-discovery/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 15:58:09 +0000",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586",
-      "score": 302,
-      "titleZh": "Mistral Discovery: Frontier AI in the hands of scientists"
+      "date": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "score": 5,
+      "titleZh": "An update on OpenAI’s approach to safety cases"
     },
     {
       "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
@@ -126,124 +66,184 @@
       "titleZh": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation"
     },
     {
-      "title": "Building a Fast, Searchable 1,251-Row Records Table in Next.js (No Database Needed)",
-      "link": "https://dev.to/csr2mods/building-a-fast-searchable-1251-row-records-table-in-nextjs-no-database-needed-hl",
-      "source": "Dev.to Next.js",
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "link": "https://arxiv.org/abs/2612.31466",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely r",
+      "score": 5,
+      "titleZh": "AI Harms: Taxonomy, Dataset and Real-World Map"
+    },
+    {
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "link": "https://arxiv.org/abs/2612.31511",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on a",
+      "score": 5,
+      "titleZh": "Directed open-endedness: a framework for inhabitable stories"
+    },
+    {
+      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+      "link": "https://arxiv.org/abs/2612.31537",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinic",
+      "score": 5,
+      "titleZh": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures"
+    },
+    {
+      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+      "link": "https://arxiv.org/abs/2612.31555",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Ex",
+      "score": 5,
+      "titleZh": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures"
+    },
+    {
+      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+      "link": "https://arxiv.org/abs/2612.31562",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as fram",
+      "score": 5,
+      "titleZh": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios"
+    },
+    {
+      "title": "New York governor vetoes threat to the open web",
+      "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "source": "HN·前端",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 17:21:06 +0000",
-      "summary": "I run a fan site for the mobile racing game CSR Racing 2, and one of its most-used pages is a searchable sheet of 1,251 world records (live here). Players filter by tier, search a car and see its reco",
-      "score": 5,
-      "titleZh": "Building a Fast, Searchable 1,251-Row Records Table in Next.js (No Database Needed)"
+      "date": "Mon, 21 Dec 2026 22:11:36 +0000",
+      "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293",
+      "score": 370,
+      "titleZh": "New York governor vetoes threat to the open web"
     },
     {
-      "title": "5 Free PDF Tools Every Gralla Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-gralla-maker-needs-no-signup-no-uploads-13i0",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 22 Dec 2026 17:20:46 +0000",
-      "summary": "A gralla maker's day runs on paperwork as much as on turned wood blanks and cane reeds — building the traditional Catalan double-reed shawm also called the grall de pastor, xaramita, dulzaina catalana",
-      "score": 5,
-      "titleZh": "5 Free PDF Tools Every Gralla Maker Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "How I built a color palette from image extractor for FlyPPT's brand kit",
-      "link": "https://dev.to/jay_flyppt/how-i-built-a-color-palette-from-image-extractor-for-flyppts-brand-kit-3lad",
+      "title": "Browser-Side Audio Joining with Linear Crossfades and Mid-Fade Seek in WebAudio",
+      "link": "https://dev.to/yice_kit/browser-side-audio-joining-with-linear-crossfades-and-mid-fade-seek-in-webaudio-1fdi",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 17:20:27 +0000",
-      "summary": "I'm the developer of FlyPPT, an AI presentation maker that turns lesson plans, business plans, and long reads into editable, on-brand slides. One feature that sounds trivial but took real engineering ",
+      "date": "Wed, 23 Dec 2026 04:40:16 +0000",
+      "summary": "Joining two user-selected audio tracks directly in the browser avoids server uploads, but two subtle bugs show up quickly once you add preview playback and crossfades: Mid-fade seeking breaks naive ra",
       "score": 5,
-      "titleZh": "How I built a color palette from image extractor for FlyPPT's brand kit"
+      "titleZh": "Browser-Side Audio Joining with Linear Crossfades and Mid-Fade Seek in WebAudio"
     },
     {
-      "title": "Why AI search engines skip your local business: LocalBusiness JSON-LD vs visible details",
-      "link": "https://dev.to/ongyeollab/why-ai-search-engines-skip-your-local-business-localbusiness-json-ld-vs-visible-details-38gg",
+      "title": "How to write a PRD for multi-language (i18n) support: locales, fallbacks, and RTL your AI agent won't guess",
+      "link": "https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-multi-language-i18n-support-locales-fallbacks-and-rtl-your-ai-agent-47n3",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 17:20:19 +0000",
-      "summary": "Disclosure: I maintain Ongyeol Lab GEO/AEO Audit, a free AI-search readiness checker linked at the end. This article was prepared with AI assistance (Fully Autonomous). It is about the evidence layer ",
+      "date": "Wed, 23 Dec 2026 04:39:17 +0000",
+      "summary": "\"Add Bengali and Arabic support\" sounds like one feature. Then your AI coding agent hardcodes strings in components, formats dates with toLocaleDateString() and no locale argument, and builds a layout",
       "score": 5,
-      "titleZh": "Why AI search engines skip your local business: LocalBusiness JSON-LD vs visible details"
+      "titleZh": "How to write a PRD for multi-language (i18n) support: locales, fallbacks, and RTL your AI agent won't guess"
     },
     {
-      "title": "How I Built a PDF to PPT Pipeline That Keeps Slides Editable",
-      "link": "https://dev.to/jay_flyppt/how-i-built-a-pdf-to-ppt-pipeline-that-keeps-slides-editable-39pb",
+      "title": "Ecommerce SEO in 2027: How to Grow Online Sales Without Depending Entirely on Paid Ads",
+      "link": "https://dev.to/makeorbittech/ecommerce-seo-in-2027-how-to-grow-online-sales-without-depending-entirely-on-paid-ads-13a5",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 17:20:18 +0000",
-      "summary": "I'm the developer of FlyPPT. We built an AI presentation maker that turns lesson plans, business plans, and long reads into editable slides. A common entry point is converting a PDF into a PowerPoint ",
+      "date": "Wed, 23 Dec 2026 04:37:55 +0000",
+      "summary": "Paid advertising can be an excellent way to generate immediate visibility. However, relying exclusively on advertising can create challenges when acquisition costs increase or marketing budgets become",
       "score": 5,
-      "titleZh": "How I Built a PDF to PPT Pipeline That Keeps Slides Editable"
+      "titleZh": "Ecommerce SEO in 2027: How to Grow Online Sales Without Depending Entirely on Paid Ads"
     },
     {
-      "title": "Why Does My JavaScript Show NaN? Causes and Fixes",
-      "link": "https://dev.to/sheettoapp/why-does-my-javascript-show-nan-causes-and-fixes-6o5",
+      "title": "Cómo editar texto en una imagen sin perder la fuente original (Pruebas con 6 tipografías)",
+      "link": "https://dev.to/super_lewis/como-editar-texto-en-una-imagen-sin-perder-la-fuente-original-pruebas-con-6-tipografias-759",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 23 Dec 2026 04:37:12 +0000",
+      "summary": "Cuando necesitas corregir una errata en un cartel, actualizar el precio en una foto de catálogo o cambiar una fecha en una captura cuyo .psd o archivo de Figma ya no existe, el cuello de botella casi ",
+      "score": 5,
+      "titleZh": "Cómo editar texto en una imagen sin perder la fuente original (Pruebas con 6 tipografías)"
+    },
+    {
+      "title": "How Equalizers Work: Bands, Gain, and Q Explained for Developers",
+      "link": "https://dev.to/tracknitsocial/how-equalizers-work-bands-gain-and-q-explained-for-developers-43gd",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 23 Dec 2026 04:36:07 +0000",
+      "summary": "Open the sound settings in almost any music app. You will find sliders. Bass on the left. Treble on the right. Move one, and the sound changes at once. That control is an equalizer, or EQ for short. I",
+      "score": 5,
+      "titleZh": "How Equalizers Work: Bands, Gain, and Q Explained for Developers"
+    },
+    {
+      "title": "Web Development Company: Building Powerful Digital Experiences for Modern Businesses",
+      "link": "https://dev.to/singsys_singsys/web-development-company-building-powerful-digital-experiences-for-modern-businesses-1g3k",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 23 Dec 2026 04:36:02 +0000",
+      "summary": "In today's digital world, having a strong online presence is essential for every business. Whether you are running a startup, a small business, or an established enterprise, your website plays an impo",
+      "score": 5,
+      "titleZh": "Web Development Company: Building Powerful Digital Experiences for Modern Businesses"
+    },
+    {
+      "title": "Faker Tutorial: Realistic Test Data Without Real People",
+      "link": "https://dev.to/practicaldevblog/faker-tutorial-realistic-test-data-without-real-people-3c4k",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 17:18:58 +0000",
-      "summary": "You built a small calculator, an order form or a price total on your website, and instead of a number it shows NaN. NaN stands for \"Not a Number\". JavaScript returns it when you ask it to do maths wit",
+      "date": "Wed, 23 Dec 2026 04:36:01 +0000",
+      "summary": "Originally published at https://practicaldevblog.blogspot.com/2026/12/faker-test-data-tutorial.html Every test suite eventually needs people who do not exist. A library system needs members with joini",
       "score": 5,
-      "titleZh": "Why Does My JavaScript Show NaN? Causes and Fixes"
+      "titleZh": "Faker Tutorial: Realistic Test Data Without Real People"
     },
     {
-      "title": "How Mobile Shops in Ras Al Khaimah Can Sell Phones Online Without Losing Walk-In Customers",
-      "link": "https://dev.to/rapidbizz/how-mobile-shops-in-ras-al-khaimah-can-sell-phones-online-without-losing-walk-in-customers-50gb",
+      "title": "I Tried to Land Freelance Work on 3 Major Platforms. Here's What Actually Blocks New Accounts.",
+      "link": "https://dev.to/kaizhou_sec/i-tried-to-land-freelance-work-on-4-platforms-in-one-day-heres-what-actually-blocks-new-accounts-3g0j",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 17:18:05 +0000",
-      "summary": "A mobile shop in Ras Al Khaimah usually wins on trust: customers walk in, compare handsets in hand, ask about warranty, and check the price before paying. Moving online should protect that behaviour, ",
+      "date": "Wed, 23 Dec 2026 04:35:00 +0000",
+      "summary": "A week ago I decided to find out something simple: how hard is it for a new developer account to actually earn its first dollar on the biggest freelance platforms? Not the marketing pages — the real r",
       "score": 5,
-      "titleZh": "How Mobile Shops in Ras Al Khaimah Can Sell Phones Online Without Losing Walk-In Customers"
+      "titleZh": "I Tried to Land Freelance Work on 3 Major Platforms. Here's What Actually Blocks New Accounts."
     },
     {
-      "title": "Traffic Analytics Is Not Enough for Indie SaaS",
-      "link": "https://dev.to/ariyaman_debnath_eb9e48ec/traffic-analytics-is-not-enough-for-indie-saas-2nco",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 22 Dec 2026 17:17:30 +0000",
-      "summary": "Beyond Pageviews: Why Indie SaaS Needs Revenue-First Analytics in 2026 Description: Visit counts don't show which channel made money or whether AI assistants mention you. Here's what revenue-first ana",
-      "score": 5,
-      "titleZh": "Traffic Analytics Is Not Enough for Indie SaaS"
-    },
-    {
-      "title": "await navigator.storage.persist() can hang forever in Firefox",
-      "link": "https://dev.to/matted1209/await-navigatorstoragepersist-can-hang-forever-in-firefox-203l",
+      "title": "Scraping Shopify and WooCommerce Catalogs, Variants & Stock in 3 Seconds Without Chrome (/products.json + Store API v1 + Sitemap Fallback)",
+      "link": "https://dev.to/sanfeng666/scraping-shopify-and-woocommerce-catalogs-variants-stock-in-3-seconds-without-chrome-31ol",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 22 Dec 2026 17:17:05 +0000",
-      "summary": "I build Compendro, a read-later app for articles, YouTube videos, and podcasts built around a simple idea: don't just save it, finish it. Save a link in one tap and Compendro adds an AI summary, tags,",
+      "date": "Wed, 23 Dec 2026 04:34:51 +0000",
+      "summary": "Most tutorials for monitoring Shopify and WooCommerce product prices immediately spin up Puppeteer or Playwright, load 4 MB of storefront JavaScript per page, and burn through residential proxies just",
       "score": 5,
-      "titleZh": "await navigator.storage.persist() can hang forever in Firefox"
-    },
-    {
-      "title": "A counter that went up every ten minutes broke our wallet sync for 33 hours",
-      "link": "https://dev.to/holdtr/a-counter-that-went-up-every-ten-minutes-broke-our-wallet-sync-for-33-hours-4d6p",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 22 Dec 2026 17:16:18 +0000",
-      "summary": "In August one Bitcoin Cash wallet in our database stopped syncing. It had 10,059 transactions. Every attempt ran for about six minutes, failed, and wrote nothing. By the time someone noticed, it was 3",
-      "score": 5,
-      "titleZh": "A counter that went up every ten minutes broke our wallet sync for 33 hours"
+      "titleZh": "Scraping Shopify and WooCommerce Catalogs, Variants & Stock in 3 Seconds Without Chrome (/products.json + Store API v1 + Sitemap Fallback)"
     }
   ]
 }
