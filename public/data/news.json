@@ -1,10 +1,106 @@
 {
-  "updated": "2026-12-23T04:49:50.525Z",
+  "updated": "2026-12-23T17:01:15.526Z",
   "date": "2026-12-23",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "link": "https://news.ycombinator.com/item?id=51019938",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 23 Dec 2026 08:07:08 +0000",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing ear",
+      "score": 1258,
+      "titleZh": "Tell HN: Claude Is Stopping My Everything"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 23 Dec 2026 00:28:03 +0000",
+      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archiv",
+      "score": 736,
+      "titleZh": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+    },
+    {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "link": "https://news.ycombinator.com/item?id=51020354",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 23 Dec 2026 08:57:45 +0000",
+      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct us",
+      "score": 400,
+      "titleZh": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 23 Dec 2026 13:19:20 +0000",
+      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51",
+      "score": 294,
+      "titleZh": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "link": "https://github.com/erfanzar/inferrex",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 23 Dec 2026 13:43:24 +0000",
+      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963",
+      "score": 175,
+      "titleZh": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "link": "https://news.ycombinator.com/item?id=51021542",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 23 Dec 2026 11:29:39 +0000",
+      "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience",
+      "score": 121,
+      "titleZh": "Ask HN: What is your experience with DeepSeek harness?"
+    },
+    {
+      "title": "OpenAI also becomes unusable – what next?",
+      "link": "https://news.ycombinator.com/item?id=51025085",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 23 Dec 2026 16:17:24 +0000",
+      "summary": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. ",
+      "score": 54,
+      "titleZh": "OpenAI also becomes unusable – what next?"
+    },
+    {
+      "title": "What Claude 3D Builds produces",
+      "link": "https://compilecad.com/claude-3d-builds",
+      "source": "HN·AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 23 Dec 2026 14:08:29 +0000",
+      "summary": "Article URL: https://compilecad.com/claude-3d-builds Comments URL: https://news.ycombinator.com/item?id=51023248",
+      "score": 25,
+      "titleZh": "What Claude 3D Builds produces"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -30,220 +126,124 @@
       "titleZh": "An update on OpenAI’s approach to safety cases"
     },
     {
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "link": "https://arxiv.org/abs/2612.31364",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines",
-      "score": 5,
-      "titleZh": "AI-resistance of materials science: the ch\\^ateau fort in the AI era"
-    },
-    {
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "link": "https://arxiv.org/abs/2612.31382",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews i",
-      "score": 5,
-      "titleZh": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review"
-    },
-    {
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "link": "https://arxiv.org/abs/2612.31455",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation g",
-      "score": 5,
-      "titleZh": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation"
-    },
-    {
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "link": "https://arxiv.org/abs/2612.31466",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely r",
-      "score": 5,
-      "titleZh": "AI Harms: Taxonomy, Dataset and Real-World Map"
-    },
-    {
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "link": "https://arxiv.org/abs/2612.31511",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on a",
-      "score": 5,
-      "titleZh": "Directed open-endedness: a framework for inhabitable stories"
-    },
-    {
-      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-      "link": "https://arxiv.org/abs/2612.31537",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinic",
-      "score": 5,
-      "titleZh": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures"
-    },
-    {
-      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
-      "link": "https://arxiv.org/abs/2612.31555",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Ex",
-      "score": 5,
-      "titleZh": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures"
-    },
-    {
-      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-      "link": "https://arxiv.org/abs/2612.31562",
-      "source": "ArXiv AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as fram",
-      "score": 5,
-      "titleZh": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios"
-    },
-    {
-      "title": "New York governor vetoes threat to the open web",
-      "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "source": "HN·前端",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 21 Dec 2026 22:11:36 +0000",
-      "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293",
-      "score": 370,
-      "titleZh": "New York governor vetoes threat to the open web"
-    },
-    {
-      "title": "Browser-Side Audio Joining with Linear Crossfades and Mid-Fade Seek in WebAudio",
-      "link": "https://dev.to/yice_kit/browser-side-audio-joining-with-linear-crossfades-and-mid-fade-seek-in-webaudio-1fdi",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 23 Dec 2026 04:40:16 +0000",
-      "summary": "Joining two user-selected audio tracks directly in the browser avoids server uploads, but two subtle bugs show up quickly once you add preview playback and crossfades: Mid-fade seeking breaks naive ra",
-      "score": 5,
-      "titleZh": "Browser-Side Audio Joining with Linear Crossfades and Mid-Fade Seek in WebAudio"
-    },
-    {
-      "title": "How to write a PRD for multi-language (i18n) support: locales, fallbacks, and RTL your AI agent won't guess",
-      "link": "https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-multi-language-i18n-support-locales-fallbacks-and-rtl-your-ai-agent-47n3",
+      "title": "Alagna Home v2.12: Dokumente, Postfach und schnellere Updates",
+      "link": "https://dev.to/giannialagna-me/alagna-home-v212-dokumente-postfach-und-schnellere-updates-403f",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 04:39:17 +0000",
-      "summary": "\"Add Bengali and Arabic support\" sounds like one feature. Then your AI coding agent hardcodes strings in components, formats dates with toLocaleDateString() and no locale argument, and builds a layout",
+      "date": "Wed, 23 Dec 2026 17:00:51 +0000",
+      "summary": "The last few releases of alagna.me, the private family website I build on a custom WordPress theme, added quite a bit: family roles and a nightly backup in v2.10, then documents in the app, media in c",
       "score": 5,
-      "titleZh": "How to write a PRD for multi-language (i18n) support: locales, fallbacks, and RTL your AI agent won't guess"
+      "titleZh": "Alagna Home v2.12: Dokumente, Postfach und schnellere Updates"
     },
     {
-      "title": "Ecommerce SEO in 2027: How to Grow Online Sales Without Depending Entirely on Paid Ads",
-      "link": "https://dev.to/makeorbittech/ecommerce-seo-in-2027-how-to-grow-online-sales-without-depending-entirely-on-paid-ads-13a5",
+      "title": "Building Two Apps Around One Idea: Consistency Over Perfection",
+      "link": "https://dev.to/itech_accesories_b86af4c5/building-two-apps-around-one-idea-consistency-over-perfection-2cf4",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 04:37:55 +0000",
-      "summary": "Paid advertising can be an excellent way to generate immediate visibility. However, relying exclusively on advertising can create challenges when acquisition costs increase or marketing budgets become",
+      "date": "Wed, 23 Dec 2026 17:00:50 +0000",
+      "summary": "What I learned while building Fitness Quest and My Momentum. Self-improvement apps often focus on goals, streaks, numbers, and daily performance. But there's a problem with this approach: people don't",
       "score": 5,
-      "titleZh": "Ecommerce SEO in 2027: How to Grow Online Sales Without Depending Entirely on Paid Ads"
+      "titleZh": "Building Two Apps Around One Idea: Consistency Over Perfection"
     },
     {
-      "title": "Cómo editar texto en una imagen sin perder la fuente original (Pruebas con 6 tipografías)",
-      "link": "https://dev.to/super_lewis/como-editar-texto-en-una-imagen-sin-perder-la-fuente-original-pruebas-con-6-tipografias-759",
+      "title": "Mistral 5 Empty Response & Zero Cache Bug: Plain-English Fix + Uncensored Abliterated LLM API Guide",
+      "link": "https://dev.to/jon_bonnette_884670c834b5/mistral-5-empty-response-zero-cache-bug-plain-english-fix-uncensored-abliterated-llm-api-guide-4g5f",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 23 Dec 2026 16:59:57 +0000",
+      "summary": "Have you ever called a shiny new AI model, watched it return HTTP 200 OK, waited 25 seconds, and received zero words back? Last week, our 3-person SaaS support and billing-ops team hooked two newly li",
+      "score": 5,
+      "titleZh": "Mistral 5 Empty Response & Zero Cache Bug: Plain-English Fix + Uncensored Abliterated LLM API Guide"
+    },
+    {
+      "title": "5 Free PDF Tools Every Toy Piano Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-toy-piano-maker-needs-no-signup-no-uploads-2kim",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 04:37:12 +0000",
-      "summary": "Cuando necesitas corregir una errata en un cartel, actualizar el precio en una foto de catálogo o cambiar una fecha en una captura cuyo .psd o archivo de Figma ya no existe, el cuello de botella casi ",
+      "date": "Wed, 23 Dec 2026 16:59:49 +0000",
+      "summary": "A toy piano maker's day runs on paperwork as much as on wood, wire and tuning pins — the toy piano is a small keyboard instrument, usually two or three octaves, in which the keys do not strike strings",
       "score": 5,
-      "titleZh": "Cómo editar texto en una imagen sin perder la fuente original (Pruebas con 6 tipografías)"
+      "titleZh": "5 Free PDF Tools Every Toy Piano Maker Needs — No Signup, No Uploads"
     },
     {
-      "title": "How Equalizers Work: Bands, Gain, and Q Explained for Developers",
-      "link": "https://dev.to/tracknitsocial/how-equalizers-work-bands-gain-and-q-explained-for-developers-43gd",
+      "title": "Два ответа с кодом 200. Как мы проверяем карточку фильма и ссылку с автозапуском в ONYX",
+      "link": "https://dev.to/onyxeng/dva-otvieta-s-kodom-200-kak-my-provieriaiem-kartochku-filma-i-ssylku-s-avtozapuskom-v-onyx-4bm8",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 04:36:07 +0000",
-      "summary": "Open the sound settings in almost any music app. You will find sliders. Bass on the left. Treble on the right. Move one, and the sound changes at once. That control is an equalizer, or EQ for short. I",
+      "date": "Wed, 23 Dec 2026 16:56:35 +0000",
+      "summary": "Для подготовки текста мы использовали ИИ. Результаты HTTP-проверок взяты из отчёта ONYX. У фильма «Начало» в нашем каталоге есть адрес /movie/inception-2010. Если добавить к нему ?autoplay=1, получитс",
       "score": 5,
-      "titleZh": "How Equalizers Work: Bands, Gain, and Q Explained for Developers"
+      "titleZh": "Два ответа с кодом 200. Как мы проверяем карточку фильма и ссылку с автозапуском в ONYX"
     },
     {
-      "title": "Web Development Company: Building Powerful Digital Experiences for Modern Businesses",
-      "link": "https://dev.to/singsys_singsys/web-development-company-building-powerful-digital-experiences-for-modern-businesses-1g3k",
+      "title": "Context contamination is silently destroying your agent accuracy — here's how to detect it",
+      "link": "https://dev.to/alex_aslam/context-contamination-is-silently-destroying-your-agent-accuracy-heres-how-to-detect-it-1oi6",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 04:36:02 +0000",
-      "summary": "In today's digital world, having a strong online presence is essential for every business. Whether you are running a startup, a small business, or an established enterprise, your website plays an impo",
+      "date": "Wed, 23 Dec 2026 16:55:00 +0000",
+      "summary": "The first time I saw it, I blamed the model. An agent that had been routing support tickets with near-perfect accuracy started making strange mistakes. It would pull a detail from a previous customer'",
       "score": 5,
-      "titleZh": "Web Development Company: Building Powerful Digital Experiences for Modern Businesses"
+      "titleZh": "Context contamination is silently destroying your agent accuracy — here's how to detect it"
     },
     {
-      "title": "Faker Tutorial: Realistic Test Data Without Real People",
-      "link": "https://dev.to/practicaldevblog/faker-tutorial-realistic-test-data-without-real-people-3c4k",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 23 Dec 2026 04:36:01 +0000",
-      "summary": "Originally published at https://practicaldevblog.blogspot.com/2026/12/faker-test-data-tutorial.html Every test suite eventually needs people who do not exist. A library system needs members with joini",
-      "score": 5,
-      "titleZh": "Faker Tutorial: Realistic Test Data Without Real People"
-    },
-    {
-      "title": "I Tried to Land Freelance Work on 3 Major Platforms. Here's What Actually Blocks New Accounts.",
-      "link": "https://dev.to/kaizhou_sec/i-tried-to-land-freelance-work-on-4-platforms-in-one-day-heres-what-actually-blocks-new-accounts-3g0j",
+      "title": "Compressing Images Without Blurry Product Photos: A Practical Workflow",
+      "link": "https://dev.to/techobit_seo/compressing-images-without-blurry-product-photos-a-practical-workflow-3i8h",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 04:35:00 +0000",
-      "summary": "A week ago I decided to find out something simple: how hard is it for a new developer account to actually earn its first dollar on the biggest freelance platforms? Not the marketing pages — the real r",
+      "date": "Wed, 23 Dec 2026 16:52:12 +0000",
+      "summary": "Product photos are usually the heaviest part of a small e-commerce page, and the first thing owners refuse to compress because the last attempt made everything blurry. The fix is a workflow, not a sin",
       "score": 5,
-      "titleZh": "I Tried to Land Freelance Work on 3 Major Platforms. Here's What Actually Blocks New Accounts."
+      "titleZh": "Compressing Images Without Blurry Product Photos: A Practical Workflow"
     },
     {
-      "title": "Scraping Shopify and WooCommerce Catalogs, Variants & Stock in 3 Seconds Without Chrome (/products.json + Store API v1 + Sitemap Fallback)",
-      "link": "https://dev.to/sanfeng666/scraping-shopify-and-woocommerce-catalogs-variants-stock-in-3-seconds-without-chrome-31ol",
-      "source": "Dev.to JS",
+      "title": "5 Free PDF Tools Every Tagelharpa Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-tagelharpa-maker-needs-no-signup-no-uploads-1oc9",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 04:34:51 +0000",
-      "summary": "Most tutorials for monitoring Shopify and WooCommerce product prices immediately spin up Puppeteer or Playwright, load 4 MB of storefront JavaScript per page, and burn through residential proxies just",
+      "date": "Wed, 23 Dec 2026 16:49:49 +0000",
+      "summary": "A tagelharpa maker's day runs on paperwork as much as on spruce, pine and horsehair — the tagelharpa is a bowed lyre from the Scandinavian and Baltic world, its name joining Swedish tagel, horsehair, ",
       "score": 5,
-      "titleZh": "Scraping Shopify and WooCommerce Catalogs, Variants & Stock in 3 Seconds Without Chrome (/products.json + Store API v1 + Sitemap Fallback)"
+      "titleZh": "5 Free PDF Tools Every Tagelharpa Maker Needs — No Signup, No Uploads"
+    },
+    {
+      "title": "Supabase's advisor flagged one of my two data leaks. Here is how I found the other.",
+      "link": "https://dev.to/hamidqachba/supabases-advisor-flagged-one-of-my-two-data-leaks-here-is-how-i-found-the-other-3d5b",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 23 Dec 2026 16:49:21 +0000",
+      "summary": "I built a small Supabase demo app with fake data and planted two data leaks in it. Then I checked whether I could catch both. Supabase's Security Advisor flagged one. The other one had Row Level Secur",
+      "score": 5,
+      "titleZh": "Supabase's advisor flagged one of my two data leaks. Here is how I found the other."
+    },
+    {
+      "title": "Next.js 16 on Cloudflare Pages: Strict CSP, SSR Visibility, and Zero-CLS Engineering",
+      "link": "https://dev.to/motaz_hefny_7cc41981ff0f3/nextjs-16-on-cloudflare-pages-strict-csp-ssr-visibility-and-zero-cls-engineering-4oel",
+      "source": "Dev.to Next.js",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 23 Dec 2026 16:46:50 +0000",
+      "summary": "Deploying Next.js 16 App Router on Cloudflare Pages delivers global edge caching, but subtle misconfigurations in Content-Security-Policy (CSP) headers, apex domain redirects, or client-side animation",
+      "score": 5,
+      "titleZh": "Next.js 16 on Cloudflare Pages: Strict CSP, SSR Visibility, and Zero-CLS Engineering"
     }
   ]
 }
