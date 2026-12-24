@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:54:52.433Z",
+  "updated": "2026-12-24T17:02:00.170Z",
   "date": "2026-12-24",
   "count": 20,
   "aiCount": 10,
@@ -15,7 +15,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "score": 5,
-      "titleZh": "动画世界"
+      "titleZh": "Animating worlds"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -27,7 +27,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "score": 5,
-      "titleZh": "另一台机器的十四行诗"
+      "titleZh": "A Sonnet for Another Machine"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -39,7 +39,7 @@
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "score": 5,
-      "titleZh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
+      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -51,7 +51,7 @@
       "date": "Tue, 22 Dec 2026 12:00:00 GMT",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "score": 5,
-      "titleZh": "OpenAI 安全案例方法的更新"
+      "titleZh": "An update on OpenAI’s approach to safety cases"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -63,7 +63,7 @@
       "date": "Tue, 22 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "score": 5,
-      "titleZh": "在加拿大开设 OpenAI 办事处"
+      "titleZh": "Opening an OpenAI Office in Canada"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -75,7 +75,7 @@
       "date": "Mon, 21 Dec 2026 18:12:39 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
+      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
     },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -87,7 +87,7 @@
       "date": "Mon, 21 Dec 2026 17:08:49 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制"
+      "titleZh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
     },
     {
       "title": "70 of our most helpful tips and prompts of 2026",
@@ -99,7 +99,7 @@
       "date": "Mon, 21 Dec 2026 16:00:00 +0000",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "score": 5,
-      "titleZh": "2026 年 70 条最有用的提示和提示"
+      "titleZh": "70 of our most helpful tips and prompts of 2026"
     },
     {
       "title": "Introducing OpenAI Voyager",
@@ -111,7 +111,7 @@
       "date": "Mon, 21 Dec 2026 14:00:00 GMT",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "score": 5,
-      "titleZh": "OpenAI Voyager 简介"
+      "titleZh": "Introducing OpenAI Voyager"
     },
     {
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -123,127 +123,127 @@
       "date": "Mon, 21 Dec 2026 06:00:00 GMT",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "score": 5,
-      "titleZh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展"
+      "titleZh": "GPT-Ada helps physicists make progress on decades-old problems"
     },
     {
-      "title": "Channel fees x bundle upsell x conversion x ad CAC x refund reserve: a plain-JS multi-channel shop model",
-      "link": "https://dev.to/dampoostudio/channel-fees-x-bundle-upsell-x-conversion-x-ad-cac-x-refund-reserve-a-plain-js-multi-channel-shop-16aj",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 24 Dec 2026 04:52:48 +0000",
-      "summary": "A multi-channel digital shop P&L is a multiplication chain: visitors, landing-to-purchase conversion, traffic share and fee rate per channel, single vs bundle AOV with the bundle upsell share, refund ",
-      "score": 5,
-      "titleZh": "渠道费用 x 捆绑追加销售 x 转化 x 广告 CAC x 退款准备金：普通 JS 多渠道商店模型"
-    },
-    {
-      "title": "Picking the sharpest frames from a video in the browser (canvas + Laplacian, no upload)",
-      "link": "https://dev.to/pawan_mehra_c4bd26f605d38/picking-the-sharpest-frames-from-a-video-in-the-browser-canvas-laplacian-no-upload-1ajo",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 24 Dec 2026 04:52:47 +0000",
-      "summary": "Most people grab a photo from a video by pausing and taking a screenshot. That gives you the phone's screen resolution, the player's progress bar, and usually a blurry frame, because people in a movin",
-      "score": 5,
-      "titleZh": "从浏览器中的视频中选取最清晰的帧（画布+拉普拉斯算子，无上传）"
-    },
-    {
-      "title": "The Hour That Happens Twice: A UTC First Checklist for Daylight Saving Bugs",
-      "link": "https://dev.to/maddy_alex_fd59e8de30cde5/the-hour-that-happens-twice-a-utc-first-checklist-for-daylight-saving-bugs-4elj",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 24 Dec 2026 04:52:34 +0000",
-      "summary": "Every November, a lot of apps quietly break for one hour. Logs go out of order, scheduled jobs run twice, and a payment report shows a total that nobody can reproduce. The cause is almost always the s",
-      "score": 5,
-      "titleZh": "两次发生的时刻：UTC 夏令时错误首个清单"
-    },
-    {
-      "title": "5 Free PDF Tools Every Putorino Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-putorino-maker-needs-no-signup-no-uploads-1plm",
+      "title": "5 Free PDF Tools Every Kannel Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-kannel-maker-needs-no-signup-no-uploads-14n5",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 24 Dec 2026 04:51:06 +0000",
-      "summary": "A putorino maker's day runs on paperwork as much as on hollowing timber — the putorino (pūtōrino) is a bugle flute unique to the Māori of Aotearoa New Zealand, a purely Māori invention occurring nowhe",
+      "date": "Thu, 24 Dec 2026 17:01:34 +0000",
+      "summary": "A kannel maker's day runs on paperwork as much as on wood and strings — the kannel is Estonia's plucked box zither, the Estonian member of the Baltic psaltery family alongside the Finnish kantele, the",
       "score": 5,
-      "titleZh": "每个 Putorino Maker 都需要的 5 个免费 PDF 工具 — 无需注册，无需上传"
+      "titleZh": "5 Free PDF Tools Every Kannel Maker Needs — No Signup, No Uploads"
     },
     {
-      "title": "Is 41 an outlier? The TI-84 says no and NumPy says yes",
-      "link": "https://dev.to/keypadmath/is-41-an-outlier-the-ti-84-says-no-and-numpy-says-yes-5d38",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 24 Dec 2026 04:49:58 +0000",
-      "summary": "Take these twelve numbers: 12, 15, 15, 18, 21, 22, 22, 22, 25, 29, 31, 41 Is 41 an outlier? With the usual rule (anything above Q3 + 1.5 × IQR), a TI-84 says no. NumPy's default says yes. Neither one ",
-      "score": 5,
-      "titleZh": "41 是异常值吗？ TI-84 说不，NumPy 说是"
-    },
-    {
-      "title": "Conversão de semanas em meses de gravidez e cálculo pela DUM em TypeScript e Python (sem erros de arredondamento)",
-      "link": "https://dev.to/withcalculator/conversao-de-semanas-em-meses-de-gravidez-e-calculo-pela-dum-em-typescript-e-python-sem-erros-de-1ffm",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 24 Dec 2026 04:48:51 +0000",
-      "summary": "Quem já desenvolveu ferramentas de saúde ou sistemas de prontuário eletrônico em português conhece um bug clássico: tentar converter semanas de gravidez em meses dividindo semanas / 4. O problema é ma",
-      "score": 5,
-      "titleZh": "在 TypeScript 和 Python 中进行怀孕消息和 DUM 计算的对话（可能会出现错误）"
-    },
-    {
-      "title": "I built a free 3-in-1 1RM, TDEE & Weekly Sets Fitness Calculator in a single HTML file on Cloudflare Pages",
-      "link": "https://dev.to/overloadlab/i-built-a-free-3-in-1-1rm-tdee-weekly-sets-fitness-calculator-in-a-single-html-file-on-1p20",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 24 Dec 2026 04:48:15 +0000",
-      "summary": "Why I built it Most workout apps answer \"what did I lift?\" but not \"what should I do next time?\". I built a small tool that takes your last set and tells you the next target, plus the two other number",
-      "score": 5,
-      "titleZh": "我在 Cloudflare Pages 上的单个 HTML 文件中构建了一个免费的 3 合 1 1RM、TDEE 和每周健身计算器"
-    },
-    {
-      "title": "Bigha to Hectare in TypeScript: Parsing Indian Khatauni & Bhulekh Land Records",
-      "link": "https://dev.to/omnitoolsnet/bigha-to-hectare-in-typescript-parsing-indian-khatauni-bhulekh-land-records-cnk",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 24 Dec 2026 04:48:04 +0000",
-      "summary": "Official Indian digital land portals—like UP Bhulekh, MP Bhulekh, and Apna Khata—store parcel area in Hectares (e.g., 0.2530 ha), while buyers, farmers, and local brokers almost always speak in Bigha,",
-      "score": 5,
-      "titleZh": "TypeScript 中的 Bigha 到公顷：解析印度 Khatauni 和 Bhulekh 土地记录"
-    },
-    {
-      "title": "Dev News Digest: 24 Dec 2026, 06:00",
-      "link": "https://dev.to/magnus_ferm/dev-news-digest-24-dec-2026-0600-57fi",
+      "title": "How We Built an AI Image Text Editor & REST API That Preserves Original Fonts and Lighting",
+      "link": "https://dev.to/swaptxt/how-we-built-an-ai-image-text-editor-rest-api-that-preserves-original-fonts-and-lighting-4lom",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 24 Dec 2026 04:47:48 +0000",
-      "summary": "A quick roundup of AI and developer news since the last digest. OpenAI explains why its agents held a wedding: A team of agents built on EIM-1, an experimental internal model, was asked to optimize ch",
+      "date": "Thu, 24 Dec 2026 17:01:26 +0000",
+      "summary": "Editing text that is already baked into a flat JPG, PNG, or WebP image has traditionally meant opening Photoshop, cloning out the background, guessing the original typeface, and manually rebuilding pe",
       "score": 5,
-      "titleZh": "开发新闻摘要：2026 年 12 月 24 日，06:00"
+      "titleZh": "How We Built an AI Image Text Editor & REST API That Preserves Original Fonts and Lighting"
     },
     {
-      "title": "Building a framework-agnostic ripple interaction with a React wrapper",
-      "link": "https://dev.to/arshaan_abh/building-a-framework-agnostic-ripple-interaction-with-a-react-wrapper-3een",
-      "source": "Dev.to React",
+      "title": "Building 114 Privacy-First Browser Utilities with JavaScript & WebAssembly",
+      "link": "https://dev.to/janardhan_s/building-114-privacy-first-browser-utilities-with-javascript-webassembly-12en",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 24 Dec 2026 04:44:15 +0000",
-      "summary": "I built Base Ripple as a reusable ripple interaction for web UI. The core is a dependency-free DOM API for vanilla JavaScript; the React package provides a wrapper for React apps. It supports keyboard",
+      "date": "Thu, 24 Dec 2026 16:58:54 +0000",
+      "summary": "Most online developer and document utilities ask you to upload files to third-party servers or sign up before downloading results. ShiftTools (https://shifttools.in/developer-tools/) collects 114 free",
       "score": 5,
-      "titleZh": "使用 React 包装器构建与框架无关的涟漪交互"
+      "titleZh": "Building 114 Privacy-First Browser Utilities with JavaScript & WebAssembly"
+    },
+    {
+      "title": "Deploy a Next.js app from GitHub to a VPS, with automatic rollback",
+      "link": "https://dev.to/neytom_hosting/deploy-a-nextjs-app-from-github-to-a-vps-with-automatic-rollback-aca",
+      "source": "Dev.to Next.js",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 16:57:27 +0000",
+      "summary": "This setup builds a Next.js app in GitHub Actions, copies it to a Linux server and starts it with systemd. If the new version does not answer, the server goes back to the previous one. You need Node.j",
+      "score": 5,
+      "titleZh": "Deploy a Next.js app from GitHub to a VPS, with automatic rollback"
+    },
+    {
+      "title": "What it costs to hire a Shopify developer in India in 2026 (INR and USD)",
+      "link": "https://dev.to/tanuj_rajput/what-it-costs-to-hire-a-shopify-developer-in-india-in-2026-inrand-usd-24jn",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 16:57:16 +0000",
+      "summary": "Hiring a Shopify developer in India in 2026 costs about ₹40,000 to ₹1,50,000 for a single feature and ₹1,50,000 to ₹8,00,000 for a custom theme, going by my own price list. For overseas clients, the s",
+      "score": 5,
+      "titleZh": "What it costs to hire a Shopify developer in India in 2026 (INR and USD)"
+    },
+    {
+      "title": "Web-Bahnhof a small CMS",
+      "link": "https://dev.to/o-valoim/web-bahnhof-a-small-cms-ab",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 16:56:29 +0000",
+      "summary": "Hey, I was looking for a CMS tool that makes it easy for an AI to write posts as well. I didn't want to spend a long time searching, though. I also don't like dependencies, and since I was already div",
+      "score": 5,
+      "titleZh": "Web-Bahnhof a small CMS"
+    },
+    {
+      "title": "Christmas 2026: Light, Awareness, and the Architecture of Future AI",
+      "link": "https://dev.to/alirezaai/christmas-2026-light-awareness-and-the-architecture-of-future-ai-1196",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 16:55:28 +0000",
+      "summary": "As we celebrate Christmas 2026, a time traditionally associated with light, reflection, and peace, I find myself thinking deeply about the intersection of these universal values and the future of tech",
+      "score": 5,
+      "titleZh": "Christmas 2026: Light, Awareness, and the Architecture of Future AI"
+    },
+    {
+      "title": "Five SQL queries that find weak Supabase RLS policies",
+      "link": "https://dev.to/tenty/five-sql-queries-that-find-weak-supabase-rls-policies-28jf",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 16:55:08 +0000",
+      "summary": "Your Supabase tables can have Row Level Security switched on and still hand rows to anyone who asks. The policy decides who gets through, and a few common shapes let in every signed-in account, every ",
+      "score": 5,
+      "titleZh": "Five SQL queries that find weak Supabase RLS policies"
+    },
+    {
+      "title": "Your wheel picks the same person twice. Rigged? 🎡 Learn about modulo bias, fair shuffles, weighted picks and how to test your random picker, with JavaScript examples. Have you ever chased a weird “random” bug?",
+      "link": "https://dev.to/bansidhar_kadiya/your-wheel-picks-the-same-person-twice-rigged-learn-about-modulo-bias-fair-shuffles-weighted-6a4",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 16:54:46 +0000",
+      "summary": "Is Your Spin Wheel Really Fair? Building an Unbiased Random Picker in JavaScript Bansidhar Kadiya Dec 24 #webdev #tutorial #beginners #javascript Add Comment 8 min read",
+      "score": 5,
+      "titleZh": "Your wheel picks the same person twice. Rigged? 🎡 Learn about modulo bias, fair shuffles, weighted picks and how to test your random picker, with JavaScript examples. Have you ever chased a weird “random” bug?"
+    },
+    {
+      "title": "How to test a permission change with two accounts and one browser",
+      "link": "https://dev.to/pzrvm/how-to-test-a-permission-change-with-two-accounts-and-one-browser-4nno",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 16:53:56 +0000",
+      "summary": "A reviewer opens an expense report. While they're reading it, an admin takes away their approval rights. The Approve button is still there. What happens if they click it? You can miss this case by sig",
+      "score": 5,
+      "titleZh": "How to test a permission change with two accounts and one browser"
     }
   ]
 }
