@@ -1,105 +1,33 @@
 {
-  "updated": "2026-12-23T17:01:15.526Z",
-  "date": "2026-12-23",
+  "updated": "2026-12-24T04:54:52.433Z",
+  "date": "2026-12-24",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "link": "https://news.ycombinator.com/item?id=51019938",
-      "source": "HN·AI",
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 23 Dec 2026 08:07:08 +0000",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing ear",
-      "score": 1258,
-      "titleZh": "Tell HN: Claude Is Stopping My Everything"
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "score": 5,
+      "titleZh": "动画世界"
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "source": "HN·AI",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Wed, 23 Dec 2026 00:28:03 +0000",
-      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archiv",
-      "score": 736,
-      "titleZh": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
-    },
-    {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "link": "https://news.ycombinator.com/item?id=51020354",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 23 Dec 2026 08:57:45 +0000",
-      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct us",
-      "score": 400,
-      "titleZh": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"
-    },
-    {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 23 Dec 2026 13:19:20 +0000",
-      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51",
-      "score": 294,
-      "titleZh": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails"
-    },
-    {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "link": "https://github.com/erfanzar/inferrex",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 23 Dec 2026 13:43:24 +0000",
-      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963",
-      "score": 175,
-      "titleZh": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
-    },
-    {
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "link": "https://news.ycombinator.com/item?id=51021542",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 23 Dec 2026 11:29:39 +0000",
-      "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience",
-      "score": 121,
-      "titleZh": "Ask HN: What is your experience with DeepSeek harness?"
-    },
-    {
-      "title": "OpenAI also becomes unusable – what next?",
-      "link": "https://news.ycombinator.com/item?id=51025085",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 23 Dec 2026 16:17:24 +0000",
-      "summary": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. ",
-      "score": 54,
-      "titleZh": "OpenAI also becomes unusable – what next?"
-    },
-    {
-      "title": "What Claude 3D Builds produces",
-      "link": "https://compilecad.com/claude-3d-builds",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Wed, 23 Dec 2026 14:08:29 +0000",
-      "summary": "Article URL: https://compilecad.com/claude-3d-builds Comments URL: https://news.ycombinator.com/item?id=51023248",
-      "score": 25,
-      "titleZh": "What Claude 3D Builds produces"
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "score": 5,
+      "titleZh": "另一台机器的十四行诗"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -111,7 +39,7 @@
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "score": 5,
-      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      "titleZh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -123,127 +51,199 @@
       "date": "Tue, 22 Dec 2026 12:00:00 GMT",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "score": 5,
-      "titleZh": "An update on OpenAI’s approach to safety cases"
+      "titleZh": "OpenAI 安全案例方法的更新"
     },
     {
-      "title": "Alagna Home v2.12: Dokumente, Postfach und schnellere Updates",
-      "link": "https://dev.to/giannialagna-me/alagna-home-v212-dokumente-postfach-und-schnellere-updates-403f",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "score": 5,
+      "titleZh": "在加拿大开设 OpenAI 办事处"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "score": 5,
+      "titleZh": "2026 年 70 条最有用的提示和提示"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "score": 5,
+      "titleZh": "OpenAI Voyager 简介"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "score": 5,
+      "titleZh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展"
+    },
+    {
+      "title": "Channel fees x bundle upsell x conversion x ad CAC x refund reserve: a plain-JS multi-channel shop model",
+      "link": "https://dev.to/dampoostudio/channel-fees-x-bundle-upsell-x-conversion-x-ad-cac-x-refund-reserve-a-plain-js-multi-channel-shop-16aj",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 04:52:48 +0000",
+      "summary": "A multi-channel digital shop P&L is a multiplication chain: visitors, landing-to-purchase conversion, traffic share and fee rate per channel, single vs bundle AOV with the bundle upsell share, refund ",
+      "score": 5,
+      "titleZh": "渠道费用 x 捆绑追加销售 x 转化 x 广告 CAC x 退款准备金：普通 JS 多渠道商店模型"
+    },
+    {
+      "title": "Picking the sharpest frames from a video in the browser (canvas + Laplacian, no upload)",
+      "link": "https://dev.to/pawan_mehra_c4bd26f605d38/picking-the-sharpest-frames-from-a-video-in-the-browser-canvas-laplacian-no-upload-1ajo",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 04:52:47 +0000",
+      "summary": "Most people grab a photo from a video by pausing and taking a screenshot. That gives you the phone's screen resolution, the player's progress bar, and usually a blurry frame, because people in a movin",
+      "score": 5,
+      "titleZh": "从浏览器中的视频中选取最清晰的帧（画布+拉普拉斯算子，无上传）"
+    },
+    {
+      "title": "The Hour That Happens Twice: A UTC First Checklist for Daylight Saving Bugs",
+      "link": "https://dev.to/maddy_alex_fd59e8de30cde5/the-hour-that-happens-twice-a-utc-first-checklist-for-daylight-saving-bugs-4elj",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 04:52:34 +0000",
+      "summary": "Every November, a lot of apps quietly break for one hour. Logs go out of order, scheduled jobs run twice, and a payment report shows a total that nobody can reproduce. The cause is almost always the s",
+      "score": 5,
+      "titleZh": "两次发生的时刻：UTC 夏令时错误首个清单"
+    },
+    {
+      "title": "5 Free PDF Tools Every Putorino Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-putorino-maker-needs-no-signup-no-uploads-1plm",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 17:00:51 +0000",
-      "summary": "The last few releases of alagna.me, the private family website I build on a custom WordPress theme, added quite a bit: family roles and a nightly backup in v2.10, then documents in the app, media in c",
+      "date": "Thu, 24 Dec 2026 04:51:06 +0000",
+      "summary": "A putorino maker's day runs on paperwork as much as on hollowing timber — the putorino (pūtōrino) is a bugle flute unique to the Māori of Aotearoa New Zealand, a purely Māori invention occurring nowhe",
       "score": 5,
-      "titleZh": "Alagna Home v2.12: Dokumente, Postfach und schnellere Updates"
+      "titleZh": "每个 Putorino Maker 都需要的 5 个免费 PDF 工具 — 无需注册，无需上传"
     },
     {
-      "title": "Building Two Apps Around One Idea: Consistency Over Perfection",
-      "link": "https://dev.to/itech_accesories_b86af4c5/building-two-apps-around-one-idea-consistency-over-perfection-2cf4",
-      "source": "Dev.to WebDev",
+      "title": "Is 41 an outlier? The TI-84 says no and NumPy says yes",
+      "link": "https://dev.to/keypadmath/is-41-an-outlier-the-ti-84-says-no-and-numpy-says-yes-5d38",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 17:00:50 +0000",
-      "summary": "What I learned while building Fitness Quest and My Momentum. Self-improvement apps often focus on goals, streaks, numbers, and daily performance. But there's a problem with this approach: people don't",
+      "date": "Thu, 24 Dec 2026 04:49:58 +0000",
+      "summary": "Take these twelve numbers: 12, 15, 15, 18, 21, 22, 22, 22, 25, 29, 31, 41 Is 41 an outlier? With the usual rule (anything above Q3 + 1.5 × IQR), a TI-84 says no. NumPy's default says yes. Neither one ",
       "score": 5,
-      "titleZh": "Building Two Apps Around One Idea: Consistency Over Perfection"
+      "titleZh": "41 是异常值吗？ TI-84 说不，NumPy 说是"
     },
     {
-      "title": "Mistral 5 Empty Response & Zero Cache Bug: Plain-English Fix + Uncensored Abliterated LLM API Guide",
-      "link": "https://dev.to/jon_bonnette_884670c834b5/mistral-5-empty-response-zero-cache-bug-plain-english-fix-uncensored-abliterated-llm-api-guide-4g5f",
+      "title": "Conversão de semanas em meses de gravidez e cálculo pela DUM em TypeScript e Python (sem erros de arredondamento)",
+      "link": "https://dev.to/withcalculator/conversao-de-semanas-em-meses-de-gravidez-e-calculo-pela-dum-em-typescript-e-python-sem-erros-de-1ffm",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 04:48:51 +0000",
+      "summary": "Quem já desenvolveu ferramentas de saúde ou sistemas de prontuário eletrônico em português conhece um bug clássico: tentar converter semanas de gravidez em meses dividindo semanas / 4. O problema é ma",
+      "score": 5,
+      "titleZh": "在 TypeScript 和 Python 中进行怀孕消息和 DUM 计算的对话（可能会出现错误）"
+    },
+    {
+      "title": "I built a free 3-in-1 1RM, TDEE & Weekly Sets Fitness Calculator in a single HTML file on Cloudflare Pages",
+      "link": "https://dev.to/overloadlab/i-built-a-free-3-in-1-1rm-tdee-weekly-sets-fitness-calculator-in-a-single-html-file-on-1p20",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 24 Dec 2026 04:48:15 +0000",
+      "summary": "Why I built it Most workout apps answer \"what did I lift?\" but not \"what should I do next time?\". I built a small tool that takes your last set and tells you the next target, plus the two other number",
+      "score": 5,
+      "titleZh": "我在 Cloudflare Pages 上的单个 HTML 文件中构建了一个免费的 3 合 1 1RM、TDEE 和每周健身计算器"
+    },
+    {
+      "title": "Bigha to Hectare in TypeScript: Parsing Indian Khatauni & Bhulekh Land Records",
+      "link": "https://dev.to/omnitoolsnet/bigha-to-hectare-in-typescript-parsing-indian-khatauni-bhulekh-land-records-cnk",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 16:59:57 +0000",
-      "summary": "Have you ever called a shiny new AI model, watched it return HTTP 200 OK, waited 25 seconds, and received zero words back? Last week, our 3-person SaaS support and billing-ops team hooked two newly li",
+      "date": "Thu, 24 Dec 2026 04:48:04 +0000",
+      "summary": "Official Indian digital land portals—like UP Bhulekh, MP Bhulekh, and Apna Khata—store parcel area in Hectares (e.g., 0.2530 ha), while buyers, farmers, and local brokers almost always speak in Bigha,",
       "score": 5,
-      "titleZh": "Mistral 5 Empty Response & Zero Cache Bug: Plain-English Fix + Uncensored Abliterated LLM API Guide"
+      "titleZh": "TypeScript 中的 Bigha 到公顷：解析印度 Khatauni 和 Bhulekh 土地记录"
     },
     {
-      "title": "5 Free PDF Tools Every Toy Piano Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-toy-piano-maker-needs-no-signup-no-uploads-2kim",
+      "title": "Dev News Digest: 24 Dec 2026, 06:00",
+      "link": "https://dev.to/magnus_ferm/dev-news-digest-24-dec-2026-0600-57fi",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 16:59:49 +0000",
-      "summary": "A toy piano maker's day runs on paperwork as much as on wood, wire and tuning pins — the toy piano is a small keyboard instrument, usually two or three octaves, in which the keys do not strike strings",
+      "date": "Thu, 24 Dec 2026 04:47:48 +0000",
+      "summary": "A quick roundup of AI and developer news since the last digest. OpenAI explains why its agents held a wedding: A team of agents built on EIM-1, an experimental internal model, was asked to optimize ch",
       "score": 5,
-      "titleZh": "5 Free PDF Tools Every Toy Piano Maker Needs — No Signup, No Uploads"
+      "titleZh": "开发新闻摘要：2026 年 12 月 24 日，06:00"
     },
     {
-      "title": "Два ответа с кодом 200. Как мы проверяем карточку фильма и ссылку с автозапуском в ONYX",
-      "link": "https://dev.to/onyxeng/dva-otvieta-s-kodom-200-kak-my-provieriaiem-kartochku-filma-i-ssylku-s-avtozapuskom-v-onyx-4bm8",
-      "source": "Dev.to WebDev",
+      "title": "Building a framework-agnostic ripple interaction with a React wrapper",
+      "link": "https://dev.to/arshaan_abh/building-a-framework-agnostic-ripple-interaction-with-a-react-wrapper-3een",
+      "source": "Dev.to React",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 23 Dec 2026 16:56:35 +0000",
-      "summary": "Для подготовки текста мы использовали ИИ. Результаты HTTP-проверок взяты из отчёта ONYX. У фильма «Начало» в нашем каталоге есть адрес /movie/inception-2010. Если добавить к нему ?autoplay=1, получитс",
+      "date": "Thu, 24 Dec 2026 04:44:15 +0000",
+      "summary": "I built Base Ripple as a reusable ripple interaction for web UI. The core is a dependency-free DOM API for vanilla JavaScript; the React package provides a wrapper for React apps. It supports keyboard",
       "score": 5,
-      "titleZh": "Два ответа с кодом 200. Как мы проверяем карточку фильма и ссылку с автозапуском в ONYX"
-    },
-    {
-      "title": "Context contamination is silently destroying your agent accuracy — here's how to detect it",
-      "link": "https://dev.to/alex_aslam/context-contamination-is-silently-destroying-your-agent-accuracy-heres-how-to-detect-it-1oi6",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 23 Dec 2026 16:55:00 +0000",
-      "summary": "The first time I saw it, I blamed the model. An agent that had been routing support tickets with near-perfect accuracy started making strange mistakes. It would pull a detail from a previous customer'",
-      "score": 5,
-      "titleZh": "Context contamination is silently destroying your agent accuracy — here's how to detect it"
-    },
-    {
-      "title": "Compressing Images Without Blurry Product Photos: A Practical Workflow",
-      "link": "https://dev.to/techobit_seo/compressing-images-without-blurry-product-photos-a-practical-workflow-3i8h",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 23 Dec 2026 16:52:12 +0000",
-      "summary": "Product photos are usually the heaviest part of a small e-commerce page, and the first thing owners refuse to compress because the last attempt made everything blurry. The fix is a workflow, not a sin",
-      "score": 5,
-      "titleZh": "Compressing Images Without Blurry Product Photos: A Practical Workflow"
-    },
-    {
-      "title": "5 Free PDF Tools Every Tagelharpa Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-tagelharpa-maker-needs-no-signup-no-uploads-1oc9",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 23 Dec 2026 16:49:49 +0000",
-      "summary": "A tagelharpa maker's day runs on paperwork as much as on spruce, pine and horsehair — the tagelharpa is a bowed lyre from the Scandinavian and Baltic world, its name joining Swedish tagel, horsehair, ",
-      "score": 5,
-      "titleZh": "5 Free PDF Tools Every Tagelharpa Maker Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "Supabase's advisor flagged one of my two data leaks. Here is how I found the other.",
-      "link": "https://dev.to/hamidqachba/supabases-advisor-flagged-one-of-my-two-data-leaks-here-is-how-i-found-the-other-3d5b",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 23 Dec 2026 16:49:21 +0000",
-      "summary": "I built a small Supabase demo app with fake data and planted two data leaks in it. Then I checked whether I could catch both. Supabase's Security Advisor flagged one. The other one had Row Level Secur",
-      "score": 5,
-      "titleZh": "Supabase's advisor flagged one of my two data leaks. Here is how I found the other."
-    },
-    {
-      "title": "Next.js 16 on Cloudflare Pages: Strict CSP, SSR Visibility, and Zero-CLS Engineering",
-      "link": "https://dev.to/motaz_hefny_7cc41981ff0f3/nextjs-16-on-cloudflare-pages-strict-csp-ssr-visibility-and-zero-cls-engineering-4oel",
-      "source": "Dev.to Next.js",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 23 Dec 2026 16:46:50 +0000",
-      "summary": "Deploying Next.js 16 App Router on Cloudflare Pages delivers global edge caching, but subtle misconfigurations in Content-Security-Policy (CSP) headers, apex domain redirects, or client-side animation",
-      "score": 5,
-      "titleZh": "Next.js 16 on Cloudflare Pages: Strict CSP, SSR Visibility, and Zero-CLS Engineering"
+      "titleZh": "使用 React 包装器构建与框架无关的涟漪交互"
     }
   ]
 }
