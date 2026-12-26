@@ -1,10 +1,106 @@
 {
-  "updated": "2026-12-25T04:40:59.285Z",
-  "date": "2026-12-25",
+  "updated": "2026-12-26T16:01:44.204Z",
+  "date": "2026-12-26",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "link": "https://arxiv.org/abs/2612.39780",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we a",
+      "score": 5,
+      "titleZh": "语言模型智能体可以从 DNA 和蛋白质模型的权重中推断出什么"
+    },
+    {
+      "title": "Safe Automated Research",
+      "link": "https://arxiv.org/abs/2612.39815",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment rese",
+      "score": 5,
+      "titleZh": "安全自动化研究"
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "link": "https://arxiv.org/abs/2612.39824",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for me",
+      "score": 5,
+      "titleZh": "纳米医学基础模型的设计与分析"
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "link": "https://arxiv.org/abs/2612.39826",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) report",
+      "score": 5,
+      "titleZh": "移动船舶滚动卫星调度的增量观测机会生成"
+    },
+    {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "link": "https://arxiv.org/abs/2612.39836",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain la",
+      "score": 5,
+      "titleZh": "可扩展性定律可以推断吗？逆行性能曲线的跨域基准"
+    },
+    {
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "link": "https://arxiv.org/abs/2612.39837",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is su",
+      "score": 5,
+      "titleZh": "MateriAl：短纤维增强复合材料的虚拟表征工程师"
+    },
+    {
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "link": "https://arxiv.org/abs/2612.39856",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gat",
+      "score": 5,
+      "titleZh": "BV-SALA Savings Layer：大型语言模型应用程序中成本节省的可验证测量（开放核心版）"
+    },
+    {
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "link": "https://arxiv.org/abs/2612.39857",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the c",
+      "score": 5,
+      "titleZh": "GRAM：用于知识图增强生成的图感知关系条件多模态检索"
+    },
     {
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
@@ -15,7 +111,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "score": 5,
-      "titleZh": "Animating worlds"
+      "titleZh": "动画世界"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -27,223 +123,127 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "score": 5,
-      "titleZh": "A Sonnet for Another Machine"
+      "titleZh": "另一台机器的十四行诗"
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "score": 5,
-      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "score": 5,
-      "titleZh": "An update on OpenAI’s approach to safety cases"
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "score": 5,
-      "titleZh": "Opening an OpenAI Office in Canada"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 18:12:39 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 17:08:49 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
-    },
-    {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 16:00:00 +0000",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "score": 5,
-      "titleZh": "70 of our most helpful tips and prompts of 2026"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "link": "https://openai.com/index/voyager",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "score": 5,
-      "titleZh": "Introducing OpenAI Voyager"
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "link": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "score": 5,
-      "titleZh": "GPT-Ada helps physicists make progress on decades-old problems"
-    },
-    {
-      "title": "Solving Buyer-Budget Caps with Range Uncertainty and Step Cliffs in TypeScript: Inside Vinted’s 2026 Fee Engine",
-      "link": "https://dev.to/_c2941cad89595900b11257/solving-buyer-budget-caps-with-range-uncertainty-and-step-cliffs-in-typescript-inside-vinteds-9o7",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 25 Dec 2026 04:39:06 +0000",
-      "summary": "TL;DR (Verified 2026-12-25): On a zero-commission marketplace, seller profit math is trivial—yet inverting a buyer’s total checkout budget is not. In the TypeScript engine powering this free 2026 Vint",
-      "score": 5,
-      "titleZh": "Solving Buyer-Budget Caps with Range Uncertainty and Step Cliffs in TypeScript: Inside Vinted’s 2026 Fee Engine"
-    },
-    {
-      "title": "Running an Auditable B2B SaaS on Under $10/Month Without Cutting Reliability Corners",
-      "link": "https://dev.to/roadquotedesk/running-an-auditable-b2b-saas-on-under-10month-without-cutting-reliability-corners-3od9",
+      "title": "How API Integrations Improve Modern Website Functionality and Performance",
+      "link": "https://dev.to/omazdigital/how-api-integrations-improve-modern-website-functionality-and-performance-3p66",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 25 Dec 2026 04:39:01 +0000",
-      "summary": "You don't need a Kubernetes cluster to run a reliable B2B SaaS. This post describes the production setup behind Road Quote Desk, a tool that monitors public state DOT highway-material lettings and pre",
+      "date": "Sat, 26 Dec 2026 16:01:21 +0000",
+      "summary": "Originally published at OmazDigital. Updated 26 December 2026 with API security and reliability guidance. Websites today do far more than display information. Modern business websites handle: Lead gen",
       "score": 5,
-      "titleZh": "Running an Auditable B2B SaaS on Under $10/Month Without Cutting Reliability Corners"
+      "titleZh": "API 集成如何改进现代网站的功能和性能"
     },
     {
-      "title": "How Audio Compression Works: Threshold, Ratio, and Attack Explained for Developers",
-      "link": "https://dev.to/tracknitsocial/how-audio-compression-works-threshold-ratio-and-attack-explained-for-developers-47i4",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 25 Dec 2026 04:38:58 +0000",
-      "summary": "Audio compression confuses many developers at first. It is not file compression. It does not make a file smaller. It controls volume over time. Think of a voice recording. One word is soft. The next w",
-      "score": 5,
-      "titleZh": "How Audio Compression Works: Threshold, Ratio, and Attack Explained for Developers"
-    },
-    {
-      "title": "The city on a \"Delivered\" scan is not an address. Don't join it to your customer's.",
-      "link": "https://dev.to/support24htrack/the-city-on-a-delivered-scan-is-not-an-address-dont-join-it-to-your-customers-bh9",
+      "title": "Generating 2D Sprite Normal Maps in Plain JavaScript (and the Y-Axis Mistake to Avoid)",
+      "link": "https://dev.to/bi_phcminhtm_173b617/generating-2d-sprite-normal-maps-in-plain-javascript-and-the-y-axis-mistake-to-avoid-4bia",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 25 Dec 2026 04:38:42 +0000",
-      "summary": "If you are building anything post-purchase — a WISMO page, a delivery-alert job, a \"where is my order\" widget inside a Shopify app — there is a field that looks helpful and quietly is not. It is the l",
+      "date": "Sat, 26 Dec 2026 16:00:39 +0000",
+      "summary": "AI disclosure: this post and the demo project were generated by an AI coding agent. The code blocks were extracted from the post and run in Node.js before publishing, and the Unity and Godot conventio",
       "score": 5,
-      "titleZh": "The city on a \"Delivered\" scan is not an address. Don't join it to your customer's."
+      "titleZh": "在纯 JavaScript 中生成 2D 精灵法线贴图（以及要避免的 Y 轴错误）"
     },
     {
-      "title": "Validating China's 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS",
-      "link": "https://dev.to/miao_wang_7e31edc1240a088/validating-chinas-18-digit-unified-social-credit-code-gb-32100-2015-mod-31-checksum-in-vanilla-js-4bg5",
+      "title": "You Stored the Meeting in UTC. The Government Moved It Anyway 🕰️",
+      "link": "https://dev.to/aheadkit/you-stored-the-meeting-in-utc-the-government-moved-it-anyway-165m",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 25 Dec 2026 04:38:18 +0000",
-      "summary": "When hardware founders wire a 30% T/T mold or PCBA deposit to a Chinese supplier, most check the bank account name—very few verify whether the business license number on the proforma invoice is mathem",
+      "date": "Sat, 26 Dec 2026 16:00:00 +0000",
+      "summary": "Picture a calendar invite. Someone picks 9:00 in the morning, in Asunción, on a date three months from now. Your code does the thing every style guide told you to do. It converts to UTC, stores one ti",
       "score": 5,
-      "titleZh": "Validating China's 18-Digit Unified Social Credit Code (GB 32100-2015 Mod-31 Checksum) in Vanilla JS"
+      "titleZh": "您将会议存储为 UTC。无论如何，政府还是搬走了🕰️"
     },
     {
-      "title": "There's a text box in my game that lets strangers send my server anywhere",
-      "link": "https://dev.to/vishal_vigilante/theres-a-text-box-in-my-game-that-lets-strangers-send-my-server-anywhere-42ma",
+      "title": "AI Provider Account Suspended: What to Do First",
+      "link": "https://dev.to/ikramulmustafa/ai-provider-account-suspended-what-to-do-first-2m6o",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 25 Dec 2026 04:37:05 +0000",
-      "summary": "There's a text box in my game that asks strangers where my server should go next. I put it there on purpose. Full disclosure, since I made it: Vigilante is a free browser game where your real GitHub p",
+      "date": "Sat, 26 Dec 2026 16:00:00 +0000",
+      "summary": "If your AI provider account is suspended, stop retrying and work three tracks at once: find out which policy or billing rule was triggered, file a clear appeal through the provider's official channel,",
       "score": 5,
-      "titleZh": "There's a text box in my game that lets strangers send my server anywhere"
+      "titleZh": "AI 提供商帐户被暂停：首先做什么"
     },
     {
-      "title": "What a law firm's website needs, and how to build one with plain HTML & CSS",
-      "link": "https://dev.to/reinyo/what-a-law-firms-website-needs-and-how-to-build-one-with-plain-html-css-56gp",
+      "title": "5 Free PDF Tools Every Dye Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-dye-maker-needs-no-signup-no-uploads-1edb",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 25 Dec 2026 04:36:59 +0000",
-      "summary": "People who land on a law firm's website usually want to know a few things: what kinds of matters do you handle, who are the attorneys, how does a consultation work, where is the office and when is it ",
+      "date": "Sat, 26 Dec 2026 15:59:05 +0000",
+      "summary": "A dye maker's working day runs on paperwork above all — the dye maker synthesises or blends the dye itself, reacting intermediates in a vessel or grinding and standardising dye powders, then proves ev",
       "score": 5,
-      "titleZh": "What a law firm's website needs, and how to build one with plain HTML & CSS"
+      "titleZh": "每个染料制造商都需要的 5 个免费 PDF 工具 — 无需注册，无需上传"
     },
     {
-      "title": "Channel Audit in Practice: How We Tested Dofollow, Nofollow & Indexing Across 15 Platforms",
-      "link": "https://dev.to/easy28/channel-audit-in-practice-how-we-tested-dofollow-nofollow-indexing-across-15-platforms-38am",
+      "title": "Float PowerPoint & Google Slides Speaker Notes Under Your Webcam (Zero Install, 2027 Guide)",
+      "link": "https://dev.to/yapcam/float-powerpoint-google-slides-speaker-notes-under-your-webcam-zero-install-2027-guide-4h5m",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 25 Dec 2026 04:36:34 +0000",
-      "summary": "Most \"top backlink sites\" lists are outdated the moment they are published. Over the last two weeks we shipped pages to fifteen different platforms and measured the rendered HTML rather than trusting ",
+      "date": "Sat, 26 Dec 2026 15:58:59 +0000",
+      "summary": "Recording asynchronous Spring 2027 lectures, Canvas modules, or B2B sales demos from a laptop usually fails for one mechanical reason: Presenter View sits in the corner of the screen or on a second mo",
       "score": 5,
-      "titleZh": "Channel Audit in Practice: How We Tested Dofollow, Nofollow & Indexing Across 15 Platforms"
+      "titleZh": "在网络摄像头下浮动 PowerPoint 和 Google Slides 演讲者备注（零安装，2027 年指南）"
     },
     {
-      "title": "The same JSON Schema behaves four different ways across OpenAI, Anthropic, and Gemini",
-      "link": "https://dev.to/jiajia82427/the-same-json-schema-behaves-four-different-ways-across-openai-anthropic-and-gemini-58gf",
-      "source": "Dev.to TS",
+      "title": "theme.json Tips for Block Themes & AI Prompts",
+      "link": "https://dev.to/ruben_sanchez/themejson-tips-for-block-themes-ai-prompts-4d14",
+      "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 25 Dec 2026 04:31:46 +0000",
-      "summary": "The nastiest structured-output bugs aren't \"the model wrote invalid JSON.\" They're \"I wrote a valid JSON Schema and assumed every constraint was in effect.\" A few real differences, all verified agains",
+      "date": "Sat, 26 Dec 2026 15:57:56 +0000",
+      "summary": "Why theme.json is a Freelancer’s Secret Weapon As freelance WordPress developers, we need to deliver performant block themes quickly. The theme.json file controls global styles, layout settings, and e",
       "score": 5,
-      "titleZh": "The same JSON Schema behaves four different ways across OpenAI, Anthropic, and Gemini"
+      "titleZh": "theme.json 块主题和 AI 提示的提示"
     },
     {
-      "title": "How We Upgraded Our MCP Server Tool Descriptions for Glama TDQS (with Exact Before/After JSON Schema)",
-      "link": "https://dev.to/applecore2002sketch/how-we-upgraded-our-mcp-server-tool-descriptions-for-glama-tdqs-with-exact-beforeafter-json-230n",
+      "title": "Which AI site builders still send ChatGPT an empty page (December 2026)",
+      "link": "https://dev.to/rankcli/which-ai-site-builders-still-send-chatgpt-an-empty-page-december-2026-22n2",
+      "source": "Dev.to React",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 26 Dec 2026 15:57:02 +0000",
+      "summary": "Originally published on the RankCLI blog. Measured on 2026-12-24. The method is below so you can repeat it on your own site. AI search crawlers such as GPTBot, OAI-SearchBot and ClaudeBot mostly read ",
+      "score": 5,
+      "titleZh": "哪些 AI 网站建设者仍然向 ChatGPT 发送空页面（2026 年 12 月）"
+    },
+    {
+      "title": "Why Indie App Directories Need Read-Only Revenue Verification (Not Screenshots)",
+      "link": "https://dev.to/ayushmansingh979/why-indie-app-directories-need-read-only-revenue-verification-not-screenshots-3931",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 26 Dec 2026 15:56:06 +0000",
+      "summary": "Anyone who spends ten minutes browsing indie founder feeds has seen the same pattern: a cropped revenue screenshot, a dramatic MRR milestone, and zero way to tell if the numbers are real or edited in ",
+      "score": 5,
+      "titleZh": "为什么独立应用程序目录需要只读收入验证（而不是屏幕截图）"
+    },
+    {
+      "title": "A 5.3 MB video became a 1.3 MB upload: I pull the audio track out in the browser first",
+      "link": "https://dev.to/outfitrating/a-53-mb-video-became-a-13-mb-upload-i-pull-the-audio-track-out-in-the-browser-first-3ag9",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 25 Dec 2026 04:31:38 +0000",
-      "summary": "Most MCP servers are written by people who already know what their tools do. The tool list is assembled once, the server boots, and nobody looks at the descriptions again. That is fine until an agent ",
+      "date": "Sat, 26 Dec 2026 15:53:14 +0000",
+      "summary": "My test clip is 82 seconds long, 1080×608, 5.3 MB. The part my server actually needs is 1.3 MB. I'm building a small video translator: you drop in a video, pick a language, and get the same video back",
       "score": 5,
-      "titleZh": "How We Upgraded Our MCP Server Tool Descriptions for Glama TDQS (with Exact Before/After JSON Schema)"
+      "titleZh": "5.3 MB 的视频变成了 1.3 MB 的上传：我首先在浏览器中拉出音轨"
     }
   ]
 }
