@@ -1,249 +1,249 @@
 {
-  "updated": "2026-12-27T04:22:25.001Z",
+  "updated": "2026-12-27T16:48:23.534Z",
   "date": "2026-12-27",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "HN·AI",
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 26 Dec 2026 16:19:19 +0000",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875",
-      "score": 862,
-      "titleZh": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "score": 5,
+      "titleZh": "Animating worlds"
     },
     {
-      "title": "Ask HN: How Would AI Smell?",
-      "link": "https://news.ycombinator.com/item?id=51069669",
-      "source": "HN·AI",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Sun, 27 Dec 2026 02:48:26 +0000",
-      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Co",
-      "score": 30,
-      "titleZh": "Ask HN: How Would AI Smell?"
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "score": 5,
+      "titleZh": "A Sonnet for Another Machine"
     },
     {
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "link": "https://arxiv.org/abs/2612.39780",
-      "source": "ArXiv AI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we a",
+      "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "score": 5,
-      "titleZh": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models"
+      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
     },
     {
-      "title": "Safe Automated Research",
-      "link": "https://arxiv.org/abs/2612.39815",
-      "source": "ArXiv AI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment rese",
+      "date": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "score": 5,
-      "titleZh": "Safe Automated Research"
+      "titleZh": "An update on OpenAI’s approach to safety cases"
     },
     {
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "link": "https://arxiv.org/abs/2612.39824",
-      "source": "ArXiv AI",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for me",
+      "date": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "score": 5,
-      "titleZh": "Design and Analysis of Nano Medical Foundation Models"
+      "titleZh": "Opening an OpenAI Office in Canada"
     },
     {
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "link": "https://arxiv.org/abs/2612.39826",
-      "source": "ArXiv AI",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) report",
+      "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels"
+      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
     },
     {
-      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "link": "https://arxiv.org/abs/2612.39836",
-      "source": "ArXiv AI",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "HuggingFace",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain la",
+      "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+      "summary": "",
       "score": 5,
-      "titleZh": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves"
+      "titleZh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
     },
     {
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "link": "https://arxiv.org/abs/2612.39837",
-      "source": "ArXiv AI",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is su",
+      "date": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "score": 5,
-      "titleZh": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites"
+      "titleZh": "70 of our most helpful tips and prompts of 2026"
     },
     {
-      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-      "link": "https://arxiv.org/abs/2612.39856",
-      "source": "ArXiv AI",
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gat",
+      "date": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "score": 5,
-      "titleZh": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)"
+      "titleZh": "Introducing OpenAI Voyager"
     },
     {
-      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-      "link": "https://arxiv.org/abs/2612.39857",
-      "source": "ArXiv AI",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
       "tags": [
         "AI"
       ],
-      "date": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the c",
+      "date": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "score": 5,
-      "titleZh": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation"
+      "titleZh": "GPT-Ada helps physicists make progress on decades-old problems"
     },
     {
-      "title": "台灣同人場次與 VTuber 實用免費工具：透明 PNG 一鍵產出壓克力立牌白墨刀模、拼豆 1:1 圖紙與跑團紙立牌 PDF",
-      "link": "https://dev.to/almighty3d/tai-wan-tong-ren-chang-ci-yu-vtuber-shi-yong-mian-fei-gong-ju-tou-ming-png-jian-chan-chu-ya-ke-li-li-pai-bai-mo-dao-mo-pin-dou-11-tu-zhi-yu-pao-tuan-zhi-li-pai-pdf-21of",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 04:18:55 +0000",
-      "summary": "準備 CWT、FF 同人場次周邊或 VTuber 頻道素材時，最花時間的往往不是畫圖，而是把一張透明 PNG 轉成印刷廠和實體手作能直接用的正確規格。 我們將三個最常用的幾何運算引擎全部開源（MIT 授權，純 TypeScript 在瀏覽器本機執行，零上傳）： #FF00FF 刀模線 壓克力印刷最常被退稿的問題是白墨外露白邊，以及刀模線未封閉或底座卡槽與 3 mm 板材不合。 免費瀏覽器轉換工具（",
-      "score": 5,
-      "titleZh": "台灣同人場次與 VTuber 實用免費工具：透明 PNG 一鍵產出壓克力立牌白墨刀模、拼豆 1:1 圖紙與跑團紙立牌 PDF"
-    },
-    {
-      "title": "캐릭터 PNG 한 장으로 아크릴 스탠드 칼선(#FF00FF)·화이트 인쇄 레이어·비즈 도안을 브라우저에서 무료 생성하기",
-      "link": "https://dev.to/almighty3d/kaerigteo-png-han-jangeuro-akeuril-seutaendeu-kalseonff00ffhwaiteu-inswae-reieobijeu-doaneul-beuraujeoeseo-muryo-saengseonghagi-13kn",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 04:16:07 +0000",
-      "summary": "버튜버 굿즈나 동인 아크릴 스탠드(아크릴 키링)를 레드프린팅, 성원애드피아, 마플 등 인쇄소에 주문할 때 가장 자주 반려되는 이유는 두 가지입니다. 화이트 인쇄(백색 언더베이스) 삐져나옴: 컬러 이미지와 동일한 크기로 화이트 판을 넣으면 인쇄 미세 오차로 테두리에 흰 선이 보입니다. 보통 0.15 mm 안쪽 수축(Choke) 처리가 필요합니다. 칼선(#FF",
-      "score": 5,
-      "titleZh": "캐릭터 PNG 한 장으로 아크릴 스탠드 칼선(#FF00FF)·화이트 인쇄 레이어·비즈 도안을 브라우저에서 무료 생성하기"
-    },
-    {
-      "title": "立ち絵1枚からVRM・PNGTuber・アクスタ入稿データ（白版・カットライン）までブラウザで作る実践ガイド",
-      "link": "https://dev.to/almighty3d/li-tihui-1mei-karavrmpngtuberakusutaru-gao-detabai-ban-katutorainmadeburauzadezuo-rushi-jian-gaido-51le",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 04:15:39 +0000",
-      "summary": "VTuber活動や同人グッズ制作では、「1枚のキャラクター立ち絵」から複数のデータ形式を用意する必要がよくあります。 3D配信・VRChat用: .vrm モデル（ボーン・表情シェイプキー込み） 2D軽量配信用: 口パク・まばたき対応の PNGTuber パック（OBS / Veadotube mini 用） 同人グッズ入稿用: pixivFACTORY やアクリルグッズ印刷所向けの 白版（0.1",
-      "score": 5,
-      "titleZh": "立ち絵1枚からVRM・PNGTuber・アクスタ入稿データ（白版・カットライン）までブラウザで作る実践ガイド"
-    },
-    {
-      "title": "Chapter 27: With Cloudflare, 29 Milliseconds Became 1.6 Milliseconds",
-      "link": "https://dev.to/kawasakirpc/chapter-27-with-cloudflare-29-milliseconds-became-16-milliseconds-5h30",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 04:14:38 +0000",
-      "summary": "Part 6: Shaving Off a Millisecond An email arrived. It was from Cloudflare. Would we like to talk online sometime? Finally, it came. That was what I thought. We had been waiting for this email. We had",
-      "score": 5,
-      "titleZh": "Chapter 27: With Cloudflare, 29 Milliseconds Became 1.6 Milliseconds"
-    },
-    {
-      "title": "Self-hosted proxy subscriptions with two protocols per region: what I actually built",
-      "link": "https://dev.to/tutelaline/self-hosted-proxy-subscriptions-with-two-protocols-per-region-what-i-actually-built-1p1o",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 04:14:27 +0000",
-      "summary": "I run a small proxy-subscription service for developers and cross-border teams. This is a “here is what I built and what broke” post, not a sales pitch. I am the operator, so treat it as disclosure. T",
-      "score": 5,
-      "titleZh": "Self-hosted proxy subscriptions with two protocols per region: what I actually built"
-    },
-    {
-      "title": "Trust Is a Product Feature: 7 Principles for Building Safer Online Communities",
-      "link": "https://dev.to/mavroli/trust-is-a-product-feature-7-principles-for-building-safer-online-communities-5d0e",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 04:13:30 +0000",
-      "summary": "Trust Is a Product Feature: 7 Principles for Building Safer Online Communities Building an online community is not just about creating user accounts, adding profile pages, or allowing people to commun",
-      "score": 5,
-      "titleZh": "Trust Is a Product Feature: 7 Principles for Building Safer Online Communities"
-    },
-    {
-      "title": "263 route covers, one rule: 800 450 WebP, or it doesn't ship",
-      "link": "https://dev.to/globetrekofficial/263-route-covers-one-rule-800x450-webp-or-it-doesnt-ship-36mo",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 04:13:18 +0000",
-      "summary": "My travel site has 263 route pages, and every route has a cover image. For a long time those covers were whatever I had exported first: some 2400px JPEGs, some PNG screenshots, a few multi-megabyte or",
-      "score": 5,
-      "titleZh": "263 route covers, one rule: 800 450 WebP, or it doesn't ship"
-    },
-    {
-      "title": "Room 09 lands last in the night roster because JavaScript reorders the keys",
-      "link": "https://dev.to/onepassapps_42c45928e2170/room-09-lands-last-in-the-night-roster-because-javascript-reorders-the-keys-2p8j",
+      "title": "Random times are not random: what a scheduler test actually needs",
+      "link": "https://dev.to/ahmedinistanbul/random-times-are-not-random-what-a-scheduler-test-actually-needs-4gc6",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 27 Dec 2026 04:13:11 +0000",
-      "summary": "A fictional adult night-duty manager at a 24-hour hotel keys the night roster by room number, in the order the corridor is walked: 12, 9, A2, 10, 09. The object is built in that order and exported to ",
+      "date": "Sun, 27 Dec 2026 16:42:13 +0000",
+      "summary": "Picking a random time sounds like one line of code. Then a test fails on the last Sunday of March, and you find out that the time you generated does not exist in the timezone you generated it for. Her",
       "score": 5,
-      "titleZh": "Room 09 lands last in the night roster because JavaScript reorders the keys"
+      "titleZh": "Random times are not random: what a scheduler test actually needs"
     },
     {
-      "title": "WebRTC says connected. Why is my iPhone still silent?",
-      "link": "https://dev.to/stone_yustone/webrtc-says-connected-why-is-my-iphone-still-silent-4433",
+      "title": "My Chrome extension could give away when you browse, even without a URL",
+      "link": "https://dev.to/uday_misal/my-chrome-extension-could-give-away-when-you-browse-even-without-a-url-2gn",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 27 Dec 2026 04:12:54 +0000",
-      "summary": "Imagine scanning a QR code on a Windows PC, opening the link in Safari, and tapping Start listening. The page says “Connected.” You hear nothing. Should you reconnect, press Play, or check your AirPod",
+      "date": "Sun, 27 Dec 2026 16:41:42 +0000",
+      "summary": "How many network requests should it take to put a little “2” on a Chrome extension badge? For UniSave, my answer used to be “it depends on the cache.” Now it’s zero. I built UniSave because I’d bookma",
       "score": 5,
-      "titleZh": "WebRTC says connected. Why is my iPhone still silent?"
+      "titleZh": "My Chrome extension could give away when you browse, even without a URL"
     },
     {
-      "title": "I Built Two Offline Finance Workbenches (Etsy/Shopify Bookkeeping + US Rental Cash-Flow) — Here's the Exact 2026 Fee & Tax Math",
-      "link": "https://dev.to/clearleafkits/i-built-two-offline-finance-workbenches-etsyshopify-bookkeeping-us-rental-cash-flow-heres-30ao",
+      "title": "Protecting Large Next.js pSEO Sites with Cloudflare WAF Without Blocking Googlebot, Bingbot, or AdsBot",
+      "link": "https://dev.to/krisx88/protecting-large-nextjs-pseo-sites-with-cloudflare-waf-without-blocking-googlebot-bingbot-or-4pbm",
+      "source": "Dev.to Next.js",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 27 Dec 2026 16:41:41 +0000",
+      "summary": "Large programmatic SEO sites fail in a predictable way past 100,000 URLs. Scrapers sweep sitemaps or filter parameters, hammer uncached Next.js ISR routes, and peg origin CPU above 90%. Origin TTFB ju",
+      "score": 5,
+      "titleZh": "Protecting Large Next.js pSEO Sites with Cloudflare WAF Without Blocking Googlebot, Bingbot, or AdsBot"
+    },
+    {
+      "title": "Change the price tomorrow, keep today's bookings at today's price: a Postgres design for Supabase",
+      "link": "https://dev.to/ownstorefront/change-the-price-tomorrow-keep-todays-bookings-at-todays-price-a-postgres-design-for-supabase-e2b",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 27 Dec 2026 04:12:40 +0000",
-      "summary": "Two money questions kept coming back to me this month, and both are arithmetic almost nobody writes down correctly. A seller on Etsy and Shopify sees a $38 order and asks what the platform actually to",
+      "date": "Sun, 27 Dec 2026 16:40:12 +0000",
+      "summary": "Change a treatment's price tomorrow and every booking made today should still show today's price, deposit and currency. If a booking only stores service_id, the first menu edit quietly re-prices every",
       "score": 5,
-      "titleZh": "I Built Two Offline Finance Workbenches (Etsy/Shopify Bookkeeping + US Rental Cash-Flow) — Here's the Exact 2026 Fee & Tax Math"
+      "titleZh": "Change the price tomorrow, keep today's bookings at today's price: a Postgres design for Supabase"
+    },
+    {
+      "title": "How I Built a Free, Privacy-First PDF Toolkit Using React and TypeScript",
+      "link": "https://dev.to/omkarjadhav/how-i-built-a-free-privacy-first-pdf-toolkit-using-react-and-typescript-568a",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 27 Dec 2026 16:40:05 +0000",
+      "summary": "As a frontend developer, I wanted to build something that solves real-world problems rather than another demonstration project. That's how JugaadDocs started — a free, privacy-focused platform for doc",
+      "score": 5,
+      "titleZh": "How I Built a Free, Privacy-First PDF Toolkit Using React and TypeScript"
+    },
+    {
+      "title": "Our MCP tests passed. The real client said no",
+      "link": "https://dev.to/notoriouscanvas/our-mcp-tests-passed-the-real-client-said-no-4jm8",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 27 Dec 2026 16:38:38 +0000",
+      "summary": "We added an export tool to our MCP server and its tests passed. Then we tried it with the official TypeScript client. That's the same client, the same server and the same broken answer. The first call",
+      "score": 5,
+      "titleZh": "Our MCP tests passed. The real client said no"
+    },
+    {
+      "title": "What should Ctrl+Z do when an AI agent types too?",
+      "link": "https://dev.to/notoriouscanvas/what-should-ctrlz-do-when-an-ai-agent-types-too-5b46",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 27 Dec 2026 16:38:17 +0000",
+      "summary": "You type a word into a note. An agent adds something in front of it. You press Ctrl+Z. Our first version did the top one. It remembered that you typed 6 characters at position 5, so it removed 6 chara",
+      "score": 5,
+      "titleZh": "What should Ctrl+Z do when an AI agent types too?"
+    },
+    {
+      "title": "I built a subscription killer that isn't a subscription — one offline HTML file, no bank login",
+      "link": "https://dev.to/usersignal/i-built-a-subscription-killer-that-isnt-a-subscription-one-offline-html-file-no-bank-login-i3f",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 27 Dec 2026 16:38:04 +0000",
+      "summary": "Every subscription tracker I found wanted two things: my bank login, and a monthly fee. To stop paying for subscriptions. The irony was too much, so I built the opposite. SubClear is a single HTML fil",
+      "score": 5,
+      "titleZh": "I built a subscription killer that isn't a subscription — one offline HTML file, no bank login"
+    },
+    {
+      "title": "Your timeout is measuring the wrong clock",
+      "link": "https://dev.to/notoriouscanvas/your-timeout-is-measuring-the-wrong-clock-2hf6",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 27 Dec 2026 16:37:51 +0000",
+      "summary": "We had a two second limit on a job that takes about a quarter of a second. On a busy computer it still failed, and it told people to make their code simpler. There was nothing wrong with their code. T",
+      "score": 5,
+      "titleZh": "Your timeout is measuring the wrong clock"
+    },
+    {
+      "title": "Catch Accidental noindex Rules Before Your Website Goes Live",
+      "link": "https://dev.to/digitalwithnoman/catch-accidental-noindex-rules-before-your-website-goes-live-2mj6",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sun, 27 Dec 2026 16:37:38 +0000",
+      "summary": "A release can pass engineering QA while making important pages unavailable to search engines. One mistake is carrying a staging site's noindex directive into production. Here's a small verification wo",
+      "score": 5,
+      "titleZh": "Catch Accidental noindex Rules Before Your Website Goes Live"
     }
   ]
 }
