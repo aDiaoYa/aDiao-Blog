@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T16:48:23.534Z",
-  "date": "2026-12-27",
+  "updated": "2026-12-28T04:50:10.585Z",
+  "date": "2026-12-28",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
@@ -27,7 +27,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "score": 5,
-      "titleZh": "A Sonnet for Another Machine"
+      "titleZh": "另一台机器的十四行诗"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -51,7 +51,7 @@
       "date": "Tue, 22 Dec 2026 12:00:00 GMT",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "score": 5,
-      "titleZh": "An update on OpenAI’s approach to safety cases"
+      "titleZh": "OpenAI 安全案例方法的更新"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -75,7 +75,7 @@
       "date": "Mon, 21 Dec 2026 18:12:39 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
     },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -99,7 +99,7 @@
       "date": "Mon, 21 Dec 2026 16:00:00 +0000",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "score": 5,
-      "titleZh": "70 of our most helpful tips and prompts of 2026"
+      "titleZh": "2026 年 70 条最有用的提示和提示"
     },
     {
       "title": "Introducing OpenAI Voyager",
@@ -123,127 +123,127 @@
       "date": "Mon, 21 Dec 2026 06:00:00 GMT",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "score": 5,
-      "titleZh": "GPT-Ada helps physicists make progress on decades-old problems"
+      "titleZh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展"
     },
     {
-      "title": "Random times are not random: what a scheduler test actually needs",
-      "link": "https://dev.to/ahmedinistanbul/random-times-are-not-random-what-a-scheduler-test-actually-needs-4gc6",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 16:42:13 +0000",
-      "summary": "Picking a random time sounds like one line of code. Then a test fails on the last Sunday of March, and you find out that the time you generated does not exist in the timezone you generated it for. Her",
-      "score": 5,
-      "titleZh": "Random times are not random: what a scheduler test actually needs"
-    },
-    {
-      "title": "My Chrome extension could give away when you browse, even without a URL",
-      "link": "https://dev.to/uday_misal/my-chrome-extension-could-give-away-when-you-browse-even-without-a-url-2gn",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 16:41:42 +0000",
-      "summary": "How many network requests should it take to put a little “2” on a Chrome extension badge? For UniSave, my answer used to be “it depends on the cache.” Now it’s zero. I built UniSave because I’d bookma",
-      "score": 5,
-      "titleZh": "My Chrome extension could give away when you browse, even without a URL"
-    },
-    {
-      "title": "Protecting Large Next.js pSEO Sites with Cloudflare WAF Without Blocking Googlebot, Bingbot, or AdsBot",
-      "link": "https://dev.to/krisx88/protecting-large-nextjs-pseo-sites-with-cloudflare-waf-without-blocking-googlebot-bingbot-or-4pbm",
-      "source": "Dev.to Next.js",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 16:41:41 +0000",
-      "summary": "Large programmatic SEO sites fail in a predictable way past 100,000 URLs. Scrapers sweep sitemaps or filter parameters, hammer uncached Next.js ISR routes, and peg origin CPU above 90%. Origin TTFB ju",
-      "score": 5,
-      "titleZh": "Protecting Large Next.js pSEO Sites with Cloudflare WAF Without Blocking Googlebot, Bingbot, or AdsBot"
-    },
-    {
-      "title": "Change the price tomorrow, keep today's bookings at today's price: a Postgres design for Supabase",
-      "link": "https://dev.to/ownstorefront/change-the-price-tomorrow-keep-todays-bookings-at-todays-price-a-postgres-design-for-supabase-e2b",
+      "title": "Shopify expiring offline tokens 1 January 2027: fix it",
+      "link": "https://dev.to/israr-kundi/shopify-expiring-offline-tokens-1-january-2027-fix-it-ne1",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 27 Dec 2026 16:40:12 +0000",
-      "summary": "Change a treatment's price tomorrow and every booking made today should still show today's price, deposit and currency. If a booking only stores service_id, the first menu edit quietly re-prices every",
+      "date": "Mon, 28 Dec 2026 04:49:24 +0000",
+      "summary": "If you run a public Shopify app, check the Shopify expiring offline tokens 1 January 2027 deadline now. Shopify says public apps that still use non-expiring offline access tokens will be delisted from",
       "score": 5,
-      "titleZh": "Change the price tomorrow, keep today's bookings at today's price: a Postgres design for Supabase"
+      "titleZh": "Shopify expiring offline tokens 1 January 2027: fix it"
     },
     {
-      "title": "How I Built a Free, Privacy-First PDF Toolkit Using React and TypeScript",
-      "link": "https://dev.to/omkarjadhav/how-i-built-a-free-privacy-first-pdf-toolkit-using-react-and-typescript-568a",
+      "title": "Why I Built 36 Zero-Backend Browser Utilities in Pure Static HTML & JS",
+      "link": "https://dev.to/jsun/why-i-built-36-zero-backend-browser-utilities-in-pure-static-html-js-4kbe",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 28 Dec 2026 04:48:40 +0000",
+      "summary": "Every time I needed to decode a JWT, format a JSON payload, check a chmod permission, or estimate LLM token costs, I kept landing on bloated utility sites loaded with popups, cookie walls, or server-s",
+      "score": 5,
+      "titleZh": "为什么我用纯静态 HTML 和 JS 构建 36 个零后端浏览器实用程序"
+    },
+    {
+      "title": "Dev News Digest: 28 Dec 2026, 06:00",
+      "link": "https://dev.to/magnus_ferm/dev-news-digest-28-dec-2026-0600-3ifd",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 28 Dec 2026 04:48:16 +0000",
+      "summary": "A quick roundup of AI and developer news since the last digest. A formal Riemann hypothesis proof becomes training data for smaller models: Researchers mined the 17-million-line Lean library for 8,058",
+      "score": 5,
+      "titleZh": "Dev News Digest: 28 Dec 2026, 06:00"
+    },
+    {
+      "title": "VELA: a clinical-modern med spa template with a lamp that follows your cursor",
+      "link": "https://dev.to/egiesem99/vela-a-clinical-modern-med-spa-template-with-a-lamp-that-follows-your-cursor-4k76",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 28 Dec 2026 04:48:08 +0000",
+      "summary": "Most med spa websites land on one of two looks: warm beige serif editorial, or a purple-gradient clinic template. When I started designing VELA, the brief to myself was simple — make a clinic site tha",
+      "score": 5,
+      "titleZh": "VELA：临床现代医疗水疗模板，带有跟随光标的灯"
+    },
+    {
+      "title": "How many of the top 500 sites block AI search crawlers in robots.txt?",
+      "link": "https://dev.to/rankcli/how-many-of-the-top-500-sites-block-ai-search-crawlers-in-robotstxt-49gl",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 28 Dec 2026 04:47:04 +0000",
+      "summary": "Measured on 2026-12-28. The raw results are in a CSV you can download, and the method is below so you can repeat it. AI companies run two kinds of crawlers. Training crawlers, such as GPTBot and Claud",
+      "score": 5,
+      "titleZh": "How many of the top 500 sites block AI search crawlers in robots.txt?"
+    },
+    {
+      "title": "Firestore documents kept leaking as any, so I built a type-safe ODM with Standard Schema validation",
+      "link": "https://dev.to/blueheart0/firestore-documents-kept-leaking-as-any-so-i-built-a-type-safe-odm-with-standard-schema-validation-4b7o",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 27 Dec 2026 16:40:05 +0000",
-      "summary": "As a frontend developer, I wanted to build something that solves real-world problems rather than another demonstration project. That's how JugaadDocs started — a free, privacy-focused platform for doc",
+      "date": "Mon, 28 Dec 2026 04:46:37 +0000",
+      "summary": "If you use Firestore from TypeScript, a familiar pile of code accumulates. Documents come back as DocumentData, you cast them to your type and hope, you write one converter for the Admin SDK and anoth",
       "score": 5,
-      "titleZh": "How I Built a Free, Privacy-First PDF Toolkit Using React and TypeScript"
+      "titleZh": "Firestore 文档不断泄漏，因此我构建了一个具有标准架构验证的类型安全 ODM"
     },
     {
-      "title": "Our MCP tests passed. The real client said no",
-      "link": "https://dev.to/notoriouscanvas/our-mcp-tests-passed-the-real-client-said-no-4jm8",
+      "title": "Drawing a dental chart is easy — FDI/Universal numbering and 3D are not: introducing teeth-graph",
+      "link": "https://dev.to/blueheart0/drawing-a-dental-chart-is-easy-fdiuniversal-numbering-and-3d-are-not-introducing-teeth-graph-2574",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 27 Dec 2026 16:38:38 +0000",
-      "summary": "We added an export tool to our MCP server and its tests passed. Then we tried it with the official TypeScript client. That's the same client, the same server and the same broken answer. The first call",
+      "date": "Mon, 28 Dec 2026 04:45:15 +0000",
+      "summary": "If you have ever built a dental UI, you probably ran into the same surprise I did: drawing teeth on screen is the easy part. The hard part is agreeing on which tooth you are talking about. ISO 3950 no",
       "score": 5,
-      "titleZh": "Our MCP tests passed. The real client said no"
+      "titleZh": "Drawing a dental chart is easy — FDI/Universal numbering and 3D are not: introducing teeth-graph"
     },
     {
-      "title": "What should Ctrl+Z do when an AI agent types too?",
-      "link": "https://dev.to/notoriouscanvas/what-should-ctrlz-do-when-an-ai-agent-types-too-5b46",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 16:38:17 +0000",
-      "summary": "You type a word into a note. An agent adds something in front of it. You press Ctrl+Z. Our first version did the top one. It remembered that you typed 6 characters at position 5, so it removed 6 chara",
-      "score": 5,
-      "titleZh": "What should Ctrl+Z do when an AI agent types too?"
-    },
-    {
-      "title": "I built a subscription killer that isn't a subscription — one offline HTML file, no bank login",
-      "link": "https://dev.to/usersignal/i-built-a-subscription-killer-that-isnt-a-subscription-one-offline-html-file-no-bank-login-i3f",
+      "title": "Why Developers Are Rewriting Software in Rust — And When It Actually Makes Sense",
+      "link": "https://dev.to/jamessullivan123123/why-developers-are-rewriting-software-in-rust-and-when-it-actually-makes-sense-b4g",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 27 Dec 2026 16:38:04 +0000",
-      "summary": "Every subscription tracker I found wanted two things: my bank login, and a monthly fee. To stop paying for subscriptions. The irony was too much, so I built the opposite. SubClear is a single HTML fil",
+      "date": "Mon, 28 Dec 2026 04:44:48 +0000",
+      "summary": "Over the past few years, Rust has become an increasingly attractive programming language for developers looking to build faster, safer, and more reliable software. But is rewriting everything really a",
       "score": 5,
-      "titleZh": "I built a subscription killer that isn't a subscription — one offline HTML file, no bank login"
+      "titleZh": "为什么开发人员要用 Rust 重写软件——以及它何时真正有意义"
     },
     {
-      "title": "Your timeout is measuring the wrong clock",
-      "link": "https://dev.to/notoriouscanvas/your-timeout-is-measuring-the-wrong-clock-2hf6",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sun, 27 Dec 2026 16:37:51 +0000",
-      "summary": "We had a two second limit on a job that takes about a quarter of a second. On a busy computer it still failed, and it told people to make their code simpler. There was nothing wrong with their code. T",
-      "score": 5,
-      "titleZh": "Your timeout is measuring the wrong clock"
-    },
-    {
-      "title": "Catch Accidental noindex Rules Before Your Website Goes Live",
-      "link": "https://dev.to/digitalwithnoman/catch-accidental-noindex-rules-before-your-website-goes-live-2mj6",
+      "title": "Pick the scraper that matches the fields you actually need",
+      "link": "https://dev.to/autoscrape/pick-the-scraper-that-matches-the-fields-you-actually-need-aap",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Sun, 27 Dec 2026 16:37:38 +0000",
-      "summary": "A release can pass engineering QA while making important pages unavailable to search engines. One mistake is carrying a staging site's noindex directive into production. Here's a small verification wo",
+      "date": "Mon, 28 Dec 2026 04:43:27 +0000",
+      "summary": "If you were about to clone a repo and wire up Selenium or BeautifulSoup, pause and list the fields first. Autoscrape's guide on how to choose a web scraping tool starts with that test: name the data y",
       "score": 5,
-      "titleZh": "Catch Accidental noindex Rules Before Your Website Goes Live"
+      "titleZh": "Pick the scraper that matches the fields you actually need"
+    },
+    {
+      "title": "Testing an AI mediator for false agreement",
+      "link": "https://dev.to/immobilesmile70/testing-an-ai-mediator-for-false-agreement-4o8",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 28 Dec 2026 04:43:01 +0000",
+      "summary": "When building PAKKA?, one of the most interesting edge cases is when an AI mistakes missing information for confirmation. Consider three versions of a freelance agreement that all specify ₹15,000 and ",
+      "score": 5,
+      "titleZh": "测试人工智能调解器是否存在虚假协议"
     }
   ]
 }
