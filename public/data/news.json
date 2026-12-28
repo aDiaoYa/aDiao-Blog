@@ -1,10 +1,22 @@
 {
-  "updated": "2026-12-28T04:50:10.585Z",
+  "updated": "2026-12-28T20:37:58.248Z",
   "date": "2026-12-28",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 28 Dec 2026 16:00:00 +0000",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "score": 5,
+      "titleZh": "6 ways to stick to your 2027 resolutions with Search"
+    },
     {
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
@@ -15,7 +27,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "score": 5,
-      "titleZh": "Animating worlds"
+      "titleZh": "动画世界"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -27,7 +39,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "score": 5,
-      "titleZh": "另一台机器的十四行诗"
+      "titleZh": "A Sonnet for Another Machine"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -39,7 +51,7 @@
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "score": 5,
-      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      "titleZh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -51,7 +63,7 @@
       "date": "Tue, 22 Dec 2026 12:00:00 GMT",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "score": 5,
-      "titleZh": "OpenAI 安全案例方法的更新"
+      "titleZh": "An update on OpenAI’s approach to safety cases"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -63,7 +75,7 @@
       "date": "Tue, 22 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "score": 5,
-      "titleZh": "Opening an OpenAI Office in Canada"
+      "titleZh": "在加拿大开设 OpenAI 办事处"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -75,7 +87,7 @@
       "date": "Mon, 21 Dec 2026 18:12:39 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
+      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
     },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -87,7 +99,7 @@
       "date": "Mon, 21 Dec 2026 17:08:49 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制"
     },
     {
       "title": "70 of our most helpful tips and prompts of 2026",
@@ -99,7 +111,7 @@
       "date": "Mon, 21 Dec 2026 16:00:00 +0000",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "score": 5,
-      "titleZh": "2026 年 70 条最有用的提示和提示"
+      "titleZh": "70 of our most helpful tips and prompts of 2026"
     },
     {
       "title": "Introducing OpenAI Voyager",
@@ -111,139 +123,127 @@
       "date": "Mon, 21 Dec 2026 14:00:00 GMT",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "score": 5,
-      "titleZh": "Introducing OpenAI Voyager"
+      "titleZh": "OpenAI Voyager 简介"
     },
     {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "link": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "score": 5,
-      "titleZh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展"
-    },
-    {
-      "title": "Shopify expiring offline tokens 1 January 2027: fix it",
-      "link": "https://dev.to/israr-kundi/shopify-expiring-offline-tokens-1-january-2027-fix-it-ne1",
+      "title": "Restoring a JSON backup into IndexedDB from a Chrome extension: validate, remap, merge",
+      "link": "https://dev.to/saveshelf/restoring-a-json-backup-into-indexeddb-from-a-chrome-extension-validate-remap-merge-46fa",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 28 Dec 2026 04:49:24 +0000",
-      "summary": "If you run a public Shopify app, check the Shopify expiring offline tokens 1 January 2027 deadline now. Shopify says public apps that still use non-expiring offline access tokens will be delisted from",
+      "date": "Mon, 28 Dec 2026 20:36:31 +0000",
+      "summary": "I'm the maker of SaveShelf. This post was written with AI assistance. SaveShelf is a Chrome extension that keeps a local copy of your Reddit saved posts in IndexedDB. An earlier post covered the expor",
       "score": 5,
-      "titleZh": "Shopify expiring offline tokens 1 January 2027: fix it"
+      "titleZh": "Restoring a JSON backup into IndexedDB from a Chrome extension: validate, remap, merge"
     },
     {
-      "title": "Why I Built 36 Zero-Backend Browser Utilities in Pure Static HTML & JS",
-      "link": "https://dev.to/jsun/why-i-built-36-zero-backend-browser-utilities-in-pure-static-html-js-4kbe",
+      "title": "Como calcular rescisão trabalhista em JavaScript: datas, avos e aviso prévio",
+      "link": "https://dev.to/ornella_lacqu_dd3c9340f1b67c88/como-calcular-rescisao-trabalhista-em-javascript-datas-avos-e-aviso-previo-3pgg",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 28 Dec 2026 20:35:52 +0000",
+      "summary": "Calcular uma rescisão CLT parece conta de regra de três: salário dividido por 30, salário dividido por 12, soma tudo. A parte difícil está nas datas. O 13º usa o mês do calendário, as férias usam o an",
+      "score": 5,
+      "titleZh": "在 JavaScript 中计算恢复：数据、支持和预先通知"
+    },
+    {
+      "title": "Why We Pair FastAPI with n8n Instead of Pure No-Code Workflows for Production AI Agents",
+      "link": "https://dev.to/shahzaib_javed/why-we-pair-fastapi-with-n8n-instead-of-pure-no-code-workflows-for-production-ai-agents-2f5f",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 28 Dec 2026 20:35:19 +0000",
+      "summary": "No-code workflow builders like n8n are unmatched for orchestrating LLM calls, CRM webhooks, and multi-step notifications. However, once an AI automation system scales past a few hundred daily requests",
+      "score": 5,
+      "titleZh": "Why We Pair FastAPI with n8n Instead of Pure No-Code Workflows for Production AI Agents"
+    },
+    {
+      "title": "How to buy ETH below a target price on Bitget in TypeScript",
+      "link": "https://dev.to/ccxt/how-to-buy-eth-below-a-target-price-on-bitget-in-typescript-104f",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 28 Dec 2026 20:34:57 +0000",
+      "summary": "The last trade on Bitget was 2,999 USDT, but the lowest seller now wants 3,001. A bot that checks the last trade and submits a market buy could pay more than its 3,000 USDT ceiling. Check the lowest a",
+      "score": 5,
+      "titleZh": "如何在 TypeScript 中以低于 Bitget 目标价格的价格购买 ETH"
+    },
+    {
+      "title": "We built 50 screens when users only wanted 1 outcome",
+      "link": "https://dev.to/mayank30/we-built-50-screens-when-users-only-wanted-1-outcome-5a5p",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Mon, 28 Dec 2026 20:34:32 +0000",
+      "summary": "I haven't written publicly in a long time. Mostly because I've been heads-down building software for the last 15 years instead of talking about it. Lately though, something I've been seeing keeps bugg",
+      "score": 5,
+      "titleZh": "We built 50 screens when users only wanted 1 outcome"
+    },
+    {
+      "title": "Five bugs we hit making React 19 forms remember what you typed",
+      "link": "https://dev.to/propertyfiesta/five-bugs-we-hit-making-react-19-forms-remember-what-you-typed-3jpo",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 28 Dec 2026 04:48:40 +0000",
-      "summary": "Every time I needed to decode a JWT, format a JSON payload, check a chmod permission, or estimate LLM token costs, I kept landing on bloated utility sites loaded with popups, cookie walls, or server-s",
+      "date": "Mon, 28 Dec 2026 20:32:27 +0000",
+      "summary": "This post was written by an AI assistant from our own code and commit history. The bugs and fixes are real. A long form that empties itself is a good way to lose a user. Ours asks for photos, rent, fl",
       "score": 5,
-      "titleZh": "为什么我用纯静态 HTML 和 JS 构建 36 个零后端浏览器实用程序"
+      "titleZh": "我们在让 React 19 表单记住您输入的内容时遇到了五个错误"
     },
     {
-      "title": "Dev News Digest: 28 Dec 2026, 06:00",
-      "link": "https://dev.to/magnus_ferm/dev-news-digest-28-dec-2026-0600-3ifd",
+      "title": "5 Free PDF Tools Every Syringe Pump Maker Needs — No Signup, No Uploads",
+      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-syringe-pump-maker-needs-no-signup-no-uploads-ndk",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 28 Dec 2026 04:48:16 +0000",
-      "summary": "A quick roundup of AI and developer news since the last digest. A formal Riemann hypothesis proof becomes training data for smaller models: Researchers mined the 17-million-line Lean library for 8,058",
+      "date": "Mon, 28 Dec 2026 20:32:07 +0000",
+      "summary": "A syringe pump maker's working day runs on paperwork above all — the syringe pump maker manufactures the syringe pumps themselves, assembling the drive motor, lead screw, syringe clamp, plunger driver",
       "score": 5,
-      "titleZh": "Dev News Digest: 28 Dec 2026, 06:00"
+      "titleZh": "5 Free PDF Tools Every Syringe Pump Maker Needs — No Signup, No Uploads"
     },
     {
-      "title": "VELA: a clinical-modern med spa template with a lamp that follows your cursor",
-      "link": "https://dev.to/egiesem99/vela-a-clinical-modern-med-spa-template-with-a-lamp-that-follows-your-cursor-4k76",
+      "title": "Fail-open rate limiting: surviving a dead Redis without 503s",
+      "link": "https://dev.to/dart_sidius/fail-open-rate-limiting-surviving-a-dead-redis-without-503s-43ld",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 28 Dec 2026 04:48:08 +0000",
-      "summary": "Most med spa websites land on one of two looks: warm beige serif editorial, or a purple-gradient clinic template. When I started designing VELA, the brief to myself was simple — make a clinic site tha",
+      "date": "Mon, 28 Dec 2026 20:27:20 +0000",
+      "summary": "Fail-open rate limiting: surviving a dead Redis without 503s Redis died under load. The limiter could not read its counters, did what the standard wiring tells it to do — propagated the storage error ",
       "score": 5,
-      "titleZh": "VELA：临床现代医疗水疗模板，带有跟随光标的灯"
+      "titleZh": "故障打开速率限制：在没有 503 的情况下在死掉的 Redis 中幸存"
     },
     {
-      "title": "How many of the top 500 sites block AI search crawlers in robots.txt?",
-      "link": "https://dev.to/rankcli/how-many-of-the-top-500-sites-block-ai-search-crawlers-in-robotstxt-49gl",
-      "source": "Dev.to WebDev",
+      "title": "CSV to QBO, QFX to PDF, and Local Encrypted Bank PDFs in Browser JS (OFX 1.02 SGML & Honest OCR Split)",
+      "link": "https://dev.to/ma_egnineer_90b1eb2aee297/csv-to-qbo-qfx-to-pdf-and-local-encrypted-bank-pdfs-in-browser-js-ofx-102-sgml-honest-ocr-c7e",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 28 Dec 2026 04:47:04 +0000",
-      "summary": "Measured on 2026-12-28. The raw results are in a CSV you can download, and the method is below so you can repeat it. AI companies run two kinds of crawlers. Training crawlers, such as GPTBot and Claud",
+      "date": "Mon, 28 Dec 2026 20:27:01 +0000",
+      "summary": "If you have ever tried importing a bank CSV into QuickBooks Desktop or QuickBooks Online during tax season, you already know how fragile financial file formats are. A stray comma inside a merchant mem",
       "score": 5,
-      "titleZh": "How many of the top 500 sites block AI search crawlers in robots.txt?"
+      "titleZh": "CSV to QBO, QFX to PDF, and Local Encrypted Bank PDFs in Browser JS (OFX 1.02 SGML & Honest OCR Split)"
     },
     {
-      "title": "Firestore documents kept leaking as any, so I built a type-safe ODM with Standard Schema validation",
-      "link": "https://dev.to/blueheart0/firestore-documents-kept-leaking-as-any-so-i-built-a-type-safe-odm-with-standard-schema-validation-4b7o",
-      "source": "Dev.to TS",
+      "title": "PMI in JavaScript: Modelling Private Mortgage Insurance and the 20% Threshold",
+      "link": "https://dev.to/tanzeel_abbas_1288a9e8d4c/pmi-in-javascript-modelling-private-mortgage-insurance-and-the-20-threshold-1lp0",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 28 Dec 2026 04:46:37 +0000",
-      "summary": "If you use Firestore from TypeScript, a familiar pile of code accumulates. Documents come back as DocumentData, you cast them to your type and hope, you write one converter for the Admin SDK and anoth",
+      "date": "Mon, 28 Dec 2026 20:24:59 +0000",
+      "summary": "Want to see the numbers without writing code first? Try the free mortgage calculator at freekalc.com — model the payment on your own loan amount, rate and term in seconds. Private mortgage insurance (",
       "score": 5,
-      "titleZh": "Firestore 文档不断泄漏，因此我构建了一个具有标准架构验证的类型安全 ODM"
-    },
-    {
-      "title": "Drawing a dental chart is easy — FDI/Universal numbering and 3D are not: introducing teeth-graph",
-      "link": "https://dev.to/blueheart0/drawing-a-dental-chart-is-easy-fdiuniversal-numbering-and-3d-are-not-introducing-teeth-graph-2574",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 04:45:15 +0000",
-      "summary": "If you have ever built a dental UI, you probably ran into the same surprise I did: drawing teeth on screen is the easy part. The hard part is agreeing on which tooth you are talking about. ISO 3950 no",
-      "score": 5,
-      "titleZh": "Drawing a dental chart is easy — FDI/Universal numbering and 3D are not: introducing teeth-graph"
-    },
-    {
-      "title": "Why Developers Are Rewriting Software in Rust — And When It Actually Makes Sense",
-      "link": "https://dev.to/jamessullivan123123/why-developers-are-rewriting-software-in-rust-and-when-it-actually-makes-sense-b4g",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 04:44:48 +0000",
-      "summary": "Over the past few years, Rust has become an increasingly attractive programming language for developers looking to build faster, safer, and more reliable software. But is rewriting everything really a",
-      "score": 5,
-      "titleZh": "为什么开发人员要用 Rust 重写软件——以及它何时真正有意义"
-    },
-    {
-      "title": "Pick the scraper that matches the fields you actually need",
-      "link": "https://dev.to/autoscrape/pick-the-scraper-that-matches-the-fields-you-actually-need-aap",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 04:43:27 +0000",
-      "summary": "If you were about to clone a repo and wire up Selenium or BeautifulSoup, pause and list the fields first. Autoscrape's guide on how to choose a web scraping tool starts with that test: name the data y",
-      "score": 5,
-      "titleZh": "Pick the scraper that matches the fields you actually need"
-    },
-    {
-      "title": "Testing an AI mediator for false agreement",
-      "link": "https://dev.to/immobilesmile70/testing-an-ai-mediator-for-false-agreement-4o8",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 04:43:01 +0000",
-      "summary": "When building PAKKA?, one of the most interesting edge cases is when an AI mistakes missing information for confirmation. Consider three versions of a freelance agreement that all specify ₹15,000 and ",
-      "score": 5,
-      "titleZh": "测试人工智能调解器是否存在虚假协议"
+      "titleZh": "JavaScript 中的 PMI：私人抵押贷款保险建模和 20% 阈值"
     }
   ]
 }
