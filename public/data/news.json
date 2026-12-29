@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T20:37:58.248Z",
-  "date": "2026-12-28",
+  "updated": "2026-12-29T05:56:59.011Z",
+  "date": "2026-12-29",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
@@ -27,7 +27,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "score": 5,
-      "titleZh": "动画世界"
+      "titleZh": "Animating worlds"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -51,7 +51,7 @@
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "score": 5,
-      "titleZh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
+      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -75,7 +75,7 @@
       "date": "Tue, 22 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "score": 5,
-      "titleZh": "在加拿大开设 OpenAI 办事处"
+      "titleZh": "Opening an OpenAI Office in Canada"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -99,7 +99,7 @@
       "date": "Mon, 21 Dec 2026 17:08:49 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制"
+      "titleZh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
     },
     {
       "title": "70 of our most helpful tips and prompts of 2026",
@@ -123,127 +123,127 @@
       "date": "Mon, 21 Dec 2026 14:00:00 GMT",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "score": 5,
-      "titleZh": "OpenAI Voyager 简介"
+      "titleZh": "Introducing OpenAI Voyager"
     },
     {
-      "title": "Restoring a JSON backup into IndexedDB from a Chrome extension: validate, remap, merge",
-      "link": "https://dev.to/saveshelf/restoring-a-json-backup-into-indexeddb-from-a-chrome-extension-validate-remap-merge-46fa",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 20:36:31 +0000",
-      "summary": "I'm the maker of SaveShelf. This post was written with AI assistance. SaveShelf is a Chrome extension that keeps a local copy of your Reddit saved posts in IndexedDB. An earlier post covered the expor",
-      "score": 5,
-      "titleZh": "Restoring a JSON backup into IndexedDB from a Chrome extension: validate, remap, merge"
-    },
-    {
-      "title": "Como calcular rescisão trabalhista em JavaScript: datas, avos e aviso prévio",
-      "link": "https://dev.to/ornella_lacqu_dd3c9340f1b67c88/como-calcular-rescisao-trabalhista-em-javascript-datas-avos-e-aviso-previo-3pgg",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 20:35:52 +0000",
-      "summary": "Calcular uma rescisão CLT parece conta de regra de três: salário dividido por 30, salário dividido por 12, soma tudo. A parte difícil está nas datas. O 13º usa o mês do calendário, as férias usam o an",
-      "score": 5,
-      "titleZh": "在 JavaScript 中计算恢复：数据、支持和预先通知"
-    },
-    {
-      "title": "Why We Pair FastAPI with n8n Instead of Pure No-Code Workflows for Production AI Agents",
-      "link": "https://dev.to/shahzaib_javed/why-we-pair-fastapi-with-n8n-instead-of-pure-no-code-workflows-for-production-ai-agents-2f5f",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 20:35:19 +0000",
-      "summary": "No-code workflow builders like n8n are unmatched for orchestrating LLM calls, CRM webhooks, and multi-step notifications. However, once an AI automation system scales past a few hundred daily requests",
-      "score": 5,
-      "titleZh": "Why We Pair FastAPI with n8n Instead of Pure No-Code Workflows for Production AI Agents"
-    },
-    {
-      "title": "How to buy ETH below a target price on Bitget in TypeScript",
-      "link": "https://dev.to/ccxt/how-to-buy-eth-below-a-target-price-on-bitget-in-typescript-104f",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 20:34:57 +0000",
-      "summary": "The last trade on Bitget was 2,999 USDT, but the lowest seller now wants 3,001. A bot that checks the last trade and submits a market buy could pay more than its 3,000 USDT ceiling. Check the lowest a",
-      "score": 5,
-      "titleZh": "如何在 TypeScript 中以低于 Bitget 目标价格的价格购买 ETH"
-    },
-    {
-      "title": "We built 50 screens when users only wanted 1 outcome",
-      "link": "https://dev.to/mayank30/we-built-50-screens-when-users-only-wanted-1-outcome-5a5p",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 20:34:32 +0000",
-      "summary": "I haven't written publicly in a long time. Mostly because I've been heads-down building software for the last 15 years instead of talking about it. Lately though, something I've been seeing keeps bugg",
-      "score": 5,
-      "titleZh": "We built 50 screens when users only wanted 1 outcome"
-    },
-    {
-      "title": "Five bugs we hit making React 19 forms remember what you typed",
-      "link": "https://dev.to/propertyfiesta/five-bugs-we-hit-making-react-19-forms-remember-what-you-typed-3jpo",
+      "title": "An AFR column is missing a field: store its scale, too",
+      "link": "https://dev.to/zhiwei_224e5e15600342dc0b/an-afr-column-is-missing-a-field-store-its-scale-too-1gh6",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 28 Dec 2026 20:32:27 +0000",
-      "summary": "This post was written by an AI assistant from our own code and commit history. The bugs and fixes are real. A long form that empties itself is a good way to lose a user. Ours asks for photos, rent, fl",
+      "date": "Tue, 29 Dec 2026 05:55:33 +0000",
+      "summary": "Convert lambda to AFR by multiplying by the stoichiometric reference for the scale you want to show. To recover lambda from a logged AFR value, divide by the reference that the logger actually used. T",
       "score": 5,
-      "titleZh": "我们在让 React 19 表单记住您输入的内容时遇到了五个错误"
+      "titleZh": "An AFR column is missing a field: store its scale, too"
     },
     {
-      "title": "5 Free PDF Tools Every Syringe Pump Maker Needs — No Signup, No Uploads",
-      "link": "https://dev.to/shahzaib11/5-free-pdf-tools-every-syringe-pump-maker-needs-no-signup-no-uploads-ndk",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 20:32:07 +0000",
-      "summary": "A syringe pump maker's working day runs on paperwork above all — the syringe pump maker manufactures the syringe pumps themselves, assembling the drive motor, lead screw, syringe clamp, plunger driver",
-      "score": 5,
-      "titleZh": "5 Free PDF Tools Every Syringe Pump Maker Needs — No Signup, No Uploads"
-    },
-    {
-      "title": "Fail-open rate limiting: surviving a dead Redis without 503s",
-      "link": "https://dev.to/dart_sidius/fail-open-rate-limiting-surviving-a-dead-redis-without-503s-43ld",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Mon, 28 Dec 2026 20:27:20 +0000",
-      "summary": "Fail-open rate limiting: surviving a dead Redis without 503s Redis died under load. The limiter could not read its counters, did what the standard wiring tells it to do — propagated the storage error ",
-      "score": 5,
-      "titleZh": "故障打开速率限制：在没有 503 的情况下在死掉的 Redis 中幸存"
-    },
-    {
-      "title": "CSV to QBO, QFX to PDF, and Local Encrypted Bank PDFs in Browser JS (OFX 1.02 SGML & Honest OCR Split)",
-      "link": "https://dev.to/ma_egnineer_90b1eb2aee297/csv-to-qbo-qfx-to-pdf-and-local-encrypted-bank-pdfs-in-browser-js-ofx-102-sgml-honest-ocr-c7e",
+      "title": "A 112-page PDF planner with 2,810 working internal links — built in the browser with pdf-lib",
+      "link": "https://dev.to/kneb3/a-112-page-pdf-planner-with-2810-working-internal-links-built-in-the-browser-with-pdf-lib-585m",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 28 Dec 2026 20:27:01 +0000",
-      "summary": "If you have ever tried importing a bank CSV into QuickBooks Desktop or QuickBooks Online during tax season, you already know how fragile financial file formats are. A stray comma inside a merchant mem",
+      "date": "Tue, 29 Dec 2026 05:53:19 +0000",
+      "summary": "I wanted a 2027 planner for GoodNotes, Notability and Samsung Notes that actually navigates: tap a tab, tap a month, tap a date, land on that week. Every planner I bought was a flat PDF with bookmarks",
       "score": 5,
-      "titleZh": "CSV to QBO, QFX to PDF, and Local Encrypted Bank PDFs in Browser JS (OFX 1.02 SGML & Honest OCR Split)"
+      "titleZh": "A 112-page PDF planner with 2,810 working internal links — built in the browser with pdf-lib"
     },
     {
-      "title": "PMI in JavaScript: Modelling Private Mortgage Insurance and the 20% Threshold",
-      "link": "https://dev.to/tanzeel_abbas_1288a9e8d4c/pmi-in-javascript-modelling-private-mortgage-insurance-and-the-20-threshold-1lp0",
+      "title": "Cloudflare Workers cron triggers: running a 688-request collection job without saving bad data",
+      "link": "https://dev.to/coinpopbit/cloudflare-workers-cron-triggers-running-a-688-request-collection-job-without-saving-bad-data-2el8",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Mon, 28 Dec 2026 20:24:59 +0000",
-      "summary": "Want to see the numbers without writing code first? Try the free mortgage calculator at freekalc.com — model the payment on your own loan amount, rate and term in seconds. Private mortgage insurance (",
+      "date": "Tue, 29 Dec 2026 05:53:15 +0000",
+      "summary": "A Cloudflare Workers cron job gets 15 minutes of wall-clock time per invocation. That sounds like plenty until the job makes several hundred outside requests, because a service that starts timing out ",
       "score": 5,
-      "titleZh": "JavaScript 中的 PMI：私人抵押贷款保险建模和 20% 阈值"
+      "titleZh": "Cloudflare Workers cron triggers: running a 688-request collection job without saving bad data"
+    },
+    {
+      "title": "Build an App Like Fleetio: Modeling Preventive Maintenance by Mileage, Engine Hours and Calendar Date",
+      "link": "https://dev.to/williamsj04/build-an-app-like-fleetio-modeling-preventive-maintenance-by-mileage-engine-hours-and-calendar-504i",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 29 Dec 2026 05:52:39 +0000",
+      "summary": "To build an app like Fleetio, first design a preventive maintenance engine that determines when every asset requires service based on distance traveled, operating hours, and elapsed calendar time. The",
+      "score": 5,
+      "titleZh": "Build an App Like Fleetio: Modeling Preventive Maintenance by Mileage, Engine Hours and Calendar Date"
+    },
+    {
+      "title": "Learning AI: AI Certification Course and Online",
+      "link": "https://dev.to/multiclout_51/learning-ai-ai-certification-course-and-online-1nf6",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 29 Dec 2026 05:52:11 +0000",
+      "summary": "AI Course Artificial Intelligence is currently used for creating videos and images and analysing and automating many processes. A large number of students, new graduates and professionals wish to deve",
+      "score": 5,
+      "titleZh": "Learning AI: AI Certification Course and Online"
+    },
+    {
+      "title": "Your Website Is Live. Google Still Can't Read It Properly.",
+      "link": "https://dev.to/ranksofttech/your-website-is-live-google-still-cant-read-it-properly-32cm",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 29 Dec 2026 05:51:57 +0000",
+      "summary": "You built the site. It loads, it looks clean, the client is happy. Then someone searches for it on Google and it is nowhere. The usual reaction is to blame content. Write more blogs. Add more keywords",
+      "score": 5,
+      "titleZh": "Your Website Is Live. Google Still Can't Read It Properly."
+    },
+    {
+      "title": "Top 5 Free Tools to Start MVP Development With a Small Team",
+      "link": "https://dev.to/mpiricsoftware/top-5-free-tools-to-start-mvp-development-with-a-small-team-8nk",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 29 Dec 2026 05:48:19 +0000",
+      "summary": "An MVP has one job: to show whether people will use an idea before you spend a full budget on it. Good tooling keeps MVP development focused on that question instead of on setup. These five offer free",
+      "score": 5,
+      "titleZh": "Top 5 Free Tools to Start MVP Development With a Small Team"
+    },
+    {
+      "title": "I built 184 free calculators with live charts — and an AI solver that shows its work",
+      "link": "https://dev.to/mamun_rashid/i-built-184-free-calculators-with-live-charts-and-an-ai-solver-that-shows-its-work-34le",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 29 Dec 2026 05:47:52 +0000",
+      "summary": "Calculators usually give you a number and nothing else. When I built Abloom Solver (https://www.abloomsol.com), I wanted the opposite: every tool should show how the answer moves when your inputs chan",
+      "score": 5,
+      "titleZh": "I built 184 free calculators with live charts — and an AI solver that shows its work"
+    },
+    {
+      "title": "How Face Lab Calculates a 0-10 Face Score",
+      "link": "https://dev.to/faceanalyzertool/how-face-lab-calculates-a-0-10-face-score-5499",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 29 Dec 2026 05:47:20 +0000",
+      "summary": "Most face-score tools are black boxes: upload a photo, get a number, and never learn where it came from. Face Lab takes the opposite approach — the scoring formula is published, and the same photo pro",
+      "score": 5,
+      "titleZh": "How Face Lab Calculates a 0-10 Face Score"
+    },
+    {
+      "title": "One AST, Six Formats: Converting Markdown with Zero Dependencies",
+      "link": "https://dev.to/shaonkabir8/one-ast-six-formats-converting-markdown-with-zero-dependencies-4jc0",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Tue, 29 Dec 2026 05:46:46 +0000",
+      "summary": "Most Markdown converters pull in a dependency tree before they convert a single line. I wanted the opposite: a small library that reads Markdown, understands its structure, and writes it out in other ",
+      "score": 5,
+      "titleZh": "One AST, Six Formats: Converting Markdown with Zero Dependencies"
     }
   ]
 }
