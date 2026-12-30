@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:59:26.336Z",
+  "updated": "2026-12-30T17:28:16.972Z",
   "date": "2026-12-30",
   "count": 20,
   "aiCount": 10,
@@ -15,7 +15,7 @@
       "date": "Tue, 29 Dec 2026 15:00:00 +0000",
       "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "score": 5,
-      "titleZh": "2026 年我们发布的 60 项重大公告"
+      "titleZh": "60 of our biggest announcements in 2026"
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -27,7 +27,7 @@
       "date": "Tue, 29 Dec 2026 15:00:00 +0000",
       "summary": "Here are Google’s latest AI updates from December 2026",
       "score": 5,
-      "titleZh": "我们于 2026 年 12 月公布的最新 AI 新闻"
+      "titleZh": "The latest AI news we announced in December 2026"
     },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -39,7 +39,7 @@
       "date": "Mon, 28 Dec 2026 16:00:00 +0000",
       "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
       "score": 5,
-      "titleZh": "通过搜索坚持 2027 年决心的 6 种方法"
+      "titleZh": "6 ways to stick to your 2027 resolutions with Search"
     },
     {
       "title": "Animating worlds",
@@ -51,7 +51,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "score": 5,
-      "titleZh": "动画世界"
+      "titleZh": "Animating worlds"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -63,7 +63,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "score": 5,
-      "titleZh": "另一台机器的十四行诗"
+      "titleZh": "A Sonnet for Another Machine"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -75,7 +75,7 @@
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "score": 5,
-      "titleZh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
+      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -87,7 +87,7 @@
       "date": "Tue, 22 Dec 2026 12:00:00 GMT",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "score": 5,
-      "titleZh": "OpenAI 安全案例方法的更新"
+      "titleZh": "An update on OpenAI’s approach to safety cases"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -99,7 +99,7 @@
       "date": "Tue, 22 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "score": 5,
-      "titleZh": "在加拿大开设 OpenAI 办事处"
+      "titleZh": "Opening an OpenAI Office in Canada"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -111,7 +111,7 @@
       "date": "Mon, 21 Dec 2026 18:12:39 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
+      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
     },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -123,127 +123,127 @@
       "date": "Mon, 21 Dec 2026 17:08:49 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制"
+      "titleZh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
     },
     {
-      "title": "Hello DEV Community! 👋",
-      "link": "https://dev.to/sarvesh_ms_reddy/hello-dev-community-10o3",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 04:59:12 +0000",
-      "summary": "Hey everyone! I'm Sarveshwara, a developer currently exploring the world of Full-Stack Development, with a strong focus on backend engineering. I'm learning and working with: 🐍 Python I'm here to: Le",
-      "score": 5,
-      "titleZh": "你好，开发社区！ 👋"
-    },
-    {
-      "title": "Modeling NEC 702 Whole-House Generator Load and Motor LRA Surge Math in TypeScript",
-      "link": "https://dev.to/luo_tao_12c891dafe72140c7/modeling-nec-702-whole-house-generator-load-and-motor-lra-surge-math-in-typescript-3nac",
+      "title": "Apply Processing Pipelines to User Uploaded Image Files: Node.js Original Retention",
+      "link": "https://dev.to/jethrorhodes8268/apply-processing-pipelines-to-user-uploaded-image-files-nodejs-original-retention-1h15",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 04:58:51 +0000",
-      "summary": "Estimating backup generator capacity for a residential transfer switch is not a simple sum of nameplate wattages. Resistive loads (electric water heaters, space heaters, lighting) draw steady 1.0x run",
+      "date": "Wed, 30 Dec 2026 17:24:42 +0000",
+      "summary": "Short answer: treat the uploaded file as an immutable record, then create a derivative through a backend worker. Validate the source before processing, keep authorization in your service, and accept t",
       "score": 5,
-      "titleZh": "在 TypeScript 中对 NEC 702 全屋发电机负载和电机 LRA 浪涌数学进行建模"
+      "titleZh": "Apply Processing Pipelines to User Uploaded Image Files: Node.js Original Retention"
     },
     {
-      "title": "Is Adobe Firefly Free? I Tested the Free Plan for 2 Days (2026)",
-      "link": "https://dev.to/fayyaz_ahmed_59771a838089/is-adobe-firefly-free-i-tested-the-free-plan-for-2-days-2026-fln",
+      "title": "Where \"$0\" Free Tiers Actually Cost More: 2027 Math on App Hosting, Object Storage & AI APIs",
+      "link": "https://dev.to/startupperks/where-0-free-tiers-actually-cost-more-2027-math-on-app-hosting-object-storage-ai-apis-1ep6",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 04:58:39 +0000",
-      "summary": "Is Adobe Firefly free? I tested a free Adobe account two days in a row: what the plans page promises, which models are in the list, what actually generated, the daily limit, and when it's worth paying",
+      "date": "Wed, 30 Dec 2026 17:21:49 +0000",
+      "summary": "Every developer-founder eventually builds the same day-one stack: a static or full-stack host, object storage, an LLM API, and basic ops tools. Most comparison posts just copy the headline number from",
       "score": 5,
-      "titleZh": "Adobe Firefly 是免费的吗？我测试了 2 天的免费计划 (2026)"
+      "titleZh": "Where \"$0\" Free Tiers Actually Cost More: 2027 Math on App Hosting, Object Storage & AI APIs"
     },
     {
-      "title": "We Audited 50+ Live SaaS, DevTools & E-Commerce Sites for AI Search Crawlability — Here's What Actually Broke",
-      "link": "https://dev.to/indexlint/we-audited-50-live-saas-devtools-e-commerce-sites-for-ai-search-crawlability-heres-what-2ddf",
+      "title": "وصلة | Wasla — تطبيق تواصل اجتماعي وريلز وهمسة (Beta)",
+      "link": "https://dev.to/abdallahwasla/wsl-wasla-ttbyq-twsl-jtmy-wrylz-whms-beta-573p",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 04:57:30 +0000",
-      "summary": "Most discussions around AI search visibility (\"GEO\") focus on copywriting tricks. In practice, when a site stops showing up in ChatGPT Search, Perplexity, or Claude citations, the failure is usually w",
+      "date": "Wed, 30 Dec 2026 17:20:52 +0000",
+      "summary": "وصلة | Wasla وصلة | Wasla تطبيق تواصل اجتماعي في مرحلة Beta، يتيح مشاركة المنشورات والريلز، وفيه ميزة «همسة | Hamsa». طوّره Abdallah Wasla، ويمكن تجربته مباشرة من الويب أو تنزيل نسخة Android: 🌐 الموق",
       "score": 5,
-      "titleZh": "我们审核了 50 多个实时 SaaS、开发工具和电子商务网站的 AI 搜索爬行能力 — 以下是实际出现问题的地方"
+      "titleZh": "وصلة | Wasla — تطبيق تواصل اجتماعي وريلز وهمسة (Beta)"
     },
     {
-      "title": "10 Free Online Tools for Online Sellers",
-      "link": "https://dev.to/usamafarooq/10-free-online-tools-for-online-sellers-2m2j",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 04:56:37 +0000",
-      "summary": "10 Free Online Tools for Online Sellers Free online tools for online sellers handle the work around the listing itself: product photos, pricing maths, packaging codes and file organisation. The ten be",
-      "score": 5,
-      "titleZh": "为在线卖家提供的 10 个免费在线工具"
-    },
-    {
-      "title": "How to Get Third-Party Product Writeups in 2026: 8 Compared",
-      "link": "https://dev.to/posting-dude/how-to-get-third-party-product-writeups-in-2026-8-compared-5g9j",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 04:56:00 +0000",
-      "summary": "To get a third-party writeup of your dev tool or SaaS, pitch an editor whose readers already use tools like yours. My top pick, if developers can try your tool without a sales call, is Console, a week",
-      "score": 5,
-      "titleZh": "2026 年如何获得第三方产品报道：8 项比较"
-    },
-    {
-      "title": "Realtime Channel Authorization: 3 Boundaries for Collaborative Cursor Reconnect Handling",
-      "link": "https://dev.to/adalbertcross4085/realtime-channel-authorization-3-boundaries-for-collaborative-cursor-reconnect-handling-kdc",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 04:55:45 +0000",
-      "summary": "A media editor's cursor is only useful if it belongs to someone who can still access the draft. That constraint changes how to list a realtime application channel in a collaborative app: channel disco",
-      "score": 5,
-      "titleZh": "实时通道授权：协作光标重新连接处理的 3 个边界"
-    },
-    {
-      "title": "Maven In Java",
-      "link": "https://dev.to/abimanyu_p_9e75124634d2a4/maven-in-java-4c0p",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 04:55:41 +0000",
-      "summary": "Understanding Maven in Java 1. What is Maven in Java? Apache Maven is a build automation and project management tool used in Java applications. It automates various development activities, such as: Co",
-      "score": 5,
-      "titleZh": "Java 中的 Maven"
-    },
-    {
-      "title": "4 Silent Type & Relation Bugs When Migrating SQL DDL to Drizzle ORM and Prisma (Decimal Defaults, Multi-FKs & Composite PKs)",
-      "link": "https://dev.to/dev_in_the_fog/4-silent-type-relation-bugs-when-migrating-sql-ddl-to-drizzle-orm-and-prisma-decimal-defaults-1ipe",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 04:54:30 +0000",
-      "summary": "Migrating an existing PostgreSQL or MySQL CREATE TABLE dump into Drizzle ORM or Prisma looks like a straightforward regex mapping until you run tsc --noEmit or npx prisma validate on a real production",
-      "score": 5,
-      "titleZh": "将 SQL DDL 迁移到 Drizzle ORM 和 Prisma 时的 4 个静默类型和关系错误（十进制默认值、多 FK 和复合 PK）"
-    },
-    {
-      "title": "I built nudgify, a zero-dependency notification library for the web",
-      "link": "https://dev.to/viki2601/i-built-nudgify-a-zero-dependency-notification-library-for-the-web-4kap",
+      "title": "How I built a valentines day quiz generator with Wikipedia-checked answers",
+      "link": "https://dev.to/jay_pubquizlab/how-i-built-a-valentines-day-quiz-generator-with-wikipedia-checked-answers-1mc5",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 04:52:05 +0000",
-      "summary": "I recently published nudgify, a lightweight, customizable notification library for the web. A small API 5 visual styles 9 animations No dependencies npm install nudgify import { nudge } from \"nudgify\"",
+      "date": "Wed, 30 Dec 2026 17:20:48 +0000",
+      "summary": "I'm the developer of PubQuizLab. When I built the valentines day quiz pack, the hard part wasn't writing love-themed questions. It was making sure every answer could be checked, every close call was f",
       "score": 5,
-      "titleZh": "我构建了 nudgify，一个零依赖网络通知库"
+      "titleZh": "How I built a valentines day quiz generator with Wikipedia-checked answers"
+    },
+    {
+      "title": "Hand controls made me pick the slower car on purpose",
+      "link": "https://dev.to/markjeff/hand-controls-made-me-pick-the-slower-car-on-purpose-50hd",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 17:20:34 +0000",
+      "summary": "I used to pick the fastest car every time. Then I started steering browser games with my palm in front of the webcam, and the fast car became a liability. The quick ones twitch. A small rotation of my",
+      "score": 5,
+      "titleZh": "Hand controls made me pick the slower car on purpose"
+    },
+    {
+      "title": "Embedding a Third-Party Browser Game: Five Input and Focus Checks That Save Player Sessions",
+      "link": "https://dev.to/trashbagtombguide/embedding-a-third-party-browser-game-five-input-and-focus-checks-that-save-player-sessions-4a64",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 17:19:57 +0000",
+      "summary": "Browser games rarely arrive as one neat bundle. A guide page may embed a title hosted on another domain, which means your page owns the wrapper while someone else owns the canvas, the renderer and the",
+      "score": 5,
+      "titleZh": "Embedding a Third-Party Browser Game: Five Input and Focus Checks That Save Player Sessions"
+    },
+    {
+      "title": "Best AI Tools to Pair with ChatGPT for Building Websites",
+      "link": "https://dev.to/promptedsite/best-ai-tools-to-pair-with-chatgpt-for-building-websites-17p6",
+      "source": "Dev.to React",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 17:18:02 +0000",
+      "summary": "Developers frequently turn to ChatGPT to plan, scaffold, and generate code for web projects. While conversational AI excels at writing modular components, creating data schemas, and refining CSS, it o",
+      "score": 5,
+      "titleZh": "Best AI Tools to Pair with ChatGPT for Building Websites"
+    },
+    {
+      "title": "A 23-point checklist for a Shopify product page (and how to score yours)",
+      "link": "https://dev.to/digiblooom/a-23-point-checklist-for-a-shopify-product-page-and-how-to-score-yours-5e4a",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 17:16:06 +0000",
+      "summary": "Most product pages don't lose sales to one big mistake. They lose a few points in many small places: the price sits under a long intro, shipping is only in the footer, the description is one block of ",
+      "score": 5,
+      "titleZh": "A 23-point checklist for a Shopify product page (and how to score yours)"
+    },
+    {
+      "title": "This sendMail call gives every customer your customer list",
+      "link": "https://dev.to/bedirhandev/this-sendmail-call-gives-every-customer-your-customer-list-377g",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 17:16:00 +0000",
+      "summary": "A lot of year-end emails go out this week. Some of them will be sent with code like this: await transporter.sendMail({ from: 'news@example.com', to: customers.map((c) => c.email), subject: 'Happy New ",
+      "score": 5,
+      "titleZh": "This sendMail call gives every customer your customer list"
+    },
+    {
+      "title": "Your Next.js App Works Today. Will It Survive the Move to Turbopack?",
+      "link": "https://dev.to/qto-dev/your-nextjs-app-works-today-will-it-survive-the-move-to-turbopack-3a0p",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 17:13:36 +0000",
+      "summary": "Your application passes every test, your deployment pipeline works, and production is stable. But what happens when the bundler behind all of that changes? With Next.js 17 scheduled to remove Webpack ",
+      "score": 5,
+      "titleZh": "Your Next.js App Works Today. Will It Survive the Move to Turbopack?"
     }
   ]
 }
