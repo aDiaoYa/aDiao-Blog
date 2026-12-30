@@ -1,105 +1,33 @@
 {
-  "updated": "2026-12-29T17:43:11.801Z",
-  "date": "2026-12-29",
+  "updated": "2026-12-30T04:59:26.336Z",
+  "date": "2026-12-30",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "HN·AI",
+      "title": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
       "tags": [
         "AI"
       ],
-      "date": "Tue, 29 Dec 2026 01:18:53 +0000",
-      "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445",
-      "score": 1018,
-      "titleZh": "删除 Claude 的欺诈预防测试"
-    },
-    {
-      "title": "The Mind of a DeepSeek Engineer",
-      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 28 Dec 2026 19:51:59 +0000",
-      "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131",
-      "score": 840,
-      "titleZh": "DeepSeek 工程师的思维"
-    },
-    {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 29 Dec 2026 14:16:35 +0000",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011",
-      "score": 801,
-      "titleZh": "谷歌称攻击者复制了 Gemini 4 氢和碳代码"
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 29 Dec 2026 11:37:46 +0000",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198",
-      "score": 517,
-      "titleZh": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出"
-    },
-    {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 29 Dec 2026 14:26:54 +0000",
-      "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148",
-      "score": 450,
-      "titleZh": "我开始觉得和克劳德谈话时需要有律师在场"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 29 Dec 2026 11:12:53 +0000",
-      "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985",
-      "score": 438,
-      "titleZh": "Anthropic 删除了 Claude 静默扫描您设备的功能"
-    },
-    {
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 29 Dec 2026 15:18:47 +0000",
-      "summary": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ Comments URL: https://news.ycombinator.com/item?id=51104907",
-      "score": 91,
-      "titleZh": "什么是“闪耀巅峰”？克劳德体内有更多指纹的证据"
-    },
-    {
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "source": "HN·AI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 29 Dec 2026 16:35:56 +0000",
-      "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096",
+      "date": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "score": 5,
-      "titleZh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错"
+      "titleZh": "2026 年我们发布的 60 项重大公告"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "score": 5,
+      "titleZh": "我们于 2026 年 12 月公布的最新 AI 新闻"
     },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -126,124 +54,196 @@
       "titleZh": "动画世界"
     },
     {
-      "title": "Building Production Developer APIs & AI GPU Utilities: SOMUROBO Live Catalog (RapidAPI, Apify & Standalone Tools)",
-      "link": "https://dev.to/ripunjay_bajpai/building-production-developer-apis-ai-gpu-utilities-somurobo-live-catalog-rapidapi-apify--1fle",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "score": 5,
+      "titleZh": "另一台机器的十四行诗"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "score": 5,
+      "titleZh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "score": 5,
+      "titleZh": "OpenAI 安全案例方法的更新"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "score": 5,
+      "titleZh": "在加拿大开设 OpenAI 办事处"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制"
+    },
+    {
+      "title": "Hello DEV Community! 👋",
+      "link": "https://dev.to/sarvesh_ms_reddy/hello-dev-community-10o3",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 29 Dec 2026 17:41:17 +0000",
-      "summary": "At SOMUROBO, we build focused, practical developer tools—REST APIs, Pay-Per-Event Apify Actors, and standalone AI GPU/CUDA utilities—designed to drop straight into existing workflows without heavy set",
+      "date": "Wed, 30 Dec 2026 04:59:12 +0000",
+      "summary": "Hey everyone! I'm Sarveshwara, a developer currently exploring the world of Full-Stack Development, with a strong focus on backend engineering. I'm learning and working with: 🐍 Python I'm here to: Le",
       "score": 5,
-      "titleZh": "构建生产开发人员 API 和 AI GPU 实用程序：SOMUROBO Live Catalog（RapidAPI、Apify 和独立工具）"
+      "titleZh": "你好，开发社区！ 👋"
     },
     {
-      "title": "How SongToNotes turns a recording into turkish march sheet music in the browser",
-      "link": "https://dev.to/jay_songtonotes/how-songtonotes-turns-a-recording-into-turkish-march-sheet-music-in-the-browser-k28",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 29 Dec 2026 17:40:51 +0000",
-      "summary": "I'm the developer of SongToNotes, a browser tool that transcribes a song or recording into MIDI, a staff score, and Chinese numbered notation (jianpu). People searching for turkish march sheet music u",
-      "score": 5,
-      "titleZh": "SongToNotes 如何在浏览器中将录音转换为土耳其进行曲乐谱"
-    },
-    {
-      "title": "Error Reports Explained — List Grouped Issues for Safe Request Recovery",
-      "link": "https://dev.to/felixhoffmann556/error-reports-explained-list-grouped-issues-for-safe-request-recovery-7e4",
+      "title": "Modeling NEC 702 Whole-House Generator Load and Motor LRA Surge Math in TypeScript",
+      "link": "https://dev.to/luo_tao_12c891dafe72140c7/modeling-nec-702-whole-house-generator-load-and-motor-lra-surge-math-in-typescript-3nac",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 29 Dec 2026 17:39:17 +0000",
-      "summary": "Keeping a failed checkout's entire payload makes investigation tempting and secret exposure likely. Resolve that trade-off at the backend: retain a small, explicitly allowed context, list grouped issu",
+      "date": "Wed, 30 Dec 2026 04:58:51 +0000",
+      "summary": "Estimating backup generator capacity for a residential transfer switch is not a simple sum of nameplate wattages. Resistive loads (electric water heaters, space heaters, lighting) draw steady 1.0x run",
       "score": 5,
-      "titleZh": "错误报告解释 - 列出安全请求恢复的分组问题"
+      "titleZh": "在 TypeScript 中对 NEC 702 全屋发电机负载和电机 LRA 浪涌数学进行建模"
     },
     {
-      "title": "How I Built an Annual \"ADHD Tax\" Calculator & Dopamine Menu Generator in Vanilla JS",
-      "link": "https://dev.to/toijam/how-i-built-an-annual-adhd-tax-calculator-dopamine-menu-generator-in-vanilla-js-4ail",
+      "title": "Is Adobe Firefly Free? I Tested the Free Plan for 2 Days (2026)",
+      "link": "https://dev.to/fayyaz_ahmed_59771a838089/is-adobe-firefly-free-i-tested-the-free-plan-for-2-days-2026-fln",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 04:58:39 +0000",
+      "summary": "Is Adobe Firefly free? I tested a free Adobe account two days in a row: what the plans page promises, which models are in the list, what actually generated, the daily limit, and when it's worth paying",
+      "score": 5,
+      "titleZh": "Adobe Firefly 是免费的吗？我测试了 2 天的免费计划 (2026)"
+    },
+    {
+      "title": "We Audited 50+ Live SaaS, DevTools & E-Commerce Sites for AI Search Crawlability — Here's What Actually Broke",
+      "link": "https://dev.to/indexlint/we-audited-50-live-saas-devtools-e-commerce-sites-for-ai-search-crawlability-heres-what-2ddf",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 04:57:30 +0000",
+      "summary": "Most discussions around AI search visibility (\"GEO\") focus on copywriting tricks. In practice, when a site stops showing up in ChatGPT Search, Perplexity, or Claude citations, the failure is usually w",
+      "score": 5,
+      "titleZh": "我们审核了 50 多个实时 SaaS、开发工具和电子商务网站的 AI 搜索爬行能力 — 以下是实际出现问题的地方"
+    },
+    {
+      "title": "10 Free Online Tools for Online Sellers",
+      "link": "https://dev.to/usamafarooq/10-free-online-tools-for-online-sellers-2m2j",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 04:56:37 +0000",
+      "summary": "10 Free Online Tools for Online Sellers Free online tools for online sellers handle the work around the listing itself: product photos, pricing maths, packaging codes and file organisation. The ten be",
+      "score": 5,
+      "titleZh": "为在线卖家提供的 10 个免费在线工具"
+    },
+    {
+      "title": "How to Get Third-Party Product Writeups in 2026: 8 Compared",
+      "link": "https://dev.to/posting-dude/how-to-get-third-party-product-writeups-in-2026-8-compared-5g9j",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 04:56:00 +0000",
+      "summary": "To get a third-party writeup of your dev tool or SaaS, pitch an editor whose readers already use tools like yours. My top pick, if developers can try your tool without a sales call, is Console, a week",
+      "score": 5,
+      "titleZh": "2026 年如何获得第三方产品报道：8 项比较"
+    },
+    {
+      "title": "Realtime Channel Authorization: 3 Boundaries for Collaborative Cursor Reconnect Handling",
+      "link": "https://dev.to/adalbertcross4085/realtime-channel-authorization-3-boundaries-for-collaborative-cursor-reconnect-handling-kdc",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 04:55:45 +0000",
+      "summary": "A media editor's cursor is only useful if it belongs to someone who can still access the draft. That constraint changes how to list a realtime application channel in a collaborative app: channel disco",
+      "score": 5,
+      "titleZh": "实时通道授权：协作光标重新连接处理的 3 个边界"
+    },
+    {
+      "title": "Maven In Java",
+      "link": "https://dev.to/abimanyu_p_9e75124634d2a4/maven-in-java-4c0p",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 04:55:41 +0000",
+      "summary": "Understanding Maven in Java 1. What is Maven in Java? Apache Maven is a build automation and project management tool used in Java applications. It automates various development activities, such as: Co",
+      "score": 5,
+      "titleZh": "Java 中的 Maven"
+    },
+    {
+      "title": "4 Silent Type & Relation Bugs When Migrating SQL DDL to Drizzle ORM and Prisma (Decimal Defaults, Multi-FKs & Composite PKs)",
+      "link": "https://dev.to/dev_in_the_fog/4-silent-type-relation-bugs-when-migrating-sql-ddl-to-drizzle-orm-and-prisma-decimal-defaults-1ipe",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Wed, 30 Dec 2026 04:54:30 +0000",
+      "summary": "Migrating an existing PostgreSQL or MySQL CREATE TABLE dump into Drizzle ORM or Prisma looks like a straightforward regex mapping until you run tsc --noEmit or npx prisma validate on a real production",
+      "score": 5,
+      "titleZh": "将 SQL DDL 迁移到 Drizzle ORM 和 Prisma 时的 4 个静默类型和关系错误（十进制默认值、多 FK 和复合 PK）"
+    },
+    {
+      "title": "I built nudgify, a zero-dependency notification library for the web",
+      "link": "https://dev.to/viki2601/i-built-nudgify-a-zero-dependency-notification-library-for-the-web-4kap",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Tue, 29 Dec 2026 17:38:50 +0000",
-      "summary": "When people talk about ADHD, they usually focus on time management—but two everyday friction points rarely get quantified in a simple tool: The financial \"ADHD Tax\" (late fees, forgotten free-trial su",
+      "date": "Wed, 30 Dec 2026 04:52:05 +0000",
+      "summary": "I recently published nudgify, a lightweight, customizable notification library for the web. A small API 5 visual styles 9 animations No dependencies npm install nudgify import { nudge } from \"nudgify\"",
       "score": 5,
-      "titleZh": "我如何在 Vanilla JS 中构建年度“多动症税”计算器和多巴胺菜单生成器"
-    },
-    {
-      "title": "We Checked 1,713 Corporate Domains for /llms.txt, MCP Cards, robots.txt, and DNS SPF: Here Is What Changed",
-      "link": "https://dev.to/mkttoolshq/we-checked-1713-corporate-domains-for-llmstxt-mcp-cards-robotstxt-and-dns-spf-here-is-what-57d0",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 29 Dec 2026 17:38:00 +0000",
-      "summary": "Front-end browser extensions and opinion surveys give a distorted picture of how companies wire their marketing stacks and prepare for AI search. To measure real infrastructure directly, we ran a poli",
-      "score": 5,
-      "titleZh": "我们检查了 1,713 个公司域的 /llms.txt、MCP 卡、robots.txt 和 DNS SPF：以下是更改内容"
-    },
-    {
-      "title": "Best Silent Failure Monitoring for AI Agents: Alerts vs DIY With Apify",
-      "link": "https://dev.to/paullovelace/best-silent-failure-monitoring-for-ai-agents-alerts-vs-diy-with-apify-a41",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 29 Dec 2026 17:37:25 +0000",
-      "summary": "Disclosure: this article contains an affiliate link to Apify. If you sign up through it, I may earn a commission at no extra cost to you. Prices below were checked on the official pricing pages on Dec",
-      "score": 5,
-      "titleZh": "AI 代理的最佳静默故障监控：警报与使用 Apify 进行 DIY"
-    },
-    {
-      "title": "A refund you can't prove is not a refund: failing closed on a gateway reply, and a retry that won't pay twice",
-      "link": "https://dev.to/ericgitangu/a-refund-you-cant-prove-is-not-a-refund-failing-closed-on-a-gateway-reply-and-a-retry-that-wont-35fj",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 29 Dec 2026 17:36:56 +0000",
-      "summary": "I work on the backend of a mobility/fintech platform. This is a design note about refunding a card payment: a small operation with a surprising number of ways to lie to you. Built and tested on a rele",
-      "score": 5,
-      "titleZh": "您无法证明的退款不是退款：网关回复失败，重试不会支付两次费用"
-    },
-    {
-      "title": "Video encoding in the browser with WebCodecs: AV1 won on quality per byte, VP9 used 73% of its bitrate, no HEVC",
-      "link": "https://dev.to/aivideogt/video-encoding-in-the-browser-with-webcodecs-av1-won-on-quality-per-byte-vp9-used-73-of-its-5585",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 29 Dec 2026 17:36:42 +0000",
-      "summary": "Chrome's WebCodecs VideoEncoder lets a web page compress video itself, with no server and no WebAssembly FFmpeg. I asked it for the same 4 seconds of 720p animation in every codec it offers, at the sa",
-      "score": 5,
-      "titleZh": "使用 WebCodecs 在浏览器中进行视频编码：AV1 在每字节质量上获胜，VP9 使用了 73% 的比特率，无 HEVC"
-    },
-    {
-      "title": "Modelling a water purifier·bidet visit-care firm in plain JS: 3 tracks, coder visit slots, leak loss",
-      "link": "https://dev.to/dampoostudio/modelling-a-water-purifierbidet-visit-care-firm-in-plain-js-3-tracks-coder-visit-slots-leak-loss-396f",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 29 Dec 2026 17:36:36 +0000",
-      "summary": "A water purifier, bidet, air purifier and coffee machine visit-care company — a rental-care agency or home-care provider — does not have one revenue line. It has three, and each leaks differently: the",
-      "score": 5,
-      "titleZh": "用普通 JS 建模净水器·坐浴盆访问护理公司：3 个轨道、编码器访问槽、泄漏损失"
-    },
-    {
-      "title": "Silent Data Failures: Our Inventory Sync Lied for a Week",
-      "link": "https://dev.to/_2d088e5c30395460d5475/silent-data-failures-our-inventory-sync-lied-for-a-week-328b",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Tue, 29 Dec 2026 17:35:43 +0000",
-      "summary": "Last Tuesday I learned our inventory numbers had been wrong for six days. Not crashed. Not erroring. Wrong — quietly, confidently, in a dashboard that rendered a big green HEALTHY badge the entire tim",
-      "score": 5,
-      "titleZh": "无声数据故障：我们的库存同步撒谎了一周"
+      "titleZh": "我构建了 nudgify，一个零依赖网络通知库"
     }
   ]
 }
