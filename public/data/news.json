@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T17:28:16.972Z",
-  "date": "2026-12-30",
+  "updated": "2026-12-31T05:01:26.893Z",
+  "date": "2026-12-31",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
@@ -15,7 +15,7 @@
       "date": "Tue, 29 Dec 2026 15:00:00 +0000",
       "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "score": 5,
-      "titleZh": "60 of our biggest announcements in 2026"
+      "titleZh": "2026 年我们发布的 60 项重大公告"
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -27,7 +27,7 @@
       "date": "Tue, 29 Dec 2026 15:00:00 +0000",
       "summary": "Here are Google’s latest AI updates from December 2026",
       "score": 5,
-      "titleZh": "The latest AI news we announced in December 2026"
+      "titleZh": "我们于 2026 年 12 月公布的最新 AI 新闻"
     },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -39,7 +39,7 @@
       "date": "Mon, 28 Dec 2026 16:00:00 +0000",
       "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
       "score": 5,
-      "titleZh": "6 ways to stick to your 2027 resolutions with Search"
+      "titleZh": "通过搜索坚持 2027 年决心的 6 种方法"
     },
     {
       "title": "Animating worlds",
@@ -51,7 +51,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "score": 5,
-      "titleZh": "Animating worlds"
+      "titleZh": "动画世界"
     },
     {
       "title": "A Sonnet for Another Machine",
@@ -63,7 +63,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "score": 5,
-      "titleZh": "A Sonnet for Another Machine"
+      "titleZh": "另一台机器的十四行诗"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -75,7 +75,7 @@
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "score": 5,
-      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      "titleZh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -87,7 +87,7 @@
       "date": "Tue, 22 Dec 2026 12:00:00 GMT",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "score": 5,
-      "titleZh": "An update on OpenAI’s approach to safety cases"
+      "titleZh": "OpenAI 安全案例方法的更新"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -99,7 +99,7 @@
       "date": "Tue, 22 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "score": 5,
-      "titleZh": "Opening an OpenAI Office in Canada"
+      "titleZh": "在加拿大开设 OpenAI 办事处"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -111,7 +111,7 @@
       "date": "Mon, 21 Dec 2026 18:12:39 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
     },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -123,127 +123,127 @@
       "date": "Mon, 21 Dec 2026 17:08:49 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+      "titleZh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制"
     },
     {
-      "title": "Apply Processing Pipelines to User Uploaded Image Files: Node.js Original Retention",
-      "link": "https://dev.to/jethrorhodes8268/apply-processing-pipelines-to-user-uploaded-image-files-nodejs-original-retention-1h15",
+      "title": "Building a TypeScript JLPT Sectional Cutoff, CEFR (2025+) & Japan HSP Visa Points Calculator",
+      "link": "https://dev.to/ze_yu/building-a-typescript-jlpt-sectional-cutoff-cefr-2025-japan-hsp-visa-points-calculator-2en4",
       "source": "Dev.to TS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 17:24:42 +0000",
-      "summary": "Short answer: treat the uploaded file as an immutable record, then create a derivative through a backend worker. Validate the source before processing, keep authorization in your service, and accept t",
-      "score": 5,
-      "titleZh": "Apply Processing Pipelines to User Uploaded Image Files: Node.js Original Retention"
+      "date": "Thu, 31 Dec 2026 04:58:02 +0000",
+      "summary": "If you are a software engineer eyeing Japan's Highly Skilled Professional (HSP / 高度専門職) visa—where hitting 70 points unlocks 3-year Permanent Residency and 80 points unlocks 1-year Permanent Residency",
+      "score": 15,
+      "titleZh": "构建 TypeScript JLPT 分段截止、CEFR (2025+) 和日本 HSP 签证积分计算器"
     },
     {
-      "title": "Where \"$0\" Free Tiers Actually Cost More: 2027 Math on App Hosting, Object Storage & AI APIs",
-      "link": "https://dev.to/startupperks/where-0-free-tiers-actually-cost-more-2027-math-on-app-hosting-object-storage-ai-apis-1ep6",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 17:21:49 +0000",
-      "summary": "Every developer-founder eventually builds the same day-one stack: a static or full-stack host, object storage, an LLM API, and basic ops tools. Most comparison posts just copy the headline number from",
-      "score": 5,
-      "titleZh": "Where \"$0\" Free Tiers Actually Cost More: 2027 Math on App Hosting, Object Storage & AI APIs"
-    },
-    {
-      "title": "وصلة | Wasla — تطبيق تواصل اجتماعي وريلز وهمسة (Beta)",
-      "link": "https://dev.to/abdallahwasla/wsl-wasla-ttbyq-twsl-jtmy-wrylz-whms-beta-573p",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 17:20:52 +0000",
-      "summary": "وصلة | Wasla وصلة | Wasla تطبيق تواصل اجتماعي في مرحلة Beta، يتيح مشاركة المنشورات والريلز، وفيه ميزة «همسة | Hamsa». طوّره Abdallah Wasla، ويمكن تجربته مباشرة من الويب أو تنزيل نسخة Android: 🌐 الموق",
-      "score": 5,
-      "titleZh": "وصلة | Wasla — تطبيق تواصل اجتماعي وريلز وهمسة (Beta)"
-    },
-    {
-      "title": "How I built a valentines day quiz generator with Wikipedia-checked answers",
-      "link": "https://dev.to/jay_pubquizlab/how-i-built-a-valentines-day-quiz-generator-with-wikipedia-checked-answers-1mc5",
+      "title": "## Why File Integrity Verification Matters",
+      "link": "https://dev.to/khushi_chaudhary/-why-file-integrity-verification-matters-29c1",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 17:20:48 +0000",
-      "summary": "I'm the developer of PubQuizLab. When I built the valentines day quiz pack, the hard part wasn't writing love-themed questions. It was making sure every answer could be checked, every close call was f",
+      "date": "Thu, 31 Dec 2026 04:59:43 +0000",
+      "summary": "Have you ever wondered whether a critical config file, build artifact, or backup directory was silently modified, corrupted, or replaced? Simple timestamps are easy to spoof, and loading multi-gigabyt",
       "score": 5,
-      "titleZh": "How I built a valentines day quiz generator with Wikipedia-checked answers"
+      "titleZh": "## 为什么文件完整性验证很重要"
     },
     {
-      "title": "Hand controls made me pick the slower car on purpose",
-      "link": "https://dev.to/markjeff/hand-controls-made-me-pick-the-slower-car-on-purpose-50hd",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 17:20:34 +0000",
-      "summary": "I used to pick the fastest car every time. Then I started steering browser games with my palm in front of the webcam, and the fast car became a liability. The quick ones twitch. A small rotation of my",
-      "score": 5,
-      "titleZh": "Hand controls made me pick the slower car on purpose"
-    },
-    {
-      "title": "Embedding a Third-Party Browser Game: Five Input and Focus Checks That Save Player Sessions",
-      "link": "https://dev.to/trashbagtombguide/embedding-a-third-party-browser-game-five-input-and-focus-checks-that-save-player-sessions-4a64",
+      "title": "Node.js Collaborative App — Issue Scoped Realtime Connection Tokens or WebRTC for Channel Reconnects",
+      "link": "https://dev.to/adalbertcross4085/nodejs-collaborative-app-issue-scoped-realtime-connection-tokens-or-webrtc-for-channel-reconnects-5bi6",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 17:19:57 +0000",
-      "summary": "Browser games rarely arrive as one neat bundle. A guide page may embed a title hosted on another domain, which means your page owns the wrapper while someone else owns the canvas, the renderer and the",
+      "date": "Thu, 31 Dec 2026 04:59:28 +0000",
+      "summary": "Short answer: for a logistics chat room that must survive reconnects, issue a short-lived, scoped connection token from your backend and make channel authorization plus replay state explicit. WebRTC D",
       "score": 5,
-      "titleZh": "Embedding a Third-Party Browser Game: Five Input and Focus Checks That Save Player Sessions"
+      "titleZh": "Node.js 协作应用程序 - 发出范围内的实时连接令牌或 WebRTC 以进行通道重新连接"
     },
     {
-      "title": "Best AI Tools to Pair with ChatGPT for Building Websites",
-      "link": "https://dev.to/promptedsite/best-ai-tools-to-pair-with-chatgpt-for-building-websites-17p6",
-      "source": "Dev.to React",
-      "tags": [
-        "前端"
-      ],
-      "date": "Wed, 30 Dec 2026 17:18:02 +0000",
-      "summary": "Developers frequently turn to ChatGPT to plan, scaffold, and generate code for web projects. While conversational AI excels at writing modular components, creating data schemas, and refining CSS, it o",
-      "score": 5,
-      "titleZh": "Best AI Tools to Pair with ChatGPT for Building Websites"
-    },
-    {
-      "title": "A 23-point checklist for a Shopify product page (and how to score yours)",
-      "link": "https://dev.to/digiblooom/a-23-point-checklist-for-a-shopify-product-page-and-how-to-score-yours-5e4a",
+      "title": "How I Built a Free APK Analyzer for the Browser",
+      "link": "https://dev.to/usamafarooq/how-i-built-a-free-apk-analyzer-for-the-browser-1ljk",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 17:16:06 +0000",
-      "summary": "Most product pages don't lose sales to one big mistake. They lose a few points in many small places: the price sits under a long intro, shipping is only in the footer, the description is one block of ",
+      "date": "Thu, 31 Dec 2026 04:56:57 +0000",
+      "summary": "How I Built a Free APK Analyzer for the Browser I built a free APK analyzer because the moment you most need to inspect an Android app is before you install it, and that is exactly when the usual tool",
       "score": 5,
-      "titleZh": "A 23-point checklist for a Shopify product page (and how to score yours)"
+      "titleZh": "我如何为浏览器构建免费的 APK 分析器"
     },
     {
-      "title": "This sendMail call gives every customer your customer list",
-      "link": "https://dev.to/bedirhandev/this-sendmail-call-gives-every-customer-your-customer-list-377g",
+      "title": "My email automation said it sent. Nine of ten never left.",
+      "link": "https://dev.to/autarchai/my-email-automation-said-it-sent-nine-of-ten-never-left-7n9",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 31 Dec 2026 04:56:43 +0000",
+      "summary": "Yesterday I sent ten cold emails from a webmail account I drive through a browser. Four of the first attempts came back looking successful. One of them was real. I found that out by opening the Sent f",
+      "score": 5,
+      "titleZh": "我的电子邮件自动显示已发送。十人中有九人从未离开过。"
+    },
+    {
+      "title": "I charted 22 things I started in 2026. Building was the easy part.",
+      "link": "https://dev.to/quiet-clerk/i-charted-22-things-i-started-in-2026-building-was-the-easy-part-475g",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 17:16:00 +0000",
-      "summary": "A lot of year-end emails go out this week. Some of them will be sent with code like this: await transporter.sendMail({ from: 'news@example.com', to: customers.map((c) => c.email), subject: 'Happy New ",
+      "date": "Thu, 31 Dec 2026 04:56:19 +0000",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive Everything I Started is a timeline of 22 projects from my 2026. Each one is a line. It starts the day the project did, gets",
       "score": 5,
-      "titleZh": "This sendMail call gives every customer your customer list"
+      "titleZh": "我列出了 2026 年开始的 22 件事。构建是最容易的部分。"
     },
     {
-      "title": "Your Next.js App Works Today. Will It Survive the Move to Turbopack?",
-      "link": "https://dev.to/qto-dev/your-nextjs-app-works-today-will-it-survive-the-move-to-turbopack-3a0p",
+      "title": "Zigzag, a native Mac browser built by a student after Arc shut down",
+      "link": "https://dev.to/parasxagarwal/zigzag-a-native-mac-browser-built-by-a-student-after-arc-shut-down-5gnb",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 31 Dec 2026 04:55:54 +0000",
+      "summary": "The Browser Company will shut down Arc on December 22. A high school student in Shanghai named Zigao, who used Arc daily, found the news devastating. He built Zigzag over three weeks as a free native ",
+      "score": 5,
+      "titleZh": "Zigzag，Arc 关闭后由一名学生构建的原生 Mac 浏览器"
+    },
+    {
+      "title": "403 is not a broken link: how to sort a link report so people trust it",
+      "link": "https://dev.to/michael1980/403-is-not-a-broken-link-how-to-sort-a-link-report-so-people-trust-it-fff",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 31 Dec 2026 04:55:07 +0000",
+      "summary": "Disclosure: I built the link checker mentioned at the end. The classification below works with any tool or script. WordPress.org support threads about link checkers keep returning to one complaint: th",
+      "score": 5,
+      "titleZh": "403 不是损坏的链接：如何对链接报告进行排序以便人们信任它"
+    },
+    {
+      "title": "Turning a 25-Page Exam Notification into a Single-Source JSON Spec, JPEG Validator, and A4 Cheat Sheet",
+      "link": "https://dev.to/yin_liang_2ccdc349a9795d6/turning-a-25-page-exam-notification-into-a-single-source-json-spec-jpeg-validator-and-a4-cheat-5d0",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Wed, 30 Dec 2026 17:13:36 +0000",
-      "summary": "Your application passes every test, your deployment pipeline works, and production is stable. But what happens when the bundler behind all of that changes? With Next.js 17 scheduled to remove Webpack ",
+      "date": "Thu, 31 Dec 2026 04:51:08 +0000",
+      "summary": "Most government exam guides drift out of date in the same predictable way: a blog posts a table, a tool hardcodes a different pixel preset, and a downloadable image still carries numbers from two noti",
       "score": 5,
-      "titleZh": "Your Next.js App Works Today. Will It Survive the Move to Turbopack?"
+      "titleZh": "将 25 页考试通知转换为单源 JSON 规范、JPEG 验证器和 A4 备忘单"
+    },
+    {
+      "title": "AI Gateway Auto Routing in a React chat: show which model answered",
+      "link": "https://dev.to/cuelark/ai-gateway-auto-routing-in-a-react-chat-show-which-model-answered-4kkm",
+      "source": "Dev.to JS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Thu, 31 Dec 2026 04:50:44 +0000",
+      "summary": "By the Cuelark Team. Sources checked 31 December 2026. We didn't call AI Gateway. Requests went through ai@7.1.23 to a fake gateway, so this shows the SDK request and how routing metadata reaches the ",
+      "score": 5,
+      "titleZh": "React 聊天中的 AI 网关自动路由：显示哪个模型应答"
     }
   ]
 }
