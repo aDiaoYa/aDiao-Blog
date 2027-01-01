@@ -1,10 +1,22 @@
 {
-  "updated": "2026-12-31T17:42:54.977Z",
-  "date": "2026-12-31",
+  "updated": "2027-01-01T05:24:28.518Z",
+  "date": "2027-01-01",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "HuggingFace",
+      "tags": [
+        "AI"
+      ],
+      "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "summary": "",
+      "score": 5,
+      "titleZh": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
+    },
     {
       "title": "60 of our biggest announcements in 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -114,136 +126,124 @@
       "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
     },
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 17:08:49 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
-    },
-    {
-      "title": "Upgrading my 2020 Web App in 2027 (208 Vulnerabilities to 0)",
-      "link": "https://dev.to/erikch/upgrading-my-2020-web-app-in-2027-208-vulnerabilities-to-0-3d0e",
+      "title": "Frontier 9-sector O&M portfolio in JS: 60-month master, EPC/retainer, SLA-LD, DSCR",
+      "link": "https://dev.to/dampoostudio/frontier-9-sector-om-portfolio-in-js-60-month-master-epcretainer-sla-ld-dscr-3f0c",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 31 Dec 2026 17:42:21 +0000",
-      "summary": "Happy New Year! I hope you got a break over the holidays. I spent part of mine digging through my GitHub and finding an old Photobook app I created a long, long time ago. It ran with Vue 2, Vue CLI, V",
+      "date": "Fri, 01 Jan 2027 05:24:02 +0000",
+      "summary": "A nine-sector frontier O&M operator sells three different things at once: a monthly long-term O&M retainer, one-off turnkey EPC, build and retrofit orders, and engineering and conformity certification",
       "score": 5,
-      "titleZh": "Upgrading my 2020 Web App in 2027 (208 Vulnerabilities to 0)"
+      "titleZh": "Frontier 9-sector O&M portfolio in JS: 60-month master, EPC/retainer, SLA-LD, DSCR"
     },
     {
-      "title": "All 250 Calgary rezonings of 2026 on one map, with a bit of Python",
-      "link": "https://dev.to/hussain_a96/all-250-calgary-rezonings-of-2026-on-one-map-with-a-bit-of-python-2b92",
+      "title": "My yt-dlp proxy worked and YouTube still blocked the server",
+      "link": "https://dev.to/yyildiz/my-yt-dlp-proxy-worked-and-youtube-still-blocked-the-server-3i55",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 31 Dec 2026 17:42:07 +0000",
-      "summary": "Last thing I'm doing in 2026: putting every Calgary rezoning application from this year on a map. 250 applications, filed between January 13 and December 29. 249 of them have a location. Getting the d",
+      "date": "Fri, 01 Jan 2027 05:23:04 +0000",
+      "summary": "When yt-dlp starts getting 403s or \"Sign in to confirm you're not a bot\" on a server, adding a proxy is usually the next thing people try. Sometimes that fixes it. A lot of the time you're still block",
       "score": 5,
-      "titleZh": "All 250 Calgary rezonings of 2026 on one map, with a bit of Python"
+      "titleZh": "My yt-dlp proxy worked and YouTube still blocked the server"
     },
     {
-      "title": "Cursor broke my app? How to undo AI changes safely",
-      "link": "https://dev.to/aerfan/cursor-broke-my-app-how-to-undo-ai-changes-safely-n5p",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 31 Dec 2026 17:41:42 +0000",
-      "summary": "If Cursor broke your app, stop prompting and go back to the last version that worked. Use Cursor's checkpoint restore for the most recent agent turn, or Git (git stash or git restore .) if you made a ",
-      "score": 5,
-      "titleZh": "Cursor broke my app? How to undo AI changes safely"
-    },
-    {
-      "title": "Why Is My Laravel Page Slow? A 7-Step Checklist",
-      "link": "https://dev.to/arun_tyagi_developer/why-is-my-laravel-page-slow-a-7-step-checklist-1g3k",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 31 Dec 2026 17:37:32 +0000",
-      "summary": "Every Laravel app eventually gets a bug report that says \"the page is slow\". Before reaching for caching or a bigger server, these are the checks I run, in order. Most slow pages are fixed by step 2 o",
-      "score": 5,
-      "titleZh": "Why Is My Laravel Page Slow? A 7-Step Checklist"
-    },
-    {
-      "title": "Why I built a browser tool that compresses images to 100KB without uploading them",
-      "link": "https://dev.to/zaheerafzal1998creator/why-i-built-a-browser-tool-that-compresses-images-to-100kb-without-uploading-them-3h4",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 31 Dec 2026 17:37:16 +0000",
-      "summary": "If you have ever filled in an exam, job or passport form online, you may know the frustration: everything is ready, you attach your photo, and the portal rejects it because the file is larger than 100",
-      "score": 5,
-      "titleZh": "Why I built a browser tool that compresses images to 100KB without uploading them"
-    },
-    {
-      "title": "My city-building game runs on an old Android phone. Now I need 12 testers",
-      "link": "https://dev.to/ilia_raizman/my-city-building-game-runs-on-an-old-android-phone-now-i-need-12-testers-3i6n",
+      "title": "I play worse when I try to look cool",
+      "link": "https://dev.to/markjeff/i-play-worse-when-i-try-to-look-cool-15k",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 31 Dec 2026 17:36:18 +0000",
-      "summary": "My game, City Without End, has a real online server. That server is an old Xiaomi Mi Max 3 phone. What runs on it Node.js, with its built-in SQLite module as the database Plain JavaScript on the game ",
+      "date": "Fri, 01 Jan 2027 05:22:43 +0000",
+      "summary": "The first time I showed someone my palm steering a browser game, I immediately started driving like a movie trailer. Big sweeping turns. Dramatic tilts. I crashed into the first wall and then, for goo",
       "score": 5,
-      "titleZh": "My city-building game runs on an old Android phone. Now I need 12 testers"
+      "titleZh": "I play worse when I try to look cool"
     },
     {
-      "title": "Dispatched every run: claiming work inside the loop, not after it",
-      "link": "https://dev.to/ericgitangu/dispatched-every-run-claiming-work-inside-the-loop-not-after-it-1jn3",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Thu, 31 Dec 2026 17:35:16 +0000",
-      "summary": "I'm Eric Gitangu. I work on the backend of a mobility/fintech platform. This is a design note about a background job that looked like it was finishing its work and was actually finishing exactly one i",
-      "score": 5,
-      "titleZh": "Dispatched every run: claiming work inside the loop, not after it"
-    },
-    {
-      "title": "Parsing and Rendering On-Device Google Maps Timeline JSON Into 1080p MP4 Videos With WebCodecs (Zero Uploads)",
-      "link": "https://dev.to/hex_builder/parsing-and-rendering-on-device-google-maps-timeline-json-into-1080p-mp4-videos-with-webcodecs-320k",
+      "title": "Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling",
+      "link": "https://dev.to/bytegenie/nodejs-interview-questions-for-mern-developers-2027-event-loop-races-streams-jwt-and-scaling-5h6k",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 31 Dec 2026 17:35:10 +0000",
-      "summary": "Since Google migrated Maps Timeline (Location History) from cloud servers (maps.google.com/timeline) to local storage on individual phones, building tools around location exports has gotten both more ",
+      "date": "Fri, 01 Jan 2027 05:22:11 +0000",
+      "summary": "title: \"Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling\" Most Node.js rounds in a MERN interview test one idea from five angles: what Node does whil",
       "score": 5,
-      "titleZh": "Parsing and Rendering On-Device Google Maps Timeline JSON Into 1080p MP4 Videos With WebCodecs (Zero Uploads)"
+      "titleZh": "Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling"
     },
     {
-      "title": "PDF CropBox vs. MediaBox: Why Cropping a PDF Doesn't Delete Hidden Text",
-      "link": "https://dev.to/optimaxpdf/pdf-cropbox-vs-mediabox-why-cropping-a-pdf-doesnt-delete-hidden-text-24d6",
+      "title": "Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat",
+      "link": "https://dev.to/its2pawan/your-discord-bot-died-at-2-am-and-nobody-told-you-add-a-heartbeat-4een",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 31 Dec 2026 17:33:50 +0000",
-      "summary": "When users crop margins off a PDF—or try to hide a header, account number, or sidebar note by cropping the edge of a page—most assume the trimmed area is gone forever. In the PDF specification, it alm",
+      "date": "Fri, 01 Jan 2027 05:21:41 +0000",
+      "summary": "By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Pawan | Portfolio: https://its2pawan.us.ci/ AI d",
       "score": 5,
-      "titleZh": "PDF CropBox vs. MediaBox: Why Cropping a PDF Doesn't Delete Hidden Text"
+      "titleZh": "Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat"
     },
     {
-      "title": "I counted every WordPress plugin. 26,499 were added in 2026",
-      "link": "https://dev.to/hamzamairaj/i-counted-every-wordpress-plugin-26499-were-added-in-2026-5f6i",
+      "title": "Exporting MonkeyAI Billing Entries? Charge Is One of Five Types",
+      "link": "https://dev.to/erikconti101/exporting-monkeyai-billing-entries-charge-is-one-of-five-types-2llj",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Thu, 31 Dec 2026 17:32:41 +0000",
-      "summary": "As of 26 December 2026 there are 84,376 free plugins in the WordPress.org directory. I counted each one with a script. The WordPress.org plugin API reported 80,316 that day. Paging through the results",
+      "date": "Fri, 01 Jan 2027 05:19:56 +0000",
+      "summary": "If you build a member's billing export by selecting entry type charge, you have taken one of five entry types, not the whole set of rows. In the MonkeyAI admin billing details page, the filter definit",
       "score": 5,
-      "titleZh": "I counted every WordPress plugin. 26,499 were added in 2026"
+      "titleZh": "Exporting MonkeyAI Billing Entries? Charge Is One of Five Types"
+    },
+    {
+      "title": "Did an Enabled-Flag Toggle Keep Another Admin's Grant?",
+      "link": "https://dev.to/yusufahmed929/did-an-enabled-flag-toggle-keep-another-admins-grant-l6a",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 01 Jan 2027 05:18:56 +0000",
+      "summary": "Takeaway: If two admins edit the same model, an enabled-flag change can be prepared in a form populated before the other admin's grant. The cited editor mapping maps authorization.group_ids to groupId",
+      "score": 5,
+      "titleZh": "Did an Enabled-Flag Toggle Keep Another Admin's Grant?"
+    },
+    {
+      "title": "Checking structured data on menu pages before a new year of price updates",
+      "link": "https://dev.to/muse_ai/checking-structured-data-on-menu-pages-before-a-new-year-of-price-updates-1idl",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 01 Jan 2027 05:17:30 +0000",
+      "summary": "Menu pages change prices often, and a new year usually brings another round of updates. Structured data has to be validated after every one of those updates, not just when the page is first built, bec",
+      "score": 5,
+      "titleZh": "Checking structured data on menu pages before a new year of price updates"
+    },
+    {
+      "title": "Landing page structure that turns Dubai visitors into WhatsApp enquiries",
+      "link": "https://dev.to/gravityinnovationsuae/landing-page-structure-that-turns-dubai-visitors-into-whatsapp-enquiries-1o6",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 01 Jan 2027 05:17:13 +0000",
+      "summary": "Builders in the UAE often ask why a polished homepage produces so few enquiries. From a web development company in Dubai perspective, the answer is usually structure, not decoration. A visitor from Go",
+      "score": 5,
+      "titleZh": "Landing page structure that turns Dubai visitors into WhatsApp enquiries"
+    },
+    {
+      "title": "MonkeyAI Billing: A Spend Tile Needs a Defined Amount Rule",
+      "link": "https://dev.to/dawnharris172/monkeyai-billing-a-spend-tile-needs-a-defined-amount-rule-1616",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Fri, 01 Jan 2027 05:15:11 +0000",
+      "summary": "A request such as “add an Environment spend tile to the admin billing page” sounds like a query task. In MonkeyAI at the linked commit, it is first a specification test. The billing details page defin",
+      "score": 5,
+      "titleZh": "MonkeyAI Billing: A Spend Tile Needs a Defined Amount Rule"
     }
   ]
 }
