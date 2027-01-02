@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T05:24:28.518Z",
-  "date": "2027-01-01",
+  "updated": "2027-01-02T04:53:11.114Z",
+  "date": "2027-01-02",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
@@ -12,7 +12,7 @@
       "tags": [
         "AI"
       ],
-      "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
       "summary": "",
       "score": 5,
       "titleZh": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
@@ -27,7 +27,7 @@
       "date": "Tue, 29 Dec 2026 15:00:00 +0000",
       "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "score": 5,
-      "titleZh": "60 of our biggest announcements in 2026"
+      "titleZh": "2026 年我们发布的 60 项重大公告"
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -51,7 +51,7 @@
       "date": "Mon, 28 Dec 2026 16:00:00 +0000",
       "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
       "score": 5,
-      "titleZh": "6 ways to stick to your 2027 resolutions with Search"
+      "titleZh": "通过搜索坚持 2027 年决心的 6 种方法"
     },
     {
       "title": "Animating worlds",
@@ -75,7 +75,7 @@
       "date": "Wed, 23 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "score": 5,
-      "titleZh": "A Sonnet for Another Machine"
+      "titleZh": "另一台机器的十四行诗"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -99,7 +99,7 @@
       "date": "Tue, 22 Dec 2026 12:00:00 GMT",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "score": 5,
-      "titleZh": "An update on OpenAI’s approach to safety cases"
+      "titleZh": "OpenAI 安全案例方法的更新"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -123,127 +123,127 @@
       "date": "Mon, 21 Dec 2026 18:12:39 GMT",
       "summary": "",
       "score": 5,
-      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
     },
     {
-      "title": "Frontier 9-sector O&M portfolio in JS: 60-month master, EPC/retainer, SLA-LD, DSCR",
-      "link": "https://dev.to/dampoostudio/frontier-9-sector-om-portfolio-in-js-60-month-master-epcretainer-sla-ld-dscr-3f0c",
+      "title": "Building a Fair Spacebar Clicker Test in the Browser: 4 Small Traps",
+      "link": "https://dev.to/spacebarclickerr/building-a-fair-spacebar-clicker-test-in-the-browser-4-small-traps-klc",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 01 Jan 2027 05:24:02 +0000",
-      "summary": "A nine-sector frontier O&M operator sells three different things at once: a monthly long-term O&M retainer, one-off turnkey EPC, build and retrofit orders, and engineering and conformity certification",
+      "date": "Sat, 02 Jan 2027 04:51:34 +0000",
+      "summary": "A spacebar clicker looks like one of the simplest things you can build in the browser: listen for a key, count presses, run a timer, and divide. That simplicity is exactly why the small details matter",
       "score": 5,
-      "titleZh": "Frontier 9-sector O&M portfolio in JS: 60-month master, EPC/retainer, SLA-LD, DSCR"
+      "titleZh": "Building a Fair Spacebar Clicker Test in the Browser: 4 Small Traps"
     },
     {
-      "title": "My yt-dlp proxy worked and YouTube still blocked the server",
-      "link": "https://dev.to/yyildiz/my-yt-dlp-proxy-worked-and-youtube-still-blocked-the-server-3i55",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 01 Jan 2027 05:23:04 +0000",
-      "summary": "When yt-dlp starts getting 403s or \"Sign in to confirm you're not a bot\" on a server, adding a proxy is usually the next thing people try. Sometimes that fixes it. A lot of the time you're still block",
-      "score": 5,
-      "titleZh": "My yt-dlp proxy worked and YouTube still blocked the server"
-    },
-    {
-      "title": "I play worse when I try to look cool",
-      "link": "https://dev.to/markjeff/i-play-worse-when-i-try-to-look-cool-15k",
+      "title": "We changed one character in a signed result. Three signatures broke.",
+      "link": "https://dev.to/armanalabs_b86b3803a4445c/we-changed-one-character-in-a-signed-result-three-signatures-broke-28pc",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 01 Jan 2027 05:22:43 +0000",
-      "summary": "The first time I showed someone my palm steering a browser game, I immediately started driving like a movie trailer. Big sweeping turns. Dramatic tilts. I crashed into the first wall and then, for goo",
+      "date": "Sat, 02 Jan 2027 04:51:16 +0000",
+      "summary": "This morning we took a real signed result from our live network, changed one character and asked the network about it again. Three signatures broke at once. Here is what happened, and a 30-line script",
       "score": 5,
-      "titleZh": "I play worse when I try to look cool"
+      "titleZh": "我们更改了签名结果中的一个字符。三个签名都被破坏了。"
     },
     {
-      "title": "Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling",
-      "link": "https://dev.to/bytegenie/nodejs-interview-questions-for-mern-developers-2027-event-loop-races-streams-jwt-and-scaling-5h6k",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 01 Jan 2027 05:22:11 +0000",
-      "summary": "title: \"Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling\" Most Node.js rounds in a MERN interview test one idea from five angles: what Node does whil",
-      "score": 5,
-      "titleZh": "Node.js Interview Questions for MERN Developers (2027): Event Loop, Races, Streams, JWT and Scaling"
-    },
-    {
-      "title": "Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat",
-      "link": "https://dev.to/its2pawan/your-discord-bot-died-at-2-am-and-nobody-told-you-add-a-heartbeat-4een",
-      "source": "Dev.to JS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Fri, 01 Jan 2027 05:21:41 +0000",
-      "summary": "By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Pawan | Portfolio: https://its2pawan.us.ci/ AI d",
-      "score": 5,
-      "titleZh": "Your Discord Bot Died at 2 AM and Nobody Told You: Add a Heartbeat"
-    },
-    {
-      "title": "Exporting MonkeyAI Billing Entries? Charge Is One of Five Types",
-      "link": "https://dev.to/erikconti101/exporting-monkeyai-billing-entries-charge-is-one-of-five-types-2llj",
+      "title": "You can't change your email on a Claude account. Here's how I'd build that button.",
+      "link": "https://dev.to/manthanbhatt/you-cant-change-your-email-on-a-claude-account-heres-how-id-build-that-button-2hei",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 01 Jan 2027 05:19:56 +0000",
-      "summary": "If you build a member's billing export by selecting entry type charge, you have taken one of five entry types, not the whole set of rows. In the MonkeyAI admin billing details page, the filter definit",
+      "date": "Sat, 02 Jan 2027 04:51:08 +0000",
+      "summary": "Try this in your own app today. Sign in as a normal user and change your email address. Could you do it? On January 1, a post on Hacker News got past 400 points because on a Claude account, you can't.",
       "score": 5,
-      "titleZh": "Exporting MonkeyAI Billing Entries? Charge Is One of Five Types"
+      "titleZh": "You can't change your email on a Claude account. Here's how I'd build that button."
     },
     {
-      "title": "Did an Enabled-Flag Toggle Keep Another Admin's Grant?",
-      "link": "https://dev.to/yusufahmed929/did-an-enabled-flag-toggle-keep-another-admins-grant-l6a",
+      "title": "Buffer legacy REST API 1 February 2027: move now",
+      "link": "https://dev.to/israr-kundi/buffer-legacy-rest-api-1-february-2027-move-now-2aj",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 01 Jan 2027 05:18:56 +0000",
-      "summary": "Takeaway: If two admins edit the same model, an enabled-flag change can be prepared in a form populated before the other admin's grant. The cited editor mapping maps authorization.group_ids to groupId",
+      "date": "Sat, 02 Jan 2027 04:50:53 +0000",
+      "summary": "If your app or automation posts to social media through Buffer, check which Buffer address it calls. Buffer legacy REST API 1 February 2027 is the date Buffer fully retires its old REST API, and after",
       "score": 5,
-      "titleZh": "Did an Enabled-Flag Toggle Keep Another Admin's Grant?"
+      "titleZh": "缓冲区旧版 REST API 2027 年 2 月 1 日：立即迁移"
     },
     {
-      "title": "Checking structured data on menu pages before a new year of price updates",
-      "link": "https://dev.to/muse_ai/checking-structured-data-on-menu-pages-before-a-new-year-of-price-updates-1idl",
+      "title": "Replacing Instaloader, snscrape & yt-dlp in Production (2027)",
+      "link": "https://dev.to/lukem121/replacing-instaloader-snscrape-yt-dlp-in-production-2027-j2a",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 02 Jan 2027 04:49:15 +0000",
+      "summary": "Disclosure: Written by Luke Askew, Founder at Social Fetch. We aren't affiliated with Meta, Instagram, X, Reddit, YouTube, or the maintainers of Instaloader, snscrape, or yt-dlp. Every endpoint path, ",
+      "score": 5,
+      "titleZh": "Replacing Instaloader, snscrape & yt-dlp in Production (2027)"
+    },
+    {
+      "title": "Staged Feature Flag Launch: 5 Checks for Safe Cohort Cost Attribution",
+      "link": "https://dev.to/colbyhayes3521/staged-feature-flag-launch-5-checks-for-safe-cohort-cost-attribution-2mn3",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 02 Jan 2027 04:49:06 +0000",
+      "summary": "To check whether your application enabled a feature flag during a staged launch, start with backend evaluation and an explicit safe fallback. For an education SaaS comparing tenant costs, choose an ap",
+      "score": 5,
+      "titleZh": "分阶段功能标志发布：5 项安全队列成本归因检查"
+    },
+    {
+      "title": "Letting an AI fix a broken build: what has to happen besides asking",
+      "link": "https://dev.to/buildtrail/letting-an-ai-fix-a-broken-build-what-has-to-happen-besides-asking-pdc",
+      "source": "Dev.to TS",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 02 Jan 2027 04:49:03 +0000",
+      "summary": "Pasting a compiler error into a chat window works surprisingly often. It also leaves all the hard parts to you: picking which files to paste, copying the answer back, and finding out whether it was ri",
+      "score": 5,
+      "titleZh": "Letting an AI fix a broken build: what has to happen besides asking"
+    },
+    {
+      "title": "Dev News Digest: 2 Jan 2027, 06:00",
+      "link": "https://dev.to/magnus_ferm/dev-news-digest-2-jan-2027-0600-3g9g",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 01 Jan 2027 05:17:30 +0000",
-      "summary": "Menu pages change prices often, and a new year usually brings another round of updates. Structured data has to be validated after every one of those updates, not just when the page is first built, bec",
+      "date": "Sat, 02 Jan 2027 04:48:37 +0000",
+      "summary": "A quick roundup of AI and developer news since the last digest. Microsoft Research shows TRELLIS.3, a 3D model built for agents: One 3.88-billion-parameter model can generate whole objects, refine sur",
       "score": 5,
-      "titleZh": "Checking structured data on menu pages before a new year of price updates"
+      "titleZh": "开发新闻摘要：2027 年 1 月 2 日，06:00"
     },
     {
-      "title": "Landing page structure that turns Dubai visitors into WhatsApp enquiries",
-      "link": "https://dev.to/gravityinnovationsuae/landing-page-structure-that-turns-dubai-visitors-into-whatsapp-enquiries-1o6",
+      "title": "Why Most Budgeting Apps Fail—And What I Built Instead for the New Year 💸✨",
+      "link": "https://dev.to/-124_67rsa/why-most-budgeting-apps-fail-and-what-i-built-instead-for-the-new-year-1n92",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 01 Jan 2027 05:17:13 +0000",
-      "summary": "Builders in the UAE often ask why a polished homepage produces so few enquiries. From a web development company in Dubai perspective, the answer is usually structure, not decoration. A visitor from Go",
+      "date": "Sat, 02 Jan 2027 04:45:00 +0000",
+      "summary": "Every January, millions of people download a budgeting app to get their finances together—and by February, almost everyone stops using it. https://daymark-vert.vercel.app Friction Kills Habits 🛑 If l",
       "score": 5,
-      "titleZh": "Landing page structure that turns Dubai visitors into WhatsApp enquiries"
+      "titleZh": "Why Most Budgeting Apps Fail—And What I Built Instead for the New Year 💸✨"
     },
     {
-      "title": "MonkeyAI Billing: A Spend Tile Needs a Defined Amount Rule",
-      "link": "https://dev.to/dawnharris172/monkeyai-billing-a-spend-tile-needs-a-defined-amount-rule-1616",
+      "title": "5,290 requests and 824 addresses. Maybe four readers: an nginx log audit",
+      "link": "https://dev.to/mamalubitlal/5290-requests-and-824-addresses-maybe-four-readers-an-nginx-log-audit-1bc2",
       "source": "Dev.to WebDev",
       "tags": [
         "前端"
       ],
-      "date": "Fri, 01 Jan 2027 05:15:11 +0000",
-      "summary": "A request such as “add an Environment spend tile to the admin billing page” sounds like a query task. In MonkeyAI at the linked commit, it is first a specification test. The billing details page defin",
+      "date": "Sat, 02 Jan 2027 04:44:19 +0000",
+      "summary": "Analytics told me my site had 104 sessions yesterday from \"(direct)\". That number felt like a small but real audience. Then I opened the nginx log for the same 24 hours and counted 5,290 requests from",
       "score": 5,
-      "titleZh": "MonkeyAI Billing: A Spend Tile Needs a Defined Amount Rule"
+      "titleZh": "5,290 个请求和 824 个地址。也许有四个读者：nginx 日志审计"
     }
   ]
 }
