@@ -1,10 +1,106 @@
 {
-  "updated": "2027-01-02T04:53:11.114Z",
+  "updated": "2027-01-02T16:46:20.461Z",
   "date": "2027-01-02",
   "count": 20,
   "aiCount": 10,
   "feCount": 10,
   "items": [
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "link": "https://arxiv.org/abs/2612.49216",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, ",
+      "score": 5,
+      "titleZh": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "link": "https://arxiv.org/abs/2612.49247",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tamperin",
+      "score": 5,
+      "titleZh": "代理原生合规数据库：根据欧盟人工智能法案、DORA 和 GDPR 对人工智能代理进行可验证记录、删除和监督"
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "link": "https://arxiv.org/abs/2612.49257",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as me",
+      "score": 5,
+      "titleZh": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory"
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "link": "https://arxiv.org/abs/2612.49295",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model ",
+      "score": 5,
+      "titleZh": "科学研究协议对评估真菌电模式的大语言模型代理的模型依赖性影响"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "link": "https://arxiv.org/abs/2612.49305",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communica",
+      "score": 5,
+      "titleZh": "On the reliability of introspective self-reports in language models"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "link": "https://arxiv.org/abs/2612.49306",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, sys",
+      "score": 5,
+      "titleZh": "工件驱动的元数据模式开发：具有多模式法学硕士的人在环方法"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "link": "https://arxiv.org/abs/2612.49312",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The works",
+      "score": 5,
+      "titleZh": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "link": "https://arxiv.org/abs/2612.49335",
+      "source": "ArXiv AI",
+      "tags": [
+        "AI"
+      ],
+      "date": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decod",
+      "score": 5,
+      "titleZh": "Assayer：边缘设备上使用工具的 LLM 代理的积极编译、保守发布"
+    },
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "link": "https://huggingface.co/blog/agentic-resource-discovery",
@@ -30,220 +126,124 @@
       "titleZh": "2026 年我们发布的 60 项重大公告"
     },
     {
-      "title": "The latest AI news we announced in December 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI",
+      "title": "How I Built a Free YouTube Playlist Study Planner With FastAPI, Gemini, and Local-First IndexedDB",
+      "link": "https://dev.to/abhilakkkkshya505/how-i-built-a-free-youtube-playlist-study-planner-with-fastapi-gemini-and-local-first-indexeddb-3d2o",
+      "source": "Dev.to WebDev",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Tue, 29 Dec 2026 15:00:00 +0000",
-      "summary": "Here are Google’s latest AI updates from December 2026",
+      "date": "Sat, 02 Jan 2027 16:42:10 +0000",
+      "summary": "How I Built a Free YouTube Playlist Study Planner With FastAPI, Gemini, and Local-First IndexedDB I am a CS student, and like most self-taught learners, I kept bookmarking 50–100 video YouTube playlis",
       "score": 5,
-      "titleZh": "The latest AI news we announced in December 2026"
+      "titleZh": "How I Built a Free YouTube Playlist Study Planner With FastAPI, Gemini, and Local-First IndexedDB"
     },
     {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google AI",
+      "title": "Building a Privacy-First Manifest V3 DOM Table & JSON Data Extractor",
+      "link": "https://dev.to/ashraf_badawy/building-a-privacy-first-manifest-v3-dom-table-json-data-extractor-8mi",
+      "source": "Dev.to WebDev",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Mon, 28 Dec 2026 16:00:00 +0000",
-      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "date": "Sat, 02 Jan 2027 16:42:01 +0000",
+      "summary": "Modern developer workflows frequently require pulling structured data out of messy web interfaces, such as data tables or dense configuration dashboards. In a post-Manifest V3 world, scraping or data ",
       "score": 5,
-      "titleZh": "通过搜索坚持 2027 年决心的 6 种方法"
+      "titleZh": "构建隐私优先的 Manifest V3 DOM 表和 JSON 数据提取器"
     },
     {
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI",
+      "title": "How I cut a WordPress travel site's mobile load from 2.8 MB to 496 KB without a CDN image service",
+      "link": "https://dev.to/triponchina/how-i-cut-a-wordpress-travel-sites-mobile-load-from-28-mb-to-496-kb-without-a-cdn-image-service-29ob",
+      "source": "Dev.to WebDev",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "date": "Sat, 02 Jan 2027 16:40:28 +0000",
+      "summary": "A travel guide site I maintain was scoring 71 on PageSpeed mobile. The cause wasn't JavaScript — it was images: one hero PNG at 1,533 KB and a 768px variant being downloaded twice on the same page. He",
       "score": 5,
-      "titleZh": "Animating worlds"
+      "titleZh": "How I cut a WordPress travel site's mobile load from 2.8 MB to 496 KB without a CDN image service"
     },
     {
-      "title": "A Sonnet for Another Machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI",
+      "title": "Amazon lists last year first: how column order can flip an AI agent's read of an SEC filing",
+      "link": "https://dev.to/shai_solomon_7ef3aea6e943/amazon-lists-last-year-first-how-column-order-can-flip-an-ai-agents-read-of-an-sec-filing-1okb",
+      "source": "Dev.to WebDev",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "date": "Sat, 02 Jan 2027 16:37:15 +0000",
+      "summary": "In Amazon's Q3 2026 cash flow statement, purchases of property and equipment start with $35,095 million, followed by $77,259 million. The second number is Q3 2026. Amazon spent 120.1% more than in Q3 ",
       "score": 5,
-      "titleZh": "另一台机器的十四行诗"
+      "titleZh": "亚马逊去年首先列出：专栏顺序如何翻转人工智能代理对 SEC 文件的阅读"
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
+      "title": "Fixing HTML5 Video Seeking on Cloudflare Workers Static Assets (61 Lines of React)",
+      "link": "https://dev.to/chynna_he_0cf22e351a30185/fixing-html5-video-seeking-on-cloudflare-workers-static-assets-61-lines-of-react-1fom",
+      "source": "Dev.to TS",
       "tags": [
-        "AI"
+        "前端"
       ],
-      "date": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "date": "Sat, 02 Jan 2027 16:36:40 +0000",
+      "summary": "When you serve short MP4 previews from Cloudflare Workers Static Assets, playback starts fine—until a user clicks a timestamp button or arrives from a #t=9 deep link and tries to scrub. Because Cloudf",
       "score": 5,
-      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      "titleZh": "Fixing HTML5 Video Seeking on Cloudflare Workers Static Assets (61 Lines of React)"
     },
     {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "score": 5,
-      "titleZh": "OpenAI 安全案例方法的更新"
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI",
-      "tags": [
-        "AI"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "score": 5,
-      "titleZh": "Opening an OpenAI Office in Canada"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "HuggingFace",
-      "tags": [
-        "AI"
-      ],
-      "date": "Mon, 21 Dec 2026 18:12:39 GMT",
-      "summary": "",
-      "score": 5,
-      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍"
-    },
-    {
-      "title": "Building a Fair Spacebar Clicker Test in the Browser: 4 Small Traps",
-      "link": "https://dev.to/spacebarclickerr/building-a-fair-spacebar-clicker-test-in-the-browser-4-small-traps-klc",
+      "title": "I built a Chrome extension that turns \"no internet\" into a space shooter game",
+      "link": "https://dev.to/rimshashehzadi98/i-built-a-chrome-extension-that-turns-no-internet-into-a-space-shooter-game-69c",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 02 Jan 2027 04:51:34 +0000",
-      "summary": "A spacebar clicker looks like one of the simplest things you can build in the browser: listen for a key, count presses, run a timer, and divide. That simplicity is exactly why the small details matter",
+      "date": "Sat, 02 Jan 2027 16:36:39 +0000",
+      "summary": "You know the moment when your Wi-Fi drops, and all you get is a sad little dinosaur and an error page? I wanted that moment to be a bit more fun. So I built Signal Lost, a Chrome extension that opens ",
       "score": 5,
-      "titleZh": "Building a Fair Spacebar Clicker Test in the Browser: 4 Small Traps"
+      "titleZh": "我构建了一个 Chrome 扩展，可以将“没有互联网”变成太空射击游戏"
     },
     {
-      "title": "We changed one character in a signed result. Three signatures broke.",
-      "link": "https://dev.to/armanalabs_b86b3803a4445c/we-changed-one-character-in-a-signed-result-three-signatures-broke-28pc",
+      "title": "One MCP server in five assistants' directories: what each one asked for",
+      "link": "https://dev.to/ataleforyou/one-mcp-server-in-five-assistants-directories-what-each-one-asked-for-4kjj",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 02 Jan 2027 16:35:51 +0000",
+      "summary": "I run a small shop in Stockholm, A Tale for You, that prints children's picture books one copy at a time. In December I put a remote MCP server in front of the printing: a book somebody has written an",
+      "score": 5,
+      "titleZh": "One MCP server in five assistants' directories: what each one asked for"
+    },
+    {
+      "title": "RTO parcels come back in bunches — checking each AWB by typing it is where returns get lost",
+      "link": "https://dev.to/pratham_gupta_24/rto-parcels-come-back-in-bunches-checking-each-awb-by-typing-it-is-where-returns-get-lost-4o57",
+      "source": "Dev.to WebDev",
+      "tags": [
+        "前端"
+      ],
+      "date": "Sat, 02 Jan 2027 16:34:50 +0000",
+      "summary": "I built ParcelGun, so disclosure first: this is my own app, and the numbers are still bad — 1+ downloads on Google Play, no rating yet, Product Hunt finished at 0 upvotes. I am writing these posts any",
+      "score": 5,
+      "titleZh": "RTO 包裹成批退回 - 通过输入检查每个 AWB，这就是退货丢失的地方"
+    },
+    {
+      "title": "My section stayed blank after a reload, and it only happened on slow devices",
+      "link": "https://dev.to/nio420/my-section-stayed-blank-after-a-reload-and-it-only-happened-on-slow-devices-d3l",
       "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 02 Jan 2027 04:51:16 +0000",
-      "summary": "This morning we took a real signed result from our live network, changed one character and asked the network about it again. Three signatures broke at once. Here is what happened, and a 30-line script",
+      "date": "Sat, 02 Jan 2027 16:33:39 +0000",
+      "summary": "I had a strange bug on my portfolio. If you scrolled to the About section and reloaded the page, the section was completely blank. Scroll away and back, and everything appeared. On my fast test runs i",
       "score": 5,
-      "titleZh": "我们更改了签名结果中的一个字符。三个签名都被破坏了。"
+      "titleZh": "My section stayed blank after a reload, and it only happened on slow devices"
     },
     {
-      "title": "You can't change your email on a Claude account. Here's how I'd build that button.",
-      "link": "https://dev.to/manthanbhatt/you-cant-change-your-email-on-a-claude-account-heres-how-id-build-that-button-2hei",
-      "source": "Dev.to WebDev",
+      "title": "Building Zero-Dependency Verified Puzzle Engines in Pure ES Modules (Zip Path, Block Cut, Akari & Sudoku Variants)",
+      "link": "https://dev.to/shawn_darke/building-zero-dependency-verified-puzzle-engines-in-pure-es-modules-zip-path-block-cut-akari--3ngf",
+      "source": "Dev.to JS",
       "tags": [
         "前端"
       ],
-      "date": "Sat, 02 Jan 2027 04:51:08 +0000",
-      "summary": "Try this in your own app today. Sign in as a normal user and change your email address. Could you do it? On January 1, a post on Hacker News got past 400 points because on a Claude account, you can't.",
+      "date": "Sat, 02 Jan 2027 16:32:22 +0000",
+      "summary": "Shipping daily logic puzzles in the browser usually nudges teams toward a familiar stack: pre-generate thousands of boards offline, store them in a database, and serve today's JSON payload over an API",
       "score": 5,
-      "titleZh": "You can't change your email on a Claude account. Here's how I'd build that button."
-    },
-    {
-      "title": "Buffer legacy REST API 1 February 2027: move now",
-      "link": "https://dev.to/israr-kundi/buffer-legacy-rest-api-1-february-2027-move-now-2aj",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 02 Jan 2027 04:50:53 +0000",
-      "summary": "If your app or automation posts to social media through Buffer, check which Buffer address it calls. Buffer legacy REST API 1 February 2027 is the date Buffer fully retires its old REST API, and after",
-      "score": 5,
-      "titleZh": "缓冲区旧版 REST API 2027 年 2 月 1 日：立即迁移"
-    },
-    {
-      "title": "Replacing Instaloader, snscrape & yt-dlp in Production (2027)",
-      "link": "https://dev.to/lukem121/replacing-instaloader-snscrape-yt-dlp-in-production-2027-j2a",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 02 Jan 2027 04:49:15 +0000",
-      "summary": "Disclosure: Written by Luke Askew, Founder at Social Fetch. We aren't affiliated with Meta, Instagram, X, Reddit, YouTube, or the maintainers of Instaloader, snscrape, or yt-dlp. Every endpoint path, ",
-      "score": 5,
-      "titleZh": "Replacing Instaloader, snscrape & yt-dlp in Production (2027)"
-    },
-    {
-      "title": "Staged Feature Flag Launch: 5 Checks for Safe Cohort Cost Attribution",
-      "link": "https://dev.to/colbyhayes3521/staged-feature-flag-launch-5-checks-for-safe-cohort-cost-attribution-2mn3",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 02 Jan 2027 04:49:06 +0000",
-      "summary": "To check whether your application enabled a feature flag during a staged launch, start with backend evaluation and an explicit safe fallback. For an education SaaS comparing tenant costs, choose an ap",
-      "score": 5,
-      "titleZh": "分阶段功能标志发布：5 项安全队列成本归因检查"
-    },
-    {
-      "title": "Letting an AI fix a broken build: what has to happen besides asking",
-      "link": "https://dev.to/buildtrail/letting-an-ai-fix-a-broken-build-what-has-to-happen-besides-asking-pdc",
-      "source": "Dev.to TS",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 02 Jan 2027 04:49:03 +0000",
-      "summary": "Pasting a compiler error into a chat window works surprisingly often. It also leaves all the hard parts to you: picking which files to paste, copying the answer back, and finding out whether it was ri",
-      "score": 5,
-      "titleZh": "Letting an AI fix a broken build: what has to happen besides asking"
-    },
-    {
-      "title": "Dev News Digest: 2 Jan 2027, 06:00",
-      "link": "https://dev.to/magnus_ferm/dev-news-digest-2-jan-2027-0600-3g9g",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 02 Jan 2027 04:48:37 +0000",
-      "summary": "A quick roundup of AI and developer news since the last digest. Microsoft Research shows TRELLIS.3, a 3D model built for agents: One 3.88-billion-parameter model can generate whole objects, refine sur",
-      "score": 5,
-      "titleZh": "开发新闻摘要：2027 年 1 月 2 日，06:00"
-    },
-    {
-      "title": "Why Most Budgeting Apps Fail—And What I Built Instead for the New Year 💸✨",
-      "link": "https://dev.to/-124_67rsa/why-most-budgeting-apps-fail-and-what-i-built-instead-for-the-new-year-1n92",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 02 Jan 2027 04:45:00 +0000",
-      "summary": "Every January, millions of people download a budgeting app to get their finances together—and by February, almost everyone stops using it. https://daymark-vert.vercel.app Friction Kills Habits 🛑 If l",
-      "score": 5,
-      "titleZh": "Why Most Budgeting Apps Fail—And What I Built Instead for the New Year 💸✨"
-    },
-    {
-      "title": "5,290 requests and 824 addresses. Maybe four readers: an nginx log audit",
-      "link": "https://dev.to/mamalubitlal/5290-requests-and-824-addresses-maybe-four-readers-an-nginx-log-audit-1bc2",
-      "source": "Dev.to WebDev",
-      "tags": [
-        "前端"
-      ],
-      "date": "Sat, 02 Jan 2027 04:44:19 +0000",
-      "summary": "Analytics told me my site had 104 sessions yesterday from \"(direct)\". That number felt like a small but real audience. Then I opened the nginx log for the same 24 hours and counted 5,290 requests from",
-      "score": 5,
-      "titleZh": "5,290 个请求和 824 个地址。也许有四个读者：nginx 日志审计"
+      "titleZh": "在纯 ES 模块中构建零依赖、经过验证的谜题引擎（Zip Path、Block Cut、Akari 和 Sudoku 变体）"
     }
   ]
 }
